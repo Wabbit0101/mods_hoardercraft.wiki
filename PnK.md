@@ -27,19 +27,19 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 
 **[^Back To Top^](#)**
 
-[pg_table_farming_items]: PnK-Farming-Items.md
-[pg_fertilizers]: PnK-Fertilizers.md
-[pg_special_crops]: PnK-SpecialCrops.md
-[pg_ores_worldgen]: PnK-Ores.md
-[pg_ores_bleach]: PnK-BleachingOre.md
-[pg_curatives]: PnK-Curatives.md
+[pg_table_farming_items]: PnK-Farming-Items
+[pg_fertilizers]: PnK-Fertilizers
+[pg_special_crops]: PnK-SpecialCrops
+[pg_ores_worldgen]: PnK-Ores
+[pg_ores_bleach]: PnK-BleachingOre
+[pg_curatives]: PnK-Curatives
 
 
-[pg_beanstalk_overview]: PnK-Beanstalk-Overview.md
-[pg_table_beanstalk_drops]: PnK-Beanstalk-Drops.md
-[pg_lost_beans]: PnK-Beanstalk-LostBeans.md
-[pg_ffff_keys]: PnK-Beanstalk-Keys.md
-[pg_beanstalk_anatomy]: PnK-Beanstalk-Anatomy.md
+[pg_beanstalk_overview]: PnK-Beanstalk-Overview
+[pg_table_beanstalk_drops]: PnK-Beanstalk-Drops
+[pg_lost_beans]: PnK-Beanstalk-LostBeans
+[pg_ffff_keys]: PnK-Beanstalk-Keys
+[pg_beanstalk_anatomy]: PnK-Beanstalk-Anatomy
 
-[pg_greenwaste]: PnK-GreenWaste.md
-[pg_green_litter_dict]: PnK-GreenWaste.md#green-litter-registry
+[pg_greenwaste]: PnK-GreenWaste
+[pg_green_litter_dict]: PnK-GreenWaste#green-litter-registry
