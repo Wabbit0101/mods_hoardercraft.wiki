@@ -1,11 +1,33 @@
-Welcome to the Wabbity Mods wiki. 
+## Greetings, Bored Humans!
 
-Below are links to the documentation for all of the Wabbit0101 mods associated with the Hoardercraft modpack. As of Apr-2017, I have started the migration of the main mods' documentation to these github wiki pages from other sources (CurseForge, Minecraft Forums, etc.) and will begin simpling linking from those places to here. **Consider the gitub wikis the most up-to-date information!**
+Welcome to the Wabbity Minecraft Mods "nitty-gritty" wiki. Links to _full_ documentation for all Wabbit0101's mods are shown below. General overviews, downloads, etc. are still on CurseForge.
 
-* Upsizer (UpS)
-* Vanilla Food Pantry (VFP)
-* Super Blocks and Buckets (HCB)
-* Styled Blocks (StB)
-* Smart Hoppers (SmH)
-* Pinkly Sheep (PnK)
+As of Apr-2017, I have started the migration of the various mods' detailed documentation to github from other sources (CurseForge, Minecraft Forums, etc.) and will begin linking from those sites to here. It will take some time, but if present, the github wiki pages will be the most up-to-date information!
+
+## The Minecraft Mods
+
+* [Upsizer (UpS)][ups] ==> [CurseForge download][ups_curse]
+* [Vanilla Food Pantry (VFP)][vfp] ==> [CurseForge download][vfp_curse]
+* Super Blocks and Buckets (HCB) ==> [CurseForge download][hcb_curse]
+* Styled Blocks (StB) ==> [CurseForge download][stb_curse]
+* Smart Hoppers (SmH) ==> [CurseForge download][smh_curse]
+* [Pinkly Sheep (PnK)][pnk]
 * Personal Effects (PeF)
+
+[ups]: UpS.md
+[ups_curse]: http://minecraft.curseforge.com/projects/upsizer-mod
+
+[vfp]: VFP.md
+[vfp_curse]: http://minecraft.curseforge.com/projects/vanillafoodpantry-mod
+
+
+[hcb_curse]: http://minecraft.curseforge.com/projects/superblocks-mod
+
+
+[stb_curse]: http://minecraft.curseforge.com/projects/styledblocks-mod
+
+
+[smh_curse]: http://minecraft.curseforge.com/projects/smarthoppers-mod
+
+
+[pnk]: PnK.md

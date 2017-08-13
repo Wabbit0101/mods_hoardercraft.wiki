@@ -1,0 +1,60 @@
+# PnK: Beanstalk Loot (Summary)
+The table below gives a quick overview of the unique drops and other items you'll find inside a normal beanstalk. Note that a failed or stunted beanstalk will not drop or contain any of these items. Some of the items are available through other means, but can be present in abundance inside a beanstalk.
+
+To find out what a beanstalk is actually made off (like bark, logs, leaf blocks, etc.), read the [Beanstalk Anatomy][beanstalk_anatomy] page instead. To get more details about the various items, read their respective wiki pages as linked in the summary descriptions.
+
+|Item|Name|Description
+|:---|:---|:---|
+|![Lost Beans][jacks_lost_bean]|[Jack's Lost Beans][lost_bean_overview]| With some of these is how it all starts. You always need Lost Beans to grow one of Mr. G's beanstalks. Although obtaining your first beans is quite a chore, you will find new beans in the loot boxes of beanstalks themselves.|
+|![Stained Bone][stained_bone]| Stained Bone | Stained bones are the processed bones of the unfortunate creatures Mr. G has caught trying to steal his preciouses. He uses stained bones to make his bread and blood stew. You can use them to make Impressible Bones to control Mob Zappers.|
+|![Beanstalk Key][beanstalk_key_bone]| [Beanstalk Key][beanstalk_keys_overview] | Beanstalk keys are special items that Mr. G has created to secure all of his loot. Somehow he binds one such key to every healthy beanstalk. Steal it to unlock all its treasure boxes!|
+|![Blood Stew][hearty_blood_stew]|Blood Stew| Hearty blood stew is Mr. G's favorite lunch! It's a giant's power lunch made with a giant's body-form in mind. If a regular player eats it, it will trigger some rather nasty side-effects BUT it will also make that player almost inpervious to damage for several minutes! Good luck with that.|
+|![Heart Worm][heartworm]|Heartworm|Beanstalk heart wood frequently drops heartworms when broken. Use heartworms in fish traps as bait for guardian mobs and to transform [Inchoate Gold][inchoate_gold_desc] to Living Gold for armor repair.|
+|![Rainbow Seeds][rainbow_seeds]|[Rainbow Seeds][rainbow_seeds_link]|Rainbow seeds are dropped from the odd looking Albino pods you see growing all over the bark of a healthy beanstalk. Rainbow seeds can produce almost any kind of crop or sapling available within your game. Trying planting one in the _middle_ of a 5x5 patch of farmland!|
+|![Witch's Flesh][witch_flesh]|Witch's Flesh| Witches drop their flesh occasionally when killed by a player. It's highly toxic, nasty stuff but it also retains some of the mysterious defense intelligence we see in witches. Because it's present in such quantities in a beanstalk, perhaps Mr. G uses Witch's Flesh to help create some of a beanstalk's own defenses. We may never know. Use it to create Stork Apples, Whack-A-Witch sticks, or a mean Poison potion!|
+|![Inchoate Gold][inchoate_gold]|[Inchoate Gold][inchoate_gold_desc]|Inchoate Gold or immature living gold, is dropped rarely by a beanstalk's enchanted leaves. You will also find it in heart loot boxes. Use it to create Living Gold to repair your X-Enchanted gear.|
+|![Beanstalk Mulch][beanstalk_mulch]|Beanstalk Mulch|Beanstalk mulch is occasionally dropped by beanstalk heart wood blocks. It's basically lots of heartworms mixed with heart wood pulp. It's dropped only when the source block is destroyed. That's gross sounding yes, but this stuff is really wonderful. If you use it on a [_Stunted_ Beanstalk Sapling][stunted_beanstalk_sapling_link] it will always produce a new viable lost bean!|
+|![Golden Egg][golden_egg]|[Golden Egg][golden_eggs_desc]| Golden Eggs are a very rare precious you find only in a crown loot box. A beanstalk is full of lootable chests and boxes including some that you _cannot see_. A Golden Egg lets you gain access to some of this hidden treasure.|
+|![Fecundity Dust][fecund_dust]|[Fecundity Dust][fecundity_dust_link]| Fecundity dust is a concentrated super-fertilizer enhancer that you create from rare Red Wild Potatoes. If PinklySheep is the only mod from the modpack that you've installed, you will find fecundity dust only in jungle temple loot chests and the beanstalk itself. You need fecundity dust to create [Beanstalk Grow!][beanstalk_grow_link], the _only_ fertilizer that will cause a young beanstalk sapling to grow.|
+|![Obsidian Obliterator][obsidian_obliterator]|Obsidian Obliterator| A custom pickaxe for mining obsidian and obsidian derivatives (anything registered as `obsidian`). Slices through obsidian like butter without enchantments; add efficiency enchantments and wowza!|
+|![Bones Bread][bones_bread]|[Bones Bread][bones_bread_link]| The lovely complement to Mr. G's Hearty Blood Stew. A single Bones Bread is packed with as much nutrition as 10 cooked steaks -- with _no_ scary side-effects! Munch on it repeatedly until all of it is gone! |
+|![Heart Harvester][heart_harvester]|Heart Harvester|Special scythe you can use to harvest the inner beanstalk blocks and other obstacles to stalked glory. Add a special X-enchantment combo and some Darkened Eyes to get yourself a mean mob spawner harvester as well. |
+|![Eye of Giants][eye_of_giants]|Eye of Giants|An Eye of Giants is sometimes dropped by angry beanstalk eye blocks. If you don't know what a beanstalk eye is, just attempt to chop down a healthy beanstalk and you'll soon find out. You must use a tool with at least Looting III to ever obtain this drop; tip: use a Heart Harvester.|
+|![X Gear][x_gear]|X-Enchanted Gear| The heart and crown loot boxes often contain X-Enchanted gear: custom enchanted golden armor, weapons, and tools. "Gold is crap for these things" you say! True, but gold is GOLD and sparkly and shiny and stuff. And this _is_ a beanstalk and Mr. G just loves the stuff so with the help of his associates Fee, Fi, Fo, and Fum he's spends time customizing his golden items to make them comparable to souped-up diamond gear even if usable for a fraction of the time.|
+|![X Books][x_enchanted_books]|X-Enchanted Books| In many of the Mr. G's throw-away junk chests you'll find X-Enchanted books which seem to be books Mr. G sees no value in. Trust us-- one giant's junk is your awesome treasure. Use these books on an anvil for repairable items though you cannot combine X-Enchanted books.|
+|![Bones Grinding Stone][bones_grinding_stone]|[Bones Grinding Stone][bones_bread_link]| A special grind stone Mr. G uses to mill Stained Bones and Stalk Nuts into fine Bones Flour for Bones Bread. You can use it to grind a regular skeleton bone into 10 bonemeal which is 80% more than the regular crafting recipe. |
+
+**[^Back To Top^](#)**
+
+[beanstalk_overview]: PnK-Beanstalk-Overview.md
+[beanstalk_anatomy]: PnK-Beanstalk-Anatomy.md
+[lost_bean_overview]: PnK-Beanstalk-LostBeans.md
+[beanstalk_keys_overview]: PnK-Beanstalk-Keys.md
+
+[inchoate_gold_desc]: PnK-InchoateGold.md
+[golden_eggs_desc]: PnK-GoldenEggs.md
+[jacks_lost_bean]: images/PnK/beanstalk/icon_jacks_lost_bean.png
+[stained_bone]: images/PnK/beanstalk/icon_stained_bone.png
+[beanstalk_key_bone]: images/PnK/beanstalk/icon_beanstalk_key.png
+[hearty_blood_stew]: images/PnK/beanstalk/icon_blood_stew.png
+[heartworm]: images/PnK/beanstalk/icon_heartworm.png
+[rainbow_seeds]: images/PnK/farming/icon_rainbow_seeds.png
+[witch_flesh]: images/PnK/general/icon_witch_flesh.png
+[inchoate_gold]: images/PnK/beanstalk/icon_inchoate_gold.png
+[beanstalk_mulch]: images/PnK/beanstalk/icon_beanstalk_mulch.png
+[fecund_dust]: images/PnK/farming/icon_fecundity_dust.png
+[golden_egg]: images/PnK/beanstalk/icon_golden_egg.png
+[bones_bread]: images/PnK/beanstalk/icon_bones_bread.png
+[heart_harvester]: images/PnK/beanstalk/icon_beanstalk_harvester.png
+[x_gear]: images/PnK/beanstalk/icon_xgear.png
+[eye_of_giants]: images/PnK/beanstalk/icon_eye_of_giants_1.png
+[x_enchanted_books]: images/PnK/beanstalk/icon_x_books.png
+[obsidian_obliterator]: images/PnK/beanstalk/icon_obsidian_obliterator.png
+[heart_harvester]: images/PnK/beanstalk/icon_heart_harvester.png
+[bones_grinding_stone]: images/PnK/beanstalk/icon_bones_grinding_stone.png
+
+[fecundity_dust_link]: PnK-Fertilizers.md#fecundity-dust
+[beanstalk_grow_link]: PnK-Beanstalk-Growing.md#crafting-beanstalk-grow-
+[stunted_beanstalk_sapling_link]: PnK-Beanstalk-Growing.md#stunted-beanstalk-saplings-farming-
+[rainbow_seeds_link]: PnK-SpecialCrops.md#albino-melons
+[bones_bread_link]: PnK-Making-BonesBread.md
