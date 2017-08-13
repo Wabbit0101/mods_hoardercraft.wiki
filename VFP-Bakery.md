@@ -152,13 +152,13 @@ Don't like 'em or are sick of egg pies? Got one of those fancy-pants AFK fish fa
 
 **[^Back To Top^](#)**
 
-[portions_overview_desc]: VFP-Portions.md
-[foodpowders_overview_desc]: VFP-Powders.md
-[cheese_overview_desc]: VFP-Produce.md
-[sandwiches_overview_desc]: VFP-Sandwiches.md
-[milk_products_desc]: VFP-Produce.md
-[food_dictionary_desc]: VFP-FoodDictionary.md
-[misc_fooditems_overview]: VFP-MiscFood.md
+[portions_overview_desc]: VFP-Portions
+[foodpowders_overview_desc]: VFP-Powders
+[cheese_overview_desc]: VFP-Produce
+[sandwiches_overview_desc]: VFP-Sandwiches
+[milk_products_desc]: VFP-Produce
+[food_dictionary_desc]: VFP-FoodDictionary
+[misc_fooditems_overview]: VFP-MiscFood
 
 [smelting]: images/icon_smelting.png
 [flour_label]: images/VFP/bread/vfp_label_flour.png
