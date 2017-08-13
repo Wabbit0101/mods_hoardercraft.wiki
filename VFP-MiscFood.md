@@ -20,9 +20,9 @@ Used in French Bread and as a binder in Fish Sausages.
 
 **[^Back To Top^](#)**
 
-[pantry_storage_overview_desc]: VFP-Storage.md
-[portions_overview_desc]: VFP-Portions.md
-[packed_items_overview_desc]: HCB-PackedItems.md
+[pantry_storage_overview_desc]: VFP-Storage
+[portions_overview_desc]: VFP-Portions
+[packed_items_overview_desc]: HCB-PackedItems
 
 [brown_glass_jars]: images/VFP/misc/vfp_crafting_empty_brown_jar.png
 [brown_glass_jars_label]: images/VFP/misc/vfp_label_empty_brown_jar.png
