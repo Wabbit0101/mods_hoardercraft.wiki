@@ -3,7 +3,7 @@ As of: mc1.11.2-3.2 (Aug-2017)
 
 The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft crops and farm animals. The mod gives most items, even odd-ball ones like poisonous potatoes, a new food-related use and therefore a reason for you to keep it. A few items even work as alternate sources of brewing ingredients such as spidereye or magma cream. VFP also gives you more ways to store standard foods in bulk, as you might in a real-world extended pantry.
 
-## Table of Contents
+## Documentation
  * Getting Started
    * [Additives and Activators][pg_additives]
    * [Portions][pg_portions]
@@ -48,7 +48,7 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
 [pg_brewing_chart]: VFP-Brewing.md
 [pg_mob_drops]: VFP-MobDrops.md
 [pg_ores_worldgen]: VFP-WorldGen.md
-[pg_achievements]: VFP-Achievements.md
+[pg_achievements]: VFP-Achievements
 
 [pg_config]: VFP-Config.md
 [pg_food_dict]: VFP-FoodDictionary.md
