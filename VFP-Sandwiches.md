@@ -7,7 +7,7 @@ VFP contains four kinds of sandwiches: stuffed rolls or turnovers (read the [Bak
  * [Simple Sandwiches](#simple-sandwiches)
  * [Decker Sandwiches](#decker-sandwiches)
    * [Packaged Deckers](#packaged-deckers)
-   * [King Me!](#king-me!)
+   * [King Me!](#king-me-)
 
 #### Sandwich Bread
 Most of the sandwiches described on this page use simple [Sandwich Bread][breads_overview_desc]. Most of the recipes will also work with standard Minecraft bread and bread from other mods provided those modded items are registered under the `foodBreadSandwich` id in the Forge registry.  Read the VFP [Food Dictionary][food_dictionary_desc] page for more information. Our pocket sandwiches use Flat Bread Pockets which are crafted like so from Flat Bread:
