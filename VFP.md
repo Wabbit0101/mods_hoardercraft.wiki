@@ -30,26 +30,26 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
 
 **[^Back To Top^](#)**
 
-[pg_additives]: VFP-Additives.md
-[pg_portions]: VFP-Portions.md
-[pg_portions_bitsofbuckets]: VFP-Portions.md#bucket-break-ups
-[pg_finger_foods]: VFP-Kebabs.md
-[pg_baked_goods]: VFP-Bakery.md
-[pg_food_powders]: VFP-Powders.md
-[pg_sandwiches]: VFP-Sandwiches.md
-[pg_drinks]: VFP-Drinks.md
-[pg_dairy_produce]: VFP-Produce.md
-[pg_stuffed_tatoes]: VFP-Tatoes.md
-[pg_pantry_storage]: VFP-Storage.md
-[pg_vegetables]: VFP-Veggies.md
-[pg_junkfood]: VFP-JunkFood.md
+[pg_additives]: VFP-Additives
+[pg_portions]: VFP-Portions
+[pg_portions_bitsofbuckets]: VFP-Portions#bucket-break-ups
+[pg_finger_foods]: VFP-Kebabs
+[pg_baked_goods]: VFP-Bakery
+[pg_food_powders]: VFP-Powders
+[pg_sandwiches]: VFP-Sandwiches
+[pg_drinks]: VFP-Drinks
+[pg_dairy_produce]: VFP-Produce
+[pg_stuffed_tatoes]: VFP-Tatoes
+[pg_pantry_storage]: VFP-Storage
+[pg_vegetables]: VFP-Veggies
+[pg_junkfood]: VFP-JunkFood
 
-[pg_miscfoods]: VFP-MiscFood.md
-[pg_brewing_chart]: VFP-Brewing.md
-[pg_mob_drops]: VFP-MobDrops.md
-[pg_ores_worldgen]: VFP-WorldGen.md
+[pg_miscfoods]: VFP-MiscFood
+[pg_brewing_chart]: VFP-Brewing
+[pg_mob_drops]: VFP-MobDrops
+[pg_ores_worldgen]: VFP-WorldGen
 [pg_achievements]: VFP-Achievements
 
-[pg_config]: VFP-Config.md
-[pg_food_dict]: VFP-FoodDictionary.md
-[pg_tips]: VFP-Tips.md
+[pg_config]: VFP-Config
+[pg_food_dict]: VFP-FoodDictionary
+[pg_tips]: VFP-Tips
