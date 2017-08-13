@@ -14,10 +14,10 @@ As of Apr-2017, I have started the migration of the various mods' detailed docum
 * [Pinkly Sheep (PnK)][pnk]
 * Personal Effects (PeF)
 
-[ups]: UpS.md
+[ups]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/UpS
 [ups_curse]: http://minecraft.curseforge.com/projects/upsizer-mod
 
-[vfp]: VFP.md
+[vfp]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/VFP
 [vfp_curse]: http://minecraft.curseforge.com/projects/vanillafoodpantry-mod
 
 
@@ -30,4 +30,4 @@ As of Apr-2017, I have started the migration of the various mods' detailed docum
 [smh_curse]: http://minecraft.curseforge.com/projects/smarthoppers-mod
 
 
-[pnk]: PnK.md
+[pnk]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/PnK
