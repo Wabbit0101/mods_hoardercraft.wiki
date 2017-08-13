@@ -27,8 +27,8 @@ Eat Roasted Grubs as an antidote to Hallucingenic potions like those brewed from
 
 **[^Back To Top^](#)**
 
-[rainbow_slices_link]: PnK-SpecialCrops.md#rainbow-slices
-[toxic_crops_link]: PnK-SpecialCrops.md#toxic-crops
+[rainbow_slices_link]: PnK-SpecialCrops#rainbow-slices
+[toxic_crops_link]: PnK-SpecialCrops#toxic-crops
 
 [edible_clay]: images/PnK/general/pnk_crafting_edible_clay.png
 [edible_clay_label]: images/PnK/general/pnk_label_edible_clay.png

@@ -91,14 +91,14 @@ A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as
 
 **[^Back To Top^](#)**
 
-[utensils_overview_desc]: VFP-MiscItems.md
-[portions_overview_desc]: VFP-Portions.md
-[additives_overview_desc]: VFP-Additives.md
-[sandwiches_overview_desc]: VFP-Sandwiches.md
-[tatoes_overview_desc]: VFP-Tatoes.md
-[kebabs_overview_desc]: VFP-Kebabs.md
-[miscfood_overview_desc]: VFP-MiscFood.md
-[bakery_overview_desc]: VFP-Bakery.md
+[utensils_overview_desc]: VFP-MiscItems
+[portions_overview_desc]: VFP-Portions
+[additives_overview_desc]: VFP-Additives
+[sandwiches_overview_desc]: VFP-Sandwiches
+[tatoes_overview_desc]: VFP-Tatoes
+[kebabs_overview_desc]: VFP-Kebabs
+[miscfood_overview_desc]: VFP-MiscFood
+[bakery_overview_desc]: VFP-Bakery
 
 [smelting]: images/icon_smelting.png
 [smelting_arrow]: images/icon_smelting_arrow.png

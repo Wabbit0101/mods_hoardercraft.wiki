@@ -27,10 +27,10 @@ If your beanstalk has any hidden prep boxes available, you will see a single-use
 
 **[^Back To Top^](#)**
 
-[beanstalk_overview]: PnK-Beanstalk-Overview.md
-[beanstalk_keys_overview]: PnK-Beanstalk-Keys.md
-[pinkly_eggs_desc]: PnK-PinklyEggs.md
-[inchoate_gold_desc]: PnK-InchoateGold.md
+[beanstalk_overview]: PnK-Beanstalk-Overview
+[beanstalk_keys_overview]: PnK-Beanstalk-Keys
+[pinkly_eggs_desc]: PnK-PinklyEggs
+[inchoate_gold_desc]: PnK-InchoateGold
 
 [goldenegg_happy]: images/PnK/beanstalk/pnk_goldenegg_good_sign.png
 [goldenegg_sad]: images/PnK/beanstalk/pnk_goldenegg_badd_sign.png

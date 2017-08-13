@@ -75,12 +75,12 @@ Note that you will kNOT (hee) get [Beanstalk Saplings][beanstalk_sapling_link] a
 
 **[^Back To Top^](#)**
 
-[beanstalk_keys_overview]: PnK-Beanstalk-Keys.md#ffff-key
-[beanstalk_loot_overview]: PnK-Beanstalk-Drops.md
-[farming_items_overview]: PnK-Farming-Items.md
-[rainbow_slices_link]: PnK-SpecialCrops.md#rainbow-slices
-[beanstalk_sapling_link]: PnK-Beanstalk-Growing.md
-[stalknuts_info_link]: PnK-Making-BonesBread.md
+[beanstalk_keys_overview]: PnK-Beanstalk-Keys#ffff-key
+[beanstalk_loot_overview]: PnK-Beanstalk-Drops
+[farming_items_overview]: PnK-Farming-Items
+[rainbow_slices_link]: PnK-SpecialCrops#rainbow-slices
+[beanstalk_sapling_link]: PnK-Beanstalk-Growing
+[stalknuts_info_link]: PnK-Making-BonesBread
 
 [beanstalk_anatomy_callouts]: images/PnK/beanstalk/beanstalk_anatomy.png
 [beanstalk_trunk_exposed]: images/PnK/beanstalk/pnk_beanstalk_trunk_uncovered_1of3.png

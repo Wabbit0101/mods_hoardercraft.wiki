@@ -80,15 +80,15 @@ Souls wart has a variety of uses. For example, you can use it to create Darkened
 
 **[^Back To Top^](#)**
 
-[beanstalk_desc]: PnK-Beanstalk-Overview.md
-[pinkly_poo_link]: PnK-Fertilizers.md#pinkly-poo-of-rainbow-awesomeness
-[fecundity_dust_link]: PnK-Fertilizers.md#fecundity-dust
-[farming_wildpotatoes_link]: PnK-Farming-WildPotatoes.md
-[farming_dirtydirty_link]: PnK-Farming-WildPotatoes.md#farming-dirty-dirt
-[sludge_renew_link]: PnK-Fertilizers.md#sludge-renew-
-[edible_clay_link]: PnK-Curatives.md#edible-clay
-[souls_wart_farming_link]: PnK-SoulsWart.md
-[green_litter_registry_link]: PnK-GreenWaste.md
+[beanstalk_desc]: PnK-Beanstalk-Overview
+[pinkly_poo_link]: PnK-Fertilizers#pinkly-poo-of-rainbow-awesomeness
+[fecundity_dust_link]: PnK-Fertilizers#fecundity-dust
+[farming_wildpotatoes_link]: PnK-Farming-WildPotatoes
+[farming_dirtydirty_link]: PnK-Farming-WildPotatoes#farming-dirty-dirt
+[sludge_renew_link]: PnK-Fertilizers#sludge-renew-
+[edible_clay_link]: PnK-Curatives#edible-clay
+[souls_wart_farming_link]: PnK-SoulsWart
+[green_litter_registry_link]: PnK-GreenWaste
 
 [albino_pods_on_beanstalk]: images/PnK/beanstalk/pnk_beanstalk_albino_pods_3.png
 [albino_melon_seedling]: images/PnK/farming/pnk_albino_melon_seedling_2.png

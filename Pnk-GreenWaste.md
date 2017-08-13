@@ -62,8 +62,8 @@ Rabbits will not raid crop area planted with compost blocks instead of farmland 
 
 **[^Back To Top^](#)**
 
-[farming_dungcake_link]: PnK-Farming-DungCake.md
-[fertilizer_link]: PnK-Fertilizers.md
+[farming_dungcake_link]: PnK-Farming-DungCake
+[fertilizer_link]: PnK-Fertilizers
 
 [dried_leaves_b]: images/PnK/farming/icon_dried_leaves_block.png
 [green_leaves_b]: images/PnK/farming/icon_green_leaves_block.png

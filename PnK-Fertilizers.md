@@ -121,12 +121,12 @@ You can also use sludge renew to poison plants besides basic crops or to grow ta
 
 **[^Back To Top^](#)**
 
-[beanstalk_desc]: PnK-Beanstalk-Overview.md
-[beanstalk_grow_desc]: PnK-Beanstalk-Overview.md#crafting-beanstalk-grow-
-[farming_squirmies_desc]: PnK-Farming-Squirmies.md
-[farming_dirtydirt_desc]: PnK-Farming-WildPotatoes.md#farming-dirty-dirt
-[drying_wetdung_desc]: PnK-Farming-DungCake.md
-[green_waste_desc]: PnK-GreenWaste.md
+[beanstalk_desc]: PnK-Beanstalk-Overview
+[beanstalk_grow_desc]: PnK-Beanstalk-Overview#crafting-beanstalk-grow-
+[farming_squirmies_desc]: PnK-Farming-Squirmies
+[farming_dirtydirt_desc]: PnK-Farming-WildPotatoes#farming-dirty-dirt
+[drying_wetdung_desc]: PnK-Farming-DungCake
+[green_waste_desc]: PnK-GreenWaste
 
 [generic_poop_icon]: images/PnK/farming/icon_cow_poop.png
 [generic_poop]: images/PnK/farming/header_manure_item.png

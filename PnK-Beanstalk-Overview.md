@@ -10,8 +10,8 @@ Visually beanstalks resemble large jungle trees -- only they're much much bigger
 
 **[^Back To Top^](#)**
 
-[lnk_lostbeans]: PnK-Beanstalk-LostBeans.md
-[lnk_drops]: PnK-Beanstalk-Drops.md
-[lnk_howtogrow]: PnK-Beanstalk-Growing.md
-[lnk_anatomy]: PnK-Beanstalk-Anatomy.md
-[lnk_keys]: PnK-Beanstalk-Keys.md
+[lnk_lostbeans]: PnK-Beanstalk-LostBeans
+[lnk_drops]: PnK-Beanstalk-Drops
+[lnk_howtogrow]: PnK-Beanstalk-Growing
+[lnk_anatomy]: PnK-Beanstalk-Anatomy
+[lnk_keys]: PnK-Beanstalk-Keys

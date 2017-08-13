@@ -26,13 +26,13 @@ To find out what a beanstalk is actually made off (like bark, logs, leaf blocks,
 
 **[^Back To Top^](#)**
 
-[beanstalk_overview]: PnK-Beanstalk-Overview.md
-[beanstalk_anatomy]: PnK-Beanstalk-Anatomy.md
-[lost_bean_overview]: PnK-Beanstalk-LostBeans.md
-[beanstalk_keys_overview]: PnK-Beanstalk-Keys.md
+[beanstalk_overview]: PnK-Beanstalk-Overview
+[beanstalk_anatomy]: PnK-Beanstalk-Anatomy
+[lost_bean_overview]: PnK-Beanstalk-LostBeans
+[beanstalk_keys_overview]: PnK-Beanstalk-Keys
 
-[inchoate_gold_desc]: PnK-InchoateGold.md
-[golden_eggs_desc]: PnK-GoldenEggs.md
+[inchoate_gold_desc]: PnK-InchoateGold
+[golden_eggs_desc]: PnK-GoldenEggs
 [jacks_lost_bean]: images/PnK/beanstalk/icon_jacks_lost_bean.png
 [stained_bone]: images/PnK/beanstalk/icon_stained_bone.png
 [beanstalk_key_bone]: images/PnK/beanstalk/icon_beanstalk_key.png
@@ -53,8 +53,8 @@ To find out what a beanstalk is actually made off (like bark, logs, leaf blocks,
 [heart_harvester]: images/PnK/beanstalk/icon_heart_harvester.png
 [bones_grinding_stone]: images/PnK/beanstalk/icon_bones_grinding_stone.png
 
-[fecundity_dust_link]: PnK-Fertilizers.md#fecundity-dust
-[beanstalk_grow_link]: PnK-Beanstalk-Growing.md#crafting-beanstalk-grow-
-[stunted_beanstalk_sapling_link]: PnK-Beanstalk-Growing.md#stunted-beanstalk-saplings-farming-
-[rainbow_seeds_link]: PnK-SpecialCrops.md#albino-melons
-[bones_bread_link]: PnK-Making-BonesBread.md
+[fecundity_dust_link]: PnK-Fertilizers#fecundity-dust
+[beanstalk_grow_link]: PnK-Beanstalk-Growing#crafting-beanstalk-grow-
+[stunted_beanstalk_sapling_link]: PnK-Beanstalk-Growing#stunted-beanstalk-saplings-farming-
+[rainbow_seeds_link]: PnK-SpecialCrops#albino-melons
+[bones_bread_link]: PnK-Making-BonesBread

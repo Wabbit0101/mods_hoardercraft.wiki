@@ -53,8 +53,8 @@ If you have the SmartHoppers mod installed, you can also recycle the loot box us
 
 **[^Back To Top^](#)**
 
-[beanstalk_overview_link]: PnK-Beanstalk-Overview.md
-[dyes_overview_link]: PnK-BleachingOre.md
+[beanstalk_overview_link]: PnK-Beanstalk-Overview
+[dyes_overview_link]: PnK-BleachingOre
 
 [beanstalk_ffff_key]: images/PnK/beanstalk/pnk_ffff_key.png
 [beanstalk_base_revealed]: images/PnK/beanstalk/pnk_loot_boxes_beanstalk_base.png

@@ -59,7 +59,8 @@ You can use a Bones Grinding Stone to create regular bone meal as well as Fine B
 
 **[^Back To Top^](#)**
 
-[beanstalk_overview_desc]: PnK-Beanstalk-Overview.md
+[beanstalk_overview_desc]: PnK-Beanstalk-Overview
+
 [_4pts]: images/HUD/hunger_4pts.png
 [_7pts]: images/HUD/hunger_7pts.png
 [_14pts]: images/HUD/hunger_14pts.png

@@ -70,8 +70,8 @@ Several blocks function as storage for animal waste drops (regular, toxic, pinkl
 ## Fungi Roll Call
 
 
-[beanstalk_overview_desc]: Pnk-Beanstalk-Overview.md
-[howto_farm_squirmies_desc]: PnK-Farming-Squirmies.md
+[beanstalk_overview_desc]: PnK-Beanstalk-Overview
+[howto_farm_squirmies_desc]: PnK-Farming-Squirmies
 
 [cow_poop]: images/PnK/farming/icon_cow_poop.png
 [toxic_poop]: images/PnK/farming/icon_toxic_poop.png

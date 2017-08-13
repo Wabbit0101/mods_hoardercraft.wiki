@@ -52,10 +52,10 @@ There are two basic recipes for creamy soups: the first uses a Bottle of Cream a
 #### Integration
 If you play with food mods like Harvestcraft or RealWorld, there are two additional creamy soups that become craftable automatically; these are: Creamy Tomato Soup and Creamy Leek Soup.
 
-[breads_overview_desc]: VFP-Baker.md
-[additives_overview_desc]: VFP-Additives.md
-[misc_overview_desc]: VFP-MiscItems.md#cloth-squeeze-bags
-[bigbuckets_overview_desc]: HCB-SuperBuckets.md
+[breads_overview_desc]: VFP-Bakery
+[additives_overview_desc]: VFP-Additives
+[misc_overview_desc]: VFP-MiscItems#cloth-squeeze-bags
+[bigbuckets_overview_desc]: HCB-SuperBuckets
 
 [curdling_agent_by_calfdrop]: images/VFP/fooditems/vfp_crafting_curdling_agent_calfdrops.png
 [curdling_agent_by_saplings]: images/VFP/fooditems/vfp_crafting_curdling_agent_saplings.png

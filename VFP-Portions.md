@@ -96,8 +96,8 @@ Leather pieces let you further divide a single large animal hide (leather or any
 **[^Back To Top^](#)**
 
 
-[additives_overview_desc]: VFP-Additives.md
-[utilities_overview_desc]: VFP-MiscItems.md
+[additives_overview_desc]: VFP-Additives
+[utilities_overview_desc]: VFP-MiscItems
 [powders_overview_desc]: images/VFP/powders/vfp_powders_overview.png
 
 [iron_smugget]: images/VFP/misc/vfp_crafting_iron_smugget.png

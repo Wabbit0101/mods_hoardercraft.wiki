@@ -44,8 +44,8 @@ Above is an example of a failed beanstalk nestled between two of its regular sib
 **[^Back To Top^](#)**
 
 
-[beanstalk_lostbeans_desc]: PnK-Beanstalk-LostBeans.md
-[fertilizers_overview_desc]: PnK-Fertilizers.md
+[beanstalk_lostbeans_desc]: PnK-Beanstalk-LostBeans
+[fertilizers_overview_desc]: PnK-Fertilizers
 
 [growing_beanstalk_section_pic]: images/PnK/beanstalk/pnk_growing_beanstalk_section_header_pic.png
 [planting_lost_bean_sample1]: images/PnK/beanstalk/pnk_5x5_beanstalk_plantarea.png

@@ -17,7 +17,7 @@ If you pick-up or find Inchoate Gold while raiding a beanstalk, you can transfor
 
 #### After Looting Beanstalk
 
-The better technique is to save your Inchoate Gold as such, and to try to obtain one or more beanstalk [Heartworms](PnK-Beanstalk-Drops.md) as drops. With one heartworm you can use a regular crafting table to transform the Inchoate Gold into your own piece of Living Gold. The transformation is done when you pick-up the new gold from the crafting table.
+The better technique is to save your Inchoate Gold as such, and to try to obtain one or more beanstalk [Heartworms](PnK-Beanstalk-Drops) as drops. With one heartworm you can use a regular crafting table to transform the Inchoate Gold into your own piece of Living Gold. The transformation is done when you pick-up the new gold from the crafting table.
 
 ![](images/PnK/beanstalk/pnk_binding_living_gold_with_heartworm.png) Transformed and bound to you on pick-up!
 
@@ -38,7 +38,7 @@ You cannot mend or amend Living or Inchoate Gold with other enchantments such as
 
 ### Other Use
 
-You can use Inchoate Gold to create single-use [Golden Eggs](PnK-GoldenEggs.md).
+You can use Inchoate Gold to create single-use [Golden Eggs](PnK-GoldenEggs).
 
 
 **[^Back To Top^](#)**

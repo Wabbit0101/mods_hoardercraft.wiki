@@ -33,7 +33,7 @@ From the furnace outputs you can pipe the dung cakes to their final destination 
 
 **[^Back To Top^](#)**
 
-[animal_waste_overview_desc]: PnK-Fertilizers.md#animal-waste
+[animal_waste_overview_desc]: PnK-Fertilizers#animal-waste
 [icon_dungcake]: images/PnK/farming/icon_dung_cake.png
 [icon_dungcake_b]: images/PnK/farming/icon_dungcake_block.png
 [icon_wet_dungcake_b]: images/PnK/farming/icon_wet_dung_block.png

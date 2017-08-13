@@ -4,7 +4,7 @@
 PinklySheep provides a small subset of pure _Dye Powders_ for your use. Several of the standard Minecraft "dye" items are dual-purpose; for instance, bonemeal acts as white dye, while cocoa beans act as brown dye. This dual-use prevents certain recipes from being possible: for example you cannot combine red and green dye to create brown dye because you'll be creating cocoa beans also. Another issue with dual-use is that it limits the source of dyes in standard Minecraft; for instance you cannot really obtain black or blue dyes except from squid (as black dye is the same as ink sacs) and lapis lazuli ore (as blue is the same as lapis gems).
 
 ## Recipes
-Obtaining our dye powders requires [Bleaching Powder](PnK-BleachingOre.md). You can extract all of the basic dye powders by combining one bleaching powder with the standard Minecraft dye. It's a 1-to-3 conversion.
+Obtaining our dye powders requires [Bleaching Powder](PnK-BleachingOre). You can extract all of the basic dye powders by combining one bleaching powder with the standard Minecraft dye. It's a 1-to-3 conversion.
 
 | Black | White | Brown |
 | :---: | :---: | :---: |

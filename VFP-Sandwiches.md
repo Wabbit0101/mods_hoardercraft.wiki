@@ -136,13 +136,13 @@ You can use other modded sandwiches in a King Me decker like the generic deckers
 **[^Back To Top^](#)**
 
 [link_tfc]: http://wiki.terrafirmacraft.com/Food
-[portions_overview_desc]: VFP-Portions.md
-[foodpowders_overview_desc]: VFP-Powders.md
-[cheese_overview_desc]: VFP-Produce.md
-[milk_products_desc]: VFP-Produce.md
-[breads_overview_desc]: VFP-Bakery.md
-[food_dictionary_desc]: VFP-FoodDictionary.md
-[vegetables_overview_desc]: VFP-Veggies.md
+[portions_overview_desc]: VFP-Portions
+[foodpowders_overview_desc]: VFP-Powders
+[cheese_overview_desc]: VFP-Produce
+[milk_products_desc]: VFP-Produce
+[breads_overview_desc]: VFP-Bakery
+[food_dictionary_desc]: VFP-FoodDictionary
+[vegetables_overview_desc]: VFP-Veggies
 
 [smelting]: images/icon_smelting.png
 [hunger_5pts]: images/HUD/hunger_5pts.png

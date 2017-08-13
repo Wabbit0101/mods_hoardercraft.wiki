@@ -5,7 +5,7 @@ PinklySheep adds a new generated nether ore _Bleaching Ore_ to the game. The ore
 
 ![Bleaching Ore](images/PnK/dyes/pnk_bleaching_ore_spawn_example1.png) ![](images/PnK/dyes/pnk_bleaching_ore_spawn_example3.png)
 
-Like the names suggest, bleaching crystals and bleaching powder are used to bleach (or leech) color out of items. In particular you can use the crystals to remove the color from red sand, stained clay blocks, or stained glass blocks. You can use the powder to remove color from wool blocks or to create our [Dye Powders](PnK-Dyes.md).
+Like the names suggest, bleaching crystals and bleaching powder are used to bleach (or leech) color out of items. In particular you can use the crystals to remove the color from red sand, stained clay blocks, or stained glass blocks. You can use the powder to remove color from wool blocks or to create our [Dye Powders](PnK-Dyes).
 
 ## Recipe
 ![](images/PnK/dyes/pnk_crafting_bleaching_powder.png)

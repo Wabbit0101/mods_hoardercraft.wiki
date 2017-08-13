@@ -47,11 +47,11 @@ Note that you can do this swap once per nitwit as the inventory is filled at the
 
 **[^Back To Top^](#)**
 
-[beanstalk_drops_desc]: PnK-Beanstalk-Drops.md
-[special_crops_desc]: PnK-SpecialCrops.md#rainbow-slices
-[growing_beanstalk_desc]: PnK-Beanstalk-Growing.md
-[rainbow_seeds_desc]: PnK-SpecialCrops.md#rainbow-seeds
-[blessed_earth_desc]: PnK-AlbinoMycelium.md
+[beanstalk_drops_desc]: PnK-Beanstalk-Drops
+[special_crops_desc]: PnK-SpecialCrops#rainbow-slices
+[growing_beanstalk_desc]: PnK-Beanstalk-Growing
+[rainbow_seeds_desc]: PnK-SpecialCrops#rainbow-seeds
+[blessed_earth_desc]: PnK-AlbinoMycelium
 
 [icon_lost_bean]: images/PnK/beanstalk/icon_jacks_lost_bean_inline.png
 [lost_bean_loot_chest]: images/PnK/beanstalk/pnk_lostbeans_stronghold_chest_small.png
