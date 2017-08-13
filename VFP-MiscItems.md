@@ -71,11 +71,11 @@ A jar of sand is a reusable craft-only item that is a cheap (weird?) version of 
 
 **[^Back To Top^](#)**
 
-[milk_products_desc]: VFP-Produce.md
-[food_powders_desc]: VFP-Powders.md
-[baking_overview_desc]: VFP-Bakery.md
-[pantry_storage_overview_desc]: VFP-Storage.md
-[sandwiches_overview_desc]: VFP-Sandwiches.md
+[milk_products_desc]: VFP-Produce
+[food_powders_desc]: VFP-Powders
+[baking_overview_desc]: VFP-Bakery
+[pantry_storage_overview_desc]: VFP-Storage
+[sandwiches_overview_desc]: VFP-Sandwiches
 
 [misc_items_pictured]: images/VFP/vfp_misc_items_overview.png
 [flint_cutter]: images/VFP/misc/vfp_crafting_flint_cutter.png
