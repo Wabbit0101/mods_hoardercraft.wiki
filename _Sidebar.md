@@ -1,15 +1,15 @@
 * [Upsizer (UpS)][ups]
-* [Vanilla Food Pantry (VFP)][vfp]
-* SuperBlocks and Buckets (HCB)
+* [VanillaFoodPantry (VFP)][vfp]
+* SuperBlocks (HCB)
 * Styled Blocks (StB)
 * Smart Hoppers (SmH)
-* [Pinkly Sheep (PnK)][pnk]
+* [PinklySheep (PnK)][pnk]
 * Personal Effects (PeF)
 
-[ups]: UpS.md
+[ups]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/UpS
 [ups_curse]: http://minecraft.curseforge.com/projects/upsizer-mod
 
-[vfp]: VFP.md
+[vfp]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/VFP
 [vfp_curse]: http://minecraft.curseforge.com/projects/vanillafoodpantry-mod
 
 
@@ -22,4 +22,4 @@
 [smh_curse]: http://minecraft.curseforge.com/projects/smarthoppers-mod
 
 
-[pnk]: PnK.md
+[pnk]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/PnK
