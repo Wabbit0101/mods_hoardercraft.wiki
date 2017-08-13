@@ -48,8 +48,8 @@ You might find these mappings will be useful for referencing groups of VFP and o
 
 **[^Back To Top^](#)**
 
-[baking_overview_desc]: VFP-Bakery.md#flour-and-dough
-[cheese_overview_desc]: VFP-Produce.md
+[baking_overview_desc]: VFP-Bakery#flour-and-dough
+[cheese_overview_desc]: VFP-Produce
 
 [ingredient]: images/oredict/icon_multi_ingredient.png
 [apple]: images/oredict/icon_apple.png
