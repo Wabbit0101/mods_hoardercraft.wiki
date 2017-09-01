@@ -5,7 +5,7 @@ The Pinkly Sheep mod (or PnK) was created to answer that burning question that m
 
 This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep ones, the pinkly pigs ones, the greenish-pinkish pigmen ones, and the red-is-just-a-dark-pink moo shroo ones. We even uncover the hidden pinkly in that ever-present Minecraft block: dirt. You know what's in dirt? That's right...P-I-N-K earthworms. Millieuns of them! Coincidence? We don't think so. 
 
-(Oh, and the mod also add a bunch of totally un-pink-sheep unrelated but useful stuff too.)
+(Oh, and the mod also adds a bunch of totally un-pink-sheep unrelated but useful stuff too.)
 
 ## Table of Contents
  * Getting Started

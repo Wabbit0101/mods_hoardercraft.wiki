@@ -68,11 +68,11 @@ With the prepared allium you can create Caramelized Alliums and Sauteed Allium M
 **[^Back To Top^](#)**
 
 ## Edible Cactus
-VFP allows you to prepare standard cactus for use as a direct food source. You can create Steamed Cactus Heart for use like greens in salad or on sandwiches, and you can cut and de-spine the green side pads of the block for grilling.
+VFP allows you to prepare standard cactus for use as a direct food source. You can create Steamed Cactus Heart for use like greens in salad or on sandwiches, and you can cut and de-spine the green side pads of the block for roasting.
 
 ![Crafting Steamed Cactus Heart][steamed_cactus_hearts] ![][label_steamed_cactus_hearts] (![][hunger_2pts])
 
-You can use Grilled Cactus Pads as a vegetable ingredient in many of the mod's recipes. First you need to prepare the pad for roasting like you do with Raw Vegetables. A raw cactus pad restores 4 food points (![][hunger_4pts]) and a roasted one restores 6 (![][hunger_6pts]) making them pretty good to eat all by themselves!
+You can use Roasted Cactus Pads as a vegetable ingredient in many of the mod's recipes. First you need to prepare the pad for roasting like you do with Raw Vegetables. A raw cactus pad restores 4 food points (![][hunger_4pts]) and a roasted one restores 6 (![][hunger_6pts]) making them pretty good to eat all by themselves!
 
 ![Preparing Cactus Pads][crafting_cactus_pads] ![][label_cactus_pads]
 
@@ -84,7 +84,7 @@ A Llama and Cactus Decker! Uses steamed cactus hearts like any green vegetable.
 
 ![Using Edible Cactus In Recipe 2][example2_use_edible_cactus] 
 
-A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as-is or grilled! 
+A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as-is or roasted! 
 
 ![Using Edible Cactus In Recipe 1][example1_use_edible_cactus]
 

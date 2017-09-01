@@ -1,4 +1,135 @@
 # VFP: Brewing Items
-As of: mc1.11.2-3.2 (Aug-2017)
+As of: mc1.11.2-3.2.1 (Sep-2017)
+
+VFP adds a few items to your brewing pantry. Most items are substitute ingredients or reactants but some let you create new custom potions blends. You can brew most of the new blends with either Awkward potion or Thick potion as a base; this allows you to brew our potions with glowstone dust or an equivalent (like SuperBlock's Luminesce) instead of nether warts.
+
+ * [Item Substitutions](#item-substitutions)
+ * [Potion of The Ocean Deep](#potion-of-the-ocean-deep)
+ * [Potion of Bear's Spirit I+II](#potion-of-bear-s-spirit-i-ii)
+ * [Potion of Wolf's Spirit I+II](#potion-of-wolf-s-spirit-i-ii)
+ * Miscellanea
+   * [Food Poisoning](#food-poisoning)
+   * [Raw Caffeine](#raw-caffeine)
+   * [Goood and Baaad JuJu](#goood-and-baaad-juju)
+
+You can disable _all_ of the mod's brewing extensions and recipes by setting the `potions_enabled` configuration option to `false`. Note that you will still be subject to food poisioning effects if you eat certain foods.
+
+## Item Substitutions
+Read the [New Mob Drops][pg_new_mob_drops] page to get details about the different drops referenced below.
+
+| Item | Name | For | Description |
+| :---: | :--- | :--- | :--- |
+|![Fire Proofing][icon_fire_proofing]|Fire Proofing | Magma Cream | Fire proofing is a new compound you craft from netherrack and ice blocks. Use it as a reactant to brew Fire Resistance potions. ![Crafting Fire Proofing Compound][craft_fire_proofing]|
+|![Fermented Feather][icon_fermented_feather]|Fermented Feather| Fermented Spider Eye | You craft fermented feathers from standard chicken feathers. Use it as you would fermented spider eye (many different potion effect combinations), to create an Instant Damage potion from plain water, or to convert a Luck potion into an Unluck one. ![Crafting Fermented Feathers][craft_fermented_feathers]|
+|![Bat Sonar][icon_bat_sonar]|Bat Sonar|Golden Carrot| Bat sonar is a new uncommon drop from bats. Use it as a reactant to brew Night Vision potions. |
+|![Horse Tear][icon_horse_tear]|Horse Tear|Ghast Tear| Horse tears are a new rare drop from adult horses. Use it as a reactant to brew Regeneration II potions. |
+|![Bat Poop][icon_bat_poop]|Bat Poop|Dragon's Breath| Bat poop (guano) is a new drop from bats. Use it as a reagent to convert splash potions to lingering potions. |
+|![Flower Powder][icon_flower_powder]|Flower-Power Powder|--| Flower-power powder is a compound food powder you craft from a variety of flowers. Use it to brew Luck and Goood JuJu potions. ![Crafting Flower-Power Powder][craft_flower_power]|
+|![Horse Sweat][icon_horse_sweat]|Horse Sweat|Blaze Powder| Horse sweat is a new uncommon drop from adult horses. Use it to brew Strength II potions. |
 
 **[^Back To Top^](#)**
+
+## Potion of The Ocean Deep
+Potion of The Ocean Deep, also called Water Dweller's potion, is brewed with Ink Pearl Fragments, a new VFP drop from squid. When consumed, it gives you both night vision and water breathing effects for deep water exploring and ocean build construction. Ink Fragments are pretty easy to obtain and using them saves you lots of golden carrots!
+
+![][brewing_water_dweller_potion] ==> ![][icon_water_dweller_potion] ![Potion Effects Squid][potion_water_dweller]
+
+You can brew the Water Dweller's potion with awkward potion or thick potion as a base. To create the longer-lasting version of the potion, add either a single redstone dust or another ink pearl fragment to a base potion.
+
+**[^Back To Top^](#)**
+
+## Potion of Bear's Spirit I+II
+Potion of Bear's Spirit is brewed from a crafted Polar Crystal. To craft a polar crystal you need one Polar Crystal Heart, a new VFP drop from adult polar bears. Naturally spawned polar bears are uncommon so it's difficult to obtain crystal hearts in quantities. However, if you have the PinklySheep mod installed, you can breed polar bears with salmon making the task a bit easier. Very rarely, you will find a crystal heart in an igloo loot chest.
+
+![Crafting Polar Crystal][crafting_polar_crystal] ![][label_polar_crystal]
+
+Bear's Spirit is like a personal protective damage shield in a bottle. When consumed, it gives you the attack qualities of a grown polar bear-- bascially you become one strong mean fighting machine, able to take and give lots o' pain. If you're the kind of player who likes to go hostile mob hunting the "old fashioned way" (i.e. running around in the middle of a desert at night yelling "Bring It!"), this is the potion for you.
+
+![][brewing_bears_spirit_potion] ==> ![][icon_bears_spirit_potion] ![Potion Effects Bear][potion_bears_spiritI]
+
+You can brew Bear's Spirit with either awkward potion or thick potion as a base. To make the stronger, longer-lasting Bear's Spirit II potion you must react _another_ Polar Crystal with a base Bear's Spirit potion; neither glowstone dust nor redstone dust will work. Trust us, the extra work for that 2nd crystal is worth it. Don't forget your Looting III sword!
+
+![][brewing_bears_spiritII_potion] ==> ![][icon_bears_spiritII_potion] ![Potion Effects BearII][potion_bears_spiritII]
+
+**[^Back To Top^](#)**
+
+## Potion of Wolf's Spirit I+II
+Potion of Wolf's Spirit is brewed from a crafted Wolf's Spirit item. To craft wolf's spirit you need a Wolf Spirit Essense item, a new VFP drop from adult wolves. Tamed wolves will very rarely drop the spirit essense item. If you're serious about making this potion, you'll need to hunt untamed wolves.
+
+![Crafting Wolf Spirit Item][crafting_wolf_spirit] (Note: essense comes in 3 colors which all work the same)
+
+Wolf's Spirit potion is all about the hunt, usually for other players in PvP games. When consumed, it gives you great stealth and speed for pursuit or, in a pinch, to get the heck out of a bad situation fast! If playing in the Nether dimension, combine with a fire resistance potion and you're good to go.
+
+![][brewing_wolfs_spirit_potion] ==> ![][icon_wolfs_spirit_potion] ![Potion Effects Wolf][potion_wolfs_spiritI]
+
+Like other VFP's potion blends, you can brew Wolf's Spirit with either awkward potion or thick potion as a base. To make Wolf's Spirit II potion brew any Wolf Spirit _Essense_ item with a base Wolf's Spirit potion; redstone dust will not work. 
+
+![][brewing_wolfs_spiritII_potion] ==> ![][icon_wolfs_spiritII_potion] ![Potion Effects WolfII][potion_wolfs_spiritII]
+
+**[^Back To Top^](#)**
+
+## Potion Miscellanea
+
+### Food Poisoning
+Food "poison" is an effect that combines nausea (confusion) and hunger but does NOT actually poison you. In Survival mode you cannot brew a drinkable food poison potion. Instead, you fall victim to food poisoning by eating certain foods like raw polar bear meat or raw wrapped eggs. Basically for stuff you really shouldn't eat unless it's a choice between death and possible food poisoning. The effect will typically last no longer than 1 minute.
+
+### Raw Caffeine
+Drinkable Raw Caffeine is brewed from Caffeine Mush. When consumed, raw caffeine gives you a big 60% speed boost but it also poisons you. You can brew this stimulant with either plain water or awkward potion. Raw caffeine comes in a single strength and its speed buff duration is 3 minutes (the poison lasts for a much shorter time); you cannot further boost the base potion's strength or duration. 
+
+**Tip:** For a weaker but longer-lasting speed boost without the poison, try some Golden Sugar instead.
+
+### Goood and Baaad JuJu
+Goood JuJu is our long-lasting variant for the standard Minecraft Luck potion which  has no brew recipe in Survival mode. To brew some Luck potion, react a single Flower-Power powder with Awkward potion. To convert that Luck potion into Goood JuJu for double-the-luck, add another Flower-Power powder.
+
+![Brewing Some Goood JuJu][brewing_goood_juju_potion] ==> ![][icon_goood_juju_potion] ![][potion_goood_juju]
+
+Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (which is actually the same as a Luck potion but with negative values). To get some baaad juju potion, add a Fermented Feather or Fermented Spider Eye to a Luck potion.
+
+![Brewing Some Baaad JuJu][brewing_baaad_juju_potion] ==> ![][icon_baaad_juju_potion] ![][potion_baaad_juju]
+
+**[^Back To Top^](#)**
+
+[pg_new_mob_drops]: VFP-MobDrops
+
+[craft_fire_proofing]: images/VFP/brewing/vfp_crafting_fire_proofing_compound.png
+[craft_fermented_feathers]: images/VFP/brewing/vfp_crafting_fermented_feathers_inline.png
+[craft_flower_power]: images/VFP/powders/vfp_crafting_powdered_flower_power_inline.png
+
+[icon_water_dweller_potion]: images/VFP/brewing/icon_water_dweller_potion.png
+[brewing_water_dweller_potion]: images/VFP/brewing/vfp_brewing_water_dweller_potion.png
+[potion_water_dweller]: images/VFP/brewing/vfp_potion_water_dweller_3mins.png
+
+[crafting_polar_crystal]: images/VFP/brewing/vfp_crafting_polar_crystal.png
+[label_polar_crystal]: images/VFP/brewing/vfp_label_polar_crystal.png
+[icon_bears_spirit_potion]: images/VFP/brewing/icon_bears_spirit_potion.png
+[brewing_bears_spirit_potion]: images/VFP/brewing/vfp_brewing_bears_spirit_potion.png
+[potion_bears_spiritI]: images/VFP/brewing/vfp_potion_bears_spirit_3mins.png
+[brewing_bears_spiritII_potion]: images/VFP/brewing/vfp_brewing_bears_spiritII_potion.png
+[icon_bears_spiritII_potion]: images/VFP/brewing/icon_bears_spiritII_potion.png
+[potion_bears_spiritII]: images/VFP/brewing/vfp_potion_bears_spiritII_8mins.png
+
+[crafting_wolf_spirit]: images/VFP/brewing/vfp_crafting_wolf_spirit.png
+[label_wolf_spirit]: images/VFP/brewing/vfp_label_wolf_spirit.png
+[icon_wolfs_spirit_potion]: images/VFP/brewing/icon_wolfs_spirit_potion.png
+[brewing_wolfs_spirit_potion]: images/VFP/brewing/vfp_brewing_wolfs_spirit_potion.png
+[potion_wolfs_spiritI]: images/VFP/brewing/vfp_potion_wolfs_spirit_3mins.png
+[brewing_wolfs_spiritII_potion]: images/VFP/brewing/vfp_brewing_wolfs_spiritII_potion.png
+[icon_wolfs_spiritII_potion]: images/VFP/brewing/icon_wolfs_spiritII_potion.png
+[potion_wolfs_spiritII]: images/VFP/brewing/vfp_potion_wolfs_spiritII_8mins.png
+
+[icon_fire_proofing]: images/VFP/brewing/icon_fire_proofing.png
+[icon_fermented_feather]: images/VFP/brewing/icon_fermented_feather.png
+[icon_bat_sonar]: images/VFP/drops/icon_bat_sonar.png
+[icon_horse_tear]: images/VFP/drops/icon_horse_tear.png
+[icon_horse_sweat]: images/VFP/drops/icon_horse_sweat.png
+[icon_bat_poop]: images/VFP/drops/icon_bat_poop.png
+[icon_flower_powder]: images/VFP/powders/icon_flower_powder.png
+[icon_ink_pearl_fragment]: images/VFP/drops/icon_ink_fragment.png
+
+[brewing_goood_juju_potion]: images/VFP/brewing/vfp_brewing_goood_juju_potion.png
+[icon_goood_juju_potion]: images/VFP/brewing/icon_goood_juju_potion.png
+[potion_goood_juju]: images/VFP/brewing/vfp_potion_goood_juju.png
+
+[brewing_baaad_juju_potion]: images/VFP/brewing/vfp_brewing_baaad_juju_potion.png
+[icon_baaad_juju_potion]: images/VFP/brewing/icon_baaad_juju_potion.png
+[potion_baaad_juju]: images/VFP/brewing/vfp_potion_baaad_juju.png
