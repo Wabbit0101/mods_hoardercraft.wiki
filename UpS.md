@@ -7,6 +7,10 @@ This mod does one thing-- it up-sizes or increases the max stack size per slot o
 
 Out of the box, upsizer mod will up-size items that are already stackable like signs, eggs, empty buckets, etc. However, you can also up-size items that are limited to just one item per slot by default (but first, read "the warning" below). Up-sizing is not limited to vanilla Minecraft items, you can also extend the mod's configuration to up-size items from other mods.
 
+**MC 1.12.1 Mod Requirements**
+* Minecraft 1.12.1
+* Forge (at least 1.12.1-14.22.0.2467)
+
 **MC 1.11.2 Mod Requirements**
 * Minecraft 1.11.2
 * Forge (at least 1.11.2-13.20.0.2255)
