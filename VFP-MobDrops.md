@@ -1,7 +1,7 @@
 # VFP: Mob Drops
-As of: mc1.11.2-3.2.1 (Sep-2017)
+As of: mc1.12.2-4.1.0 (Oct-2017)
 
-VFP adds new animal drops to the standard Minecraft game. The VFP drops will add to the regular drops for the large farm animals like pigs and cows, and will introduce something new for bats, squid, wolves, horses, llamas, and even polar bears. For example, if you can actually catch the little buggers, bats will give you bat meat, small bones, and even guano (yes, bat poop) for fertilizing your crops or making lingering potions.
+VFP adds many new passive mob drops and a couple hostile mob drops to the standard Minecraft game. The VFP drops will add to the regular drops for the large farm animals like pigs and cows, and will introduce something new for bats, squid, wolves, horses, llamas, ocelots, polar bears, and even guardians. For example, if you can actually catch the little buggers, bats will give you bat meat, small bones, and even guano (yes, bat poop) for fertilizing your crops or making lingering potions.
 
 Many of the new drops will be very useful if you play in peaceful mode where you cannot easily obtain some critical items, like string or slimeballs, from hostile mobs. VFP doesn't add any new base potions, but several of the new drops allow you to make new [custom potion blends][pg_brewing] of existing items.
 
@@ -13,6 +13,8 @@ Many of the new drops will be very useful if you play in peaceful mode where you
  * [Llamas](#llamas)
  * [Horses](#horses)
  * [Calves](#calves)
+ * [Ocelots](#ocelots)
+ * [Guardians](#guardians)
 
 ### Important Notes
  * Although named `upsize_meat_drops` this configuration option applies to all items normally dropped by animals. So it includes things like hide, feathers, or wool as well as meat.
@@ -20,7 +22,8 @@ Many of the new drops will be very useful if you play in peaceful mode where you
  * Any animal that can drop bones is affected by the `include_bone_drops` configuration option.
  * Drops are usually exclusive to adult animals. Calf Stomach Lining is the notable exception as it's dropped by adolescent cows _only_.
  * Many new items are not dropped _ever_ if the animal is on fire when it dies (typically from lava or a tool with Fire Aspect enchant). These items are flagged as such.
- * Meat will usually be dropped as the cooked version if the animal is on fire when it dies.
+ * Meat will usually be dropped as a cooked version if the animal is on fire when it dies.
+ * Ocelot drops are _living_ drops; you must keep the animal alive and healthy to obtain.
 
 ### Butchering Tools
 To ensure you always get the new animal drops, use a butchering tool; otherwise, the new items may or may not get dropped as that's randomly selected by the game. A Butchering Axe is very easy to make but has a fairly limited durability and cannot be enchanted. Note that a butchering axe is effective only on animals and squash like pumpkins and melons. You cannot use it as a weapon against other players or against hostile mobs (no matter what the tooltip says).
@@ -129,6 +132,43 @@ Related configuration: `include_calf_drops`.
 
 **[^Back To Top^](#)**
 
+## Ocelots
+Related configuration: `include_ocelot_drops`.
+
+**Note #1:** ocelots will not drop _any_ of these items if they've been tamed, are in poor health (health less than 1/3 max), or are fed anything other than raw pufferfish.
+
+|Item|Name|Loot|Luck|Axe|Description|
+|:---:|:---|:---:|:---:|:---:|:---|
+|![][icon_felis_life]|Felis Life Essence|-|-|-|Living drop from untamed ocelets that are fed pufferfish. Used to reanimate villagers from dropped zombie villager's souls and to brew [potions of Undying][pg_brewing]. |
+
+Neither luck nor looting have an effect on the amount of life essence you get from an ocelot. The only way to possibly increase the drop rate is with the special "Bane of Ocelots" pufferfish dropped occasionally by Creepers. **Tip:** Try to _slow down_ the ocelot with a potion of slowness or other means, before feeding it the pufferfish.
+
+**[^Back To Top^](#)**
+
+## Guardians
+Related configuration: `include_guardian_drops`, `exclude_guardian_meat`.
+
+**Note #1:** these drops are for regular guardians only, _not_ the boss elder guardians. 
+
+**Note #2:** because guardians are hostile mobs, a Butchering Axe is ineffective. Use a proper weapon with looting if trying to get special drops.
+
+|Item|Name|Loot|Luck|Axe|Description|
+|:---:|:---|:---:|:---:|:---:|:---|
+|![][icon_guardian_meat]|Guardian Meat|y|-|-|Meat dropped from guardians. If eaten raw, will give a player food poisoning about 25% of the time; best to cook before eating. Cooked food points: ![][hunger_8pts].|
+|![][icon_guardian_scales]|Scales|-|-|-|Guardian tail and fin scales. Use scales to create shulker boxes. If VFP is the only change to standard guardian drop tables, scales can replace prismarine shard drops about 50% of the time (so shard drops are reduced by same amount).|
+
+**[^Back To Top^](#)**
+
+## Zombie Villagers
+Related configuration: `include_ocelot_drops`.
+
+|Item|Name|Loot|Luck|Axe|Description|
+|:---:|:---|:---:|:---:|:---:|:---|
+|![][icon_tainted_soul]|Tainted Soul|-|-|-|Special item dropped by zombie villagers rarely. Use to reanimate villagers when combined with an ocelot's Life Essence. |
+
+
+**[^Back To Top^](#)**
+
 [pg_brewing]: VFP-Brewing
 
 [hunger_4pts]: images/HUD/hunger_4pts.png
@@ -166,3 +206,11 @@ Related configuration: `include_calf_drops`.
 [icon_fleece_block]: images/VFP/drops/icon_llama_fleece_cream.png
 
 [icon_calf_stomach]: images/VFP/drops/icon_calf_stomach.png
+
+[icon_felis_life]: images/VFP/drops/icon_felis_life.png
+[icon_tainted_soul]: images/VFP/drops/icon_tainted_soul_vanishing2.png
+
+[icon_guardian_meat]: images/VFP/drops/icon_guardian_meat.png
+[icon_guardian_scales]: images/VFP/drops/icon_guardian_scales.png
+[icon_chem_sac]: images/VFP/drops/icon_chem_sac.png
+[crafting_orange_shulkerbox]: images/VFP/drops/vfp_crafting_shulkerbox_from_guardian_scales.png

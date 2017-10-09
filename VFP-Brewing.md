@@ -1,5 +1,5 @@
 # VFP: Brewing Items
-As of: mc1.11.2-3.2.1 (Sep-2017)
+As of: mc1.12.2-4.1.0 (Oct-2017)
 
 VFP adds a few items to your brewing pantry. Most items are substitute ingredients or reactants but some let you create new custom potions blends. You can brew most of the new blends with either Awkward potion or Thick potion as a base; this allows you to brew our potions with glowstone dust or an equivalent (like SuperBlock's Luminesce) instead of nether warts.
 
@@ -7,6 +7,7 @@ VFP adds a few items to your brewing pantry. Most items are substitute ingredien
  * [Potion of The Ocean Deep](#potion-of-the-ocean-deep)
  * [Potion of Bear's Spirit I+II](#potion-of-bear-s-spirit-i-ii)
  * [Potion of Wolf's Spirit I+II](#potion-of-wolf-s-spirit-i-ii)
+ * [Potion of Undying](#potion-of-undying)
  * Miscellanea
    * [Food Poisoning](#food-poisoning)
    * [Raw Caffeine](#raw-caffeine)
@@ -39,7 +40,7 @@ You can brew the Water Dweller's potion with awkward potion or thick potion as a
 **[^Back To Top^](#)**
 
 ## Potion of Bear's Spirit I+II
-Potion of Bear's Spirit is brewed from a crafted Polar Crystal. To craft a polar crystal you need one Polar Crystal Heart, a new VFP drop from adult polar bears. Naturally spawned polar bears are uncommon so it's difficult to obtain crystal hearts in quantities. However, if you have the PinklySheep mod installed, you can breed polar bears with salmon making the task a bit easier. Very rarely, you will find a crystal heart in an igloo loot chest.
+Potion of Bear's Spirit is brewed from a crafted Polar Crystal. To craft a polar crystal you need one Polar Crystal Heart, a new VFP drop from adult polar bears. Naturally spawned polar bears are uncommon so it's difficult to obtain crystal hearts in quantities. However, if you have the PinklySheep mod installed, you can breed polar bears with salmon making the task a bit easier. Very rarely, you can find a crystal heart in an igloo loot chest.
 
 ![Crafting Polar Crystal][crafting_polar_crystal] ![][label_polar_crystal]
 
@@ -54,17 +55,30 @@ You can brew Bear's Spirit with either awkward potion or thick potion as a base.
 **[^Back To Top^](#)**
 
 ## Potion of Wolf's Spirit I+II
-Potion of Wolf's Spirit is brewed from a crafted Wolf's Spirit item. To craft wolf's spirit you need a Wolf Spirit Essense item, a new VFP drop from adult wolves. Tamed wolves will very rarely drop the spirit essense item. If you're serious about making this potion, you'll need to hunt untamed wolves.
+Potion of Wolf's Spirit is brewed from a crafted Wolf's Spirit item. To craft wolf's spirit you need a Wolf Spirit Essence item, a new VFP drop from adult wolves. Tamed wolves will very rarely drop the spirit essence item. If you're serious about making this potion, you'll need to hunt untamed wolves.
 
-![Crafting Wolf Spirit Item][crafting_wolf_spirit] (Note: essense comes in 3 colors which all work the same)
+![Crafting Wolf Spirit Item][crafting_wolf_spirit] (Note: essence comes in 3 colors which all work the same)
 
 Wolf's Spirit potion is all about the hunt, usually for other players in PvP games. When consumed, it gives you great stealth and speed for pursuit or, in a pinch, to get the heck out of a bad situation fast! If playing in the Nether dimension, combine with a fire resistance potion and you're good to go.
 
 ![][brewing_wolfs_spirit_potion] ==> ![][icon_wolfs_spirit_potion] ![Potion Effects Wolf][potion_wolfs_spiritI]
 
-Like other VFP's potion blends, you can brew Wolf's Spirit with either awkward potion or thick potion as a base. To make Wolf's Spirit II potion brew any Wolf Spirit _Essense_ item with a base Wolf's Spirit potion; redstone dust will not work. 
+Like other VFP's potion blends, you can brew Wolf's Spirit with either awkward potion or thick potion as a base. To make Wolf's Spirit II potion brew any Wolf Spirit _Essence_ item with a base Wolf's Spirit potion; redstone dust will not work. 
 
 ![][brewing_wolfs_spiritII_potion] ==> ![][icon_wolfs_spiritII_potion] ![Potion Effects WolfII][potion_wolfs_spiritII]
+
+**[^Back To Top^](#)**
+
+## Potion of Undying
+Potion of Undying is brewed from a crafted Phoenix Feather item and [Goood JuJu potion](#goood-and-baaad-juju). To create a phoenix feather you need three(3) [Felis Life Essence][pg_new_mob_drops] items and three special feathers. VFP's own Colored Feather is considered a special feather as is PinklySheep's parrot feathers and Animania's peacock feathers.
+
+![Crafting Phoenix Feather][crafting_phoenix_feather] -or- ![][crafting_phoenix_feather_pnk]
+
+When you drink an undying potion, _your damage resistance is increased five-fold,_ making you invincible to standard game mob damage for the duration of the effect. As there is no way to predict how modded hostile mobs affect a player, you'll just have to give the potion a try in a controlled situation (as "controlled" as any hostile encounter can be) and see if it helps. At worse, the undying potion should reduce the damage you take significantly. To make a longer lasting potion, brew a single Felis Life Essence into the standard Undying potion.
+
+![][brewing_undying_potion] ==> ![][icon_undying_potion] ![Potion Effects Undying][potion_undying]
+
+**Warning:** The potion of undying contains standard Minecraft effects-- so drinking a regular bucket of milk while it's active _will_ remove all these effects immediately! Instead of a bucket of milk, drink a _bottle of milk_ or better yet, a bottle of Muscle Milk. These two items will remove only negative potion effects, and leave ones like damage resistance and luck unchanged.
 
 **[^Back To Top^](#)**
 
@@ -116,6 +130,12 @@ Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (whi
 [brewing_wolfs_spiritII_potion]: images/VFP/brewing/vfp_brewing_wolfs_spiritII_potion.png
 [icon_wolfs_spiritII_potion]: images/VFP/brewing/icon_wolfs_spiritII_potion.png
 [potion_wolfs_spiritII]: images/VFP/brewing/vfp_potion_wolfs_spiritII_8mins.png
+
+[crafting_phoenix_feather]: images/VFP/brewing/vfp_crafting_phoenix_feathers.png
+[crafting_phoenix_feather_pnk]: images/VFP/brewing/vfp_crafting_phoenix_feathers_PnK.png
+[icon_undying_potion]: images/VFP/brewing/icon_undying_potion.png
+[brewing_undying_potion]: images/VFP/brewing/vfp_brewing_undying_potion.png
+[potion_undying]: images/VFP/brewing/vfp_potion_undying_default.png
 
 [icon_fire_proofing]: images/VFP/brewing/icon_fire_proofing.png
 [icon_fermented_feather]: images/VFP/brewing/icon_fermented_feather.png

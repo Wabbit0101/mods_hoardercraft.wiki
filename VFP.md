@@ -14,7 +14,8 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
  * Principal
    * [Bakery Items][pg_baked_goods]
    * [Vegetables][pg_vegetables]
-   * [Finger Foods (Kebabs and Nuggets)][pg_finger_foods]
+   * [Nuggets and Nugget-Meals][pg_nuggets]
+   * [Kebabs][pg_kebabs]
    * [Sandwiches on Deck!][pg_sandwiches]
    * [Stuffed Tatoes][pg_stuffed_tatoes]
    * [Junk Food!][pg_junkfood]
@@ -33,7 +34,8 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
 [pg_additives]: VFP-Additives
 [pg_portions]: VFP-Portions
 [pg_portions_bitsofbuckets]: VFP-Portions#bucket-break-ups
-[pg_finger_foods]: VFP-Kebabs
+[pg_kebabs]: VFP-Kebabs
+[pg_nuggets]: VFP-Nuggets
 [pg_baked_goods]: VFP-Bakery
 [pg_food_powders]: VFP-Powders
 [pg_sandwiches]: VFP-Sandwiches

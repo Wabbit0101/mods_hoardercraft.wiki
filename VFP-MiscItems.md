@@ -1,5 +1,5 @@
 # VFP: Miscellaneous Items
-As of: mc1.11.2-3.2 (Aug-2017)
+As of: mc1.12.2-4.1.0 (Oct-2017)
 
 One of the main tenants of the VanillaFoodPantry mod is to use as many of the vanilla or un-modded game's foodstuffs, plants, and tools as possible to create a variety of reasonably believable products. The mod does not include any new custom machines for example; instead it uses the basic crafting workbench and furnace that all players have.
 
@@ -71,6 +71,13 @@ A jar of sand is a reusable craft-only item that is a cheap (weird?) version of 
 
 **[^Back To Top^](#)**
 
+### Colored Feathers
+A colored feather is a dyed feather you use to create Phoenix Feathers for potions of Undying. If you play with the Animania mod, this item is a vanilla-based substitute for the special peacock feathers in the phoenix feather recipe. Note that a standard chicken feather is required in the recipe though you can substitute same-colored modded dyes for each the standard dyes shown below.
+
+![Colored Feather Recipe][colored_feather]
+
+**[^Back To Top^](#)**
+
 [milk_products_desc]: VFP-Produce
 [food_powders_desc]: VFP-Powders
 [baking_overview_desc]: VFP-Bakery
@@ -94,3 +101,4 @@ A jar of sand is a reusable craft-only item that is a cheap (weird?) version of 
 [jar_of_sand_label]: images/VFP/misc/vfp_label_sandjar.png
 [sandwich_press]: images/VFP/misc/vfp_crafting_sandwich_press.png
 [sandwich_press_label]: images/VFP/misc/vfp_label_sandwich_press.png
+[colored_feather]: images/VFP/misc/vfp_crafting_colored_feather.png

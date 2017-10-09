@@ -2,21 +2,21 @@
 As of: mc1.11.2-3.2.1 (Sep-2017)
 
 ## Simply Mashed
-VFP adds two types of flavored mashed potatoes for you to make with regular baked potatoes: Pink Mash made with Beet Powder, and Klingon or Green Mash made with Cactus Powder. Both restore 7 food points (![][hunger_7pts]) with the same saturation as the baked potato.
+VFP adds two flavored mashed potatoes for you to make with regular baked potatoes: Pink Mash made with Beet Powder, and Klingon or Green Mash made with Cactus Powder. Both restore 7 food points (![][hunger_7pts]) with the same saturation as a baked potato.
 
 ![Crafting Pink Mash][crafting_pink_mash] ![][label_pink_mash]
 
 ![Crafting Klingon Mash][crafting_klingon_mash] ![][label_klingon_mash]
 
 ### Wilder Mash
-If you have the Pinkly Sheep mod installed, you can also create Wilder Mash from a pair of roasted wild potatoes and some dabs of butter and milk. This mashed potato restores 9 food points (![][hunger_9pts]) with even longer-lasting saturation.
+If you have the Pinkly Sheep mod installed, you can also make Wilder Mash from a pair of roasted wild potatoes and some dabs of butter and milk. This mashed potato restores 9 food points (![][hunger_9pts]) with even longer-lasting saturation.
 
 ![Crafting Wilder Mash][crafting_wilder_mash] ![][label_wilder_mash]
 
 **[^Back To Top^](#)**
 
 ## Well-Stuffed
-A Well-Stuffed Potato is a very rich potato mash made from baked potato mixed with oodles of buttery, creamy goodness. The creamed mashed potato is then stuffed back into the skin of the original baked potato.  Note that the bottled ingredient below is Heavy Cream, not Milk. A basic stuffed potato is a multi-use food that gives you up to two servings that restore at least 6 food points (**2x** ![][hunger_6pts]) for a total of 12 points.
+A Well-Stuffed Potato is a very rich potato mash made from baked potato mixed with oodles of buttery, creamy goodness. The creamed mashed potato is then stuffed back into the skin of the original baked potato.  Note that the bottled ingredient below is Heavy Cream, not milk. A basic stuffed potato is a multi-use food that gives you up to two servings that restore at least 6 food points (**2x** ![][hunger_6pts]) for a total of 12 points.
 
 ![Crafting Stuffed Potato][crafting_stuffed_tato] ![][label_stuffed_tato]
 
