@@ -1,4 +1,4 @@
-# PnK: Special Crops
+# Special Crops
  * [Albino Melons](#albino-melons)
  * [Wild Pinkly Potatoes](#wild-potatoes)
  * [Albino Pods](#albino-pods)
@@ -15,9 +15,9 @@ To obtain the seed of an albino melon plant for farming, you MUST allow the orig
 (On Left) Melon seedling found after spaming a grass area with pinkly poo. (On Right) An albino melon farm.
 
 #### Rainbow Slices
-Rainbow slices are the edible fruit drops of an albino melon plant. Every slice restores 5 hunger points(![][_5pts]) immediately, has a very high saturation value, and a 30 sec saturation buff (which restores even more hunger and health). There are several types of rainbow slices as indicated by their different colors. When eaten, some types have additional beneficial effects such as instant health regeneration or good luck. These special slices are always edible and their bonus effect is shown in their tooltips. Note that a bonus effect's duration depends on the type of the effect; the duration can also vary based on what potions are in effect when a player eats the rainbow slice.
+Rainbow slices are the edible fruit drops of an albino melon plant. Every slice restores 5 hunger points(![][_5pts]) immediately, has a very high saturation value, and a 2 min saturation buff (which restores even more hunger and health). There are several types of rainbow slices as indicated by their different colors. When eaten, some types have additional beneficial effects such as instant health regeneration or good luck. These special slices are always edible and their bonus effect is shown in their tooltips. Note that a bonus effect's duration depends on the type of the effect; the duration can also vary based on what potions are in effect when a player eats the rainbow slice.
 
-![Dropped Rainbow Slices][rainbow_slices_sample]  Example Bonus: ![Regeneration Slice][rainbow_tooltip_1]
+![Dropped Rainbow Slices][rainbow_slices_sample]  ![Regeneration Slice][rainbow_tooltip_1]
 
 **[^Back To Top^](#)**
 

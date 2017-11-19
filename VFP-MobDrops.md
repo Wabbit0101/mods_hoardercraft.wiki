@@ -1,4 +1,4 @@
-# VFP: Mob Drops
+# Mob Drops
 As of: mc1.12.2-4.1.0 (Oct-2017)
 
 VFP adds many new passive mob drops and a couple hostile mob drops to the standard Minecraft game. The VFP drops will add to the regular drops for the large farm animals like pigs and cows, and will introduce something new for bats, squid, wolves, horses, llamas, ocelots, polar bears, and even guardians. For example, if you can actually catch the little buggers, bats will give you bat meat, small bones, and even guano (yes, bat poop) for fertilizing your crops or making lingering potions.
@@ -98,7 +98,7 @@ Related configuration: `include_llama_drops`, `exclude_llama_meat`, `llamas_drop
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|
 |![][icon_llama_meat]|Llama Meat|-|-|y|Llama meat. Dropped from adult llamas only. Cooked food points: ![][hunger_7pts].|
-|![][icon_fleece_block]|Fleece|-|-|-|Llama fleece blocks. Dropped from adult llamas only. Each block produces 6 strings. Not dropped if llama is on fire at death. |
+|![][icon_fleece_block]|Fleece|-|-|-|Llama fleece blocks. Dropped from adult llamas only. Each block produces 6 strings. Not dropped if llama is on fire at death. There are four types of fleece blocks, one for each coloring variant of llamas. |
 |![][icon_bone]|Bone|y|y|y|Up to two(2) bones can drop from an adult llamas if none have been dropped by other mods.|
 
 **[^Back To Top^](#)**
@@ -155,16 +155,19 @@ Related configuration: `include_guardian_drops`, `exclude_guardian_meat`.
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|
 |![][icon_guardian_meat]|Guardian Meat|y|-|-|Meat dropped from guardians. If eaten raw, will give a player food poisoning about 25% of the time; best to cook before eating. Cooked food points: ![][hunger_8pts].|
-|![][icon_guardian_scales]|Scales|-|-|-|Guardian tail and fin scales. Use scales to create shulker boxes. If VFP is the only change to standard guardian drop tables, scales can replace prismarine shard drops about 50% of the time (so shard drops are reduced by same amount).|
+|![][icon_guardian_fins]|Tail Fins|-|-|-|Guardian tail fins. Use guardian fins to create shulker boxes. If VFP is the only change to standard guardian drop tables, fins will replace prismarine shard drops about 50% of the time (so shard drops are reduced by same amount).|
+|![][icon_guardian_airsac]|Air Sac|-|-|-|Air or Lung sacs dropped by regular guardians. Right-click to refill your air supply under water with a short-term water-breathing potion buff. Each air sac has 4 uses or "puffs" before it's used up.|
 
 **[^Back To Top^](#)**
 
 ## Zombie Villagers
 Related configuration: `include_ocelot_drops`.
 
+**Note #1:** these drops are linked to ocelot drop configuration as they require ocelot essence drops to be of any use.
+
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|
-|![][icon_tainted_soul]|Tainted Soul|-|-|-|Special item dropped by zombie villagers rarely. Use to reanimate villagers when combined with an ocelot's Life Essence. |
+|![][icon_tainted_soul]|Tainted Villager Soul|-|-|-|Special item dropped by zombie villagers rarely. Use to reanimate villagers when combined with an ocelot's Life Essence. |
 
 
 **[^Back To Top^](#)**
@@ -211,6 +214,6 @@ Related configuration: `include_ocelot_drops`.
 [icon_tainted_soul]: images/VFP/drops/icon_tainted_soul_vanishing2.png
 
 [icon_guardian_meat]: images/VFP/drops/icon_guardian_meat.png
-[icon_guardian_scales]: images/VFP/drops/icon_guardian_scales.png
-[icon_chem_sac]: images/VFP/drops/icon_chem_sac.png
+[icon_guardian_fins]: images/VFP/drops/icon_guardian_fins.png
+[icon_guardian_airsac]: images/VFP/drops/icon_guardian_airsac.png
 [crafting_orange_shulkerbox]: images/VFP/drops/vfp_crafting_shulkerbox_from_guardian_scales.png

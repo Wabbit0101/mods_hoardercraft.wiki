@@ -1,4 +1,4 @@
-# VFP: Kebabs
+# Kebabs
 As of: mc1.12.2-4.1.0 (Oct-2017)
 
 VFP includes an assortment of Kebabs. Like the other finger foods in the mod, kebabs are based on standard Minecraft items and let you create slighty different variants of a base food recipe, namely "bits of grilled or roasted food on a stick."
