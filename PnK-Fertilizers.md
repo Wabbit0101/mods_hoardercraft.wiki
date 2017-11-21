@@ -8,7 +8,7 @@
  * [Compost Blobs](#compost-blobs)
  * [Miracle Tree Grow](#miracle-tree-grow)
  * [Fecundity Dust](#fecundity-dust)
- * [Sludge Renew!](#sludge-renew-)
+ * [Sludge Renew!](#sludge-renew)
 
 
 ## Animal Waste

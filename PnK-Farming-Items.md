@@ -6,6 +6,8 @@ The table below gives a quick overview for most of the new farming-related items
  * [Slurry](#slurry-roll-call)
  * [Blocks](#blocks-roll-call)
  * [Fertilizers](#fertilizer-roll-call)
+ * [Special Crops](#crops-roll-call)
+ * [Fungi](#fungi-roll-call)
 
 ## 'Poo' Roll Call
 We could probably also name this mod "Cacacraft" for the great emphasis it places on the back-end business of farm animals. As on real farms, this stuff should help your crops flourish, and it has many other beneficial uses. Through the mod's GUI configuration, you can control if a particular animal class drops poo and at what frequency. The default settings should be adequate for most single and multi-player game environments. Read the [Fertilizers page][fertilizers_pg] for detailed usage information.
@@ -85,19 +87,34 @@ Many of the animal "[Poo](#)" items are also viable crop and plant fertilizers. 
 |![Sludge Renew!][sludge_renew]|[Sludge Renew!][sludge_renew_details]|A super anti-fertilizer used to affect Sludge blocks so they do not form Condemned Earth. You can also apply it to plain dirt or farmland to produce Dirty Dirt for farming wild potatoes, or against cacti to grow giant cacti.|
 |![Beanstalk Grow!][beanstalk_grow]|[Beanstalk Grow!][beanstalk_grow_details]|Special super-fertilizer used to feed viable beanstalk saplings. Required to grow sapling to final beanstalk. |
 
-**[^Back To Top^](#)*
+**[^Back To Top^](#)**
 
 ## Crops Roll Call
+Read the [Special Crops page][special_crops_pg] for detailed crop growing information.
+
+|Item|Name|Description
+|:---|:---|:---|
+|![Albino Melons][albino_melon_b]|[Albino Melons][albino_melon_details]|A random seedling generated when you apply Pinkly Poo to a dirt or grass area. Each seedling produces one albino melon which when harvested, drops 2-4 Rainbow Slices which make an excellent food source when mob hunting or dungeon looting as they carry a hefty saturation boost (among other beneficial effects) for players. |
+|![Wild Potatoes][wild_potatoes]|[Wild Pinkly Potatoes][wildpotatoes_details]|A random seedling generated when you apply Pinkly Poo to a Dirty Dirt area. As a food source, all wild potatoes are more nutritious and hardy than standard potatoes and they come in a variety of sub-types natural to different biomes. However, you'll really want to farm wild potatoes for their unique enzyme extracts from which you craft items like Fecundity Dust and Altitude Dust. |
+|![Rainbow Seed Pods][albino_pod]|[Albino Pods][albino_pod_details]|Only found under the bark knots of grown beanstalks, albino pods drop 1-2 Rainbow Seeds when harvested, and sometimes, very rarely, a hidden Lost Bean. |
+|![Tainted Warts][tainted_warts]|[Tainted Souls Wart][tainted_warts_desc]|An odd fungi that grows spontaneously from very Slurry-saturated Darkened Soul Sand. You'll want to farm these warts to get a supply of Darkened Eyes for Mob-Zappers or to brew Withering Potion for some tipped arrows. |
+|![][toxic_carrot] ![][toxic_potato]|Various [Toxic Crops][toxic_crops_desc]|What you get when you apply some form of poison or infestation to a regular crop like carrots, wheat, or potatoes. Toxic crops are mostly used as an ingredient for brewing poison and damage potions and as a putrifying agent; however, the different crops can also have other unique uses. None of the toxic crops are edible. |
 
 **[^Back To Top^](#)**
 
 ## Fungi Roll Call
+
+|Item|Name|Description
+|:---|:---|:---|
+|![Pinkly Shroom][pinkly_shroom]|Pinkly Mushroom|One of two new mushrooms that grows on Pinkly Mycelium naturally, or can be generated manually by applying Moo Shroo Poo to dirt. The teeny tiny version of the Giant Pinkly Mushrooms. Wash to eat. |
+|![Moo Shroom][moo_shroom]|Moo Shroo Poo Fungi|The second mushroom that grows naturally on Pinkly Mycelium. Not good for eating; use it to brew Hallucingenics and for decoration.|
 
 **[^Back To Top^](#)**
 
 [beanstalk_overview_desc]: PnK-Beanstalk-Overview
 [howto_farm_squirmies_desc]: PnK-Farming-Squirmies
 [fertilizers_pg]: PnK-Fertilizers
+[special_crops_pg]: PnK-SpecialCrops
 [manure_details]: PnK-Fertilizers#manure
 [pinklypoo_details]: PnK-Fertilizers#pinkly-poo-of-rainbow-awesomeness
 [toxic_details]: PnK-Fertilizers#toxic-manure
@@ -108,6 +125,11 @@ Many of the animal "[Poo](#)" items are also viable crop and plant fertilizers. 
 [fecund_dust_details]: PnK-Fertilizers#fecundity-dust
 [sludge_renew_details]: PnK-Fertilizers#sludge-renew
 [beanstalk_grow_details]: PnK-Beanstalk-Growing#crafting-beanstalk-grow
+[albino_melon_details]: PnK-SpecialCrops#albino-melons
+[wildpotatoes_details]: PnK-SpecialCrops#wild-potatoes
+[albino_pod_details]: PnK-SpecialCrops#albino-pods
+[tainted_warts_desc]: PnK-SoulsWart
+[toxic_crops_desc]: PnK-SpecialCrops#toxic-crops
 
 [cow_poop]: images/PnK/farming/icon_cow_poop.png
 [toxic_poop]: images/PnK/farming/icon_toxic_poop.png
@@ -160,3 +182,13 @@ Many of the animal "[Poo](#)" items are also viable crop and plant fertilizers. 
 [fetid_log_b]: images/PnK/farming/icon_fetid_log.png
 [rotting_haybale_b]: images/PnK/farming/icon_rotting_haybale.png
 [condemned_earth_b]: images/PnK/farming/icon_condemned_earth_block.png
+
+[albino_melon_b]: images/PnK/farming/icon_albino_melon_block.png
+[wild_potatoes]: images/PnK/farming/icon_mix_wildpotatoes.png
+[albino_pod]: images/PnK/beanstalk/icon_rainbow_seed_pod.png
+[tainted_warts]: images/PnK/farming/icon_soul_wart.png
+[toxic_carrot]: images/PnK/farming/icon_toxic_carrot_inline.png
+[toxic_potato]: images/PnK/farming/icon_toxic_potato_inline.png
+
+[pinkly_shroom]: images/PnK/farming/icon_pinkly_shroom.png
+[moo_shroom]: images/PnK/farming/icon_mooshroo_fungi.png

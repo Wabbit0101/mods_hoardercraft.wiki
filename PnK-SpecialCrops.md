@@ -1,4 +1,4 @@
-# Special Crops
+## Table of Contents
  * [Albino Melons](#albino-melons)
  * [Wild Pinkly Potatoes](#wild-potatoes)
  * [Albino Pods](#albino-pods)
