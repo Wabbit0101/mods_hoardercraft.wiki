@@ -1,4 +1,4 @@
-# PnK: Ores (Summary)
+# Ores Summary
 The table below gives a quick overview for most of the new ores and their related-items that you'll find in PinklySheep. You can disable the generation of all these blocks by changing the appropriate configuration option.
 
 ## Ores Roll Call
@@ -14,8 +14,8 @@ The table below gives a quick overview for most of the new ores and their relate
 
 |Item|Name|Source|Description
 |:---:|:---|:---|:---|
-|![][quartz_fragment]|Quartz Fragment|Netherrack Gravel, Ancient Netherrack| Small pieces of a quartz crystal that is the main drop from Netherrack Gravel. Combine 6 pieces to create a vanilla quartz gem or use in recipes where only want a "touch" o' quartz. Occasionally dropped by witches and zombie-pigmen.|
-|![][lapis_fragment]|Lapis Lazuli Fragment|Ancient Netherrack| Small pieces of a lapis crystal. Combine 6 pieces to create a vanilla lapis gem or use in various mod recipes. Occasionally dropped by witches and baby zombies.|
+|![][quartz_fragment]|Quartz Fragment|Netherrack Gravel, Ancient Netherrack| Small pieces of a quartz crystal that is dropped from Netherrack Gravel. Combine 6 pieces to create a vanilla quartz gem or use in recipes where only want a "touch" o' quartz. Also occasionally dropped by witches and zombie-pigmen.|
+|![][lapis_fragment]|Lapis Lazuli Fragment|Ancient Netherrack| Small pieces of a lapis crystal dropped rarely from ancient netherrack. Combine 6 pieces to create a vanilla lapis gem or use in various mod recipes. Also sometimes dropped by witches and baby zombies.|
 |![][nether_crystal]|Nether Crystals|Ancient Netherrack| Small crystalline pieces of the original materials that formed the nether. Dropped only from Ancient Netherrack. Comes in different weights. You can craft/convert the lower weight crystals directly to Dense Netherrack Dust. Heavier crystals must be broken down into smaller standard sized crystals first. Use as explosive charge for Boss Eggnades. |
 |![][netherrack_dust]|Dense Netherrack Dust|Ancient Netherrack, Nether Crystals| The dust of Nether Crystals. Use as furnace fuel (one dust can smelt 4 full stacks of items), or as the fuel component in Pinkly Eggnades. |
 |![][ancient_iron]|Old Iron|Ancient Netherrack| A small dense clump of original iron that coalesced as the nether materials terraformed into netherrack. (You really can't make this stuff up.) Dropped only from Ancient Netherrack, and like Nether Crystal, comes in different weights. You can convert the lighter weight clumps to standard iron nuggets directly (no smelting needed). |
