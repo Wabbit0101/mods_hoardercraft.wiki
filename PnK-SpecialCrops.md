@@ -19,6 +19,10 @@ Rainbow slices are the edible fruit drops of an albino melon plant. Every slice 
 
 ![Dropped Rainbow Slices][rainbow_slices_sample]  ![Regeneration Slice][rainbow_tooltip_1]
 
+You can convert many enhanced rainbow slices into their equivalent potions. Just put the rainbow slice into your brewing stand with some prepared Awkward potion.
+
+![Brewing Rainbow-Sourced potions][brewing_rainbow_potion]
+
 **[^Back To Top^](#)**
 
 ## Wild Potatoes
@@ -65,7 +69,7 @@ Toxic version of regular wheat. Difficult to reproduce via farming due to typica
 #### ![][icon_toxic_potato] Toxic Potatoes
 Toxic version of a regular potato. When harvested will drop a poisonous potato and most times a toxic potato replant tuber so you can use a toxic potato farm as a reliable source of poisoned potatoes. Will be difficult to sustain solely on replant tubers as they are dropped only ~80% of the time. The best way to create large amounts of toxic potatoes is to poison a field of regular potatoes directly. Brew toxic potatoes to create potions of poison from water or awkward potion.
 
-#### Oozy Beets (under development)
+#### Oozy Beets (in development)
 Toxic version of regular beet root plants.
 
 **[^Back To Top^](#)**
@@ -98,6 +102,7 @@ Souls wart has a variety of uses. For example, you can use it to create Darkened
 [rainbow_tooltip_2]: images/PnK/farming/pnk_rainbow_slice_tooltip_2.png
 [rainbow_seeds_crafting]: images/PnK/farming/pnk_crafting_rainbow_seeds.png
 [rainbow_seeds_label]: images/PnK/farming/pnk_label_rainbow_seeds.png
+[brewing_rainbow_potion]: images/PnK/brewing/pnk_brewing_rainbow_slice_potion.png
 
 [farming_souls_wart]: images/PnK/farming/pnk_farming_souls_wart_1c.png
 [farming_toxic_crops]: images/PnK/farming/pnk_toxic_crops_garden_small.png

@@ -1,5 +1,5 @@
 # Pinkly Sheep
-As of: mc1.12.2-4.0b1 (Oct-2017)
+As of: mc1.12.2-4.0b1 (Feb-2018)
 
 The Pinkly Sheep mod (or PnK) was created to answer that burning question that many a Minecraft player throughout the ages has asked: "What good are these super-duper rare spawned pink sheep? Is there some specialness to this 'generated' pink? Why not green or yellow sheep or maybe just a giant mutton sandwich?" Shortly thereafter most super-duper rare sheep are murdered so said player can see if a really epic drop is forthcoming...sadly none ever was. UNTIL NOW!
 
@@ -14,9 +14,13 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
      * [Special Crops][pg_special_crops]
    * [New Ores][pg_ores_worldgen]
      * [Bleaching Ore][pg_ores_bleach]
+ * [Pinkly Eggs][pg_pinkly_eggs]
+   * [Eggnades and Mob-Zappers?][pg_eggnades]
+   * [Squishies Slingshot][pg_slingshot]
+   * [Melee Weaponry][pg_melee_weaponry]
  * Miscellaneous
    * [Curatives][pg_curatives]
-   * Enchantments
+   * [Enchantments][pg_enchantments_overview]
  * [Beanstalks!][pg_beanstalk_overview]
    * [Beanstalk Drops][pg_table_beanstalk_drops]
    * [Lost Beans][pg_lost_beans]
@@ -34,12 +38,19 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 [pg_ores_bleach]: PnK-BleachingOre
 [pg_curatives]: PnK-Curatives
 
+[pg_pinkly_eggs]: PnK-PinklyEggs
+[pg_eggnades]: PnK-PinklyEggs#eggnades
+[pg_melee_weaponry]:  PnK-PinklyEggs#melee-weaponry
+[pg_slingshot]: PnK-PinklyEggs#squishies-slingshot
 
 [pg_beanstalk_overview]: PnK-Beanstalk-Overview
 [pg_table_beanstalk_drops]: PnK-Beanstalk-Drops
 [pg_lost_beans]: PnK-Beanstalk-LostBeans
 [pg_ffff_keys]: PnK-Beanstalk-Keys
 [pg_beanstalk_anatomy]: PnK-Beanstalk-Anatomy
+
+[pg_enchantments_overview]: PnK-Enchantments
+[pg_potions_overview]: PnK-Potions
 
 [pg_greenwaste]: PnK-GreenWaste
 [pg_green_litter_dict]: PnK-GreenWaste#green-litter-registry

@@ -18,7 +18,7 @@ A beanstalk's trunk base, between 4-7 blocks tall, is made of an outer layer of 
 
 ![Example Getting Started Loot][getting_started_loot_example] **TIP:** Pay attention to the circled items!
 
-In addition to the special base loot box, you'll often find a another one-of-a-kind loot chest in the base. It's a lunch box that belongs to the beanstalk's owner Mr. G. It contains some interesting food items and uncommon mob drops like Stained Bones and Witch's Flesh.
+In addition to the special base loot box, you'll often find another one-of-a-kind loot chest in the base. It's a lunch box that belongs to the beanstalk's owner **Mr. G**. It contains some interesting food items and uncommon mob drops like Stained Bones and Witch's Flesh.
 
 ![Example Mr. G's lunch-box][mrg_lunchbox_example] Snacks to die for...try the [Bones Bread][stalknuts_info_link].
 
@@ -32,7 +32,7 @@ At the top of a beanstalk sits a gigantic crown of living Stalk Leaves and the c
 
 ![Beanstalk Crown Exposed][beanstalk_crown_exposed] ![][crown_loot_example_2] Trunk crown exposed.
 
-As with the trunk's base, there is a specially crafted loot box hidden somewhere in the crown that contains some items not found in any of the other loot boxes. Regardless of how tall the beanstalk is, this loot box is always present at the top though its contents are affected significantly by the opening player's luck level. Be sure to eat some Lucky [Rainbow Slices][rainbow_slices_link] before touching it.
+As with the trunk's base, there is a specially crafted loot box hidden somewhere in the crown that contains some items not found in any of the other loot boxes. Regardless of how tall the beanstalk is, this loot box is always present at the top though its contents are affected significantly by the opening player's luck level. Be sure to put on your golden Lucky Pants or eat some Lucky [Rainbow Slices][rainbow_slices_link] before touching it.
 
 ![Example Crown Loot][crown_loot_example] ![][crown_loot_label]
 
@@ -71,7 +71,9 @@ Note that you will kNOT (hee) get [Beanstalk Saplings][beanstalk_sapling_link] a
 
 ## Miscellanea
 
-![Albino Pods on Beantalk][albino_pods_on_beanstalk_1] 
+![Albino Pods on Beantalk][albino_pods_on_beanstalk_1] Albino Pods
+
+If you grow your beanstalk in a jungle, swamp, or similar biome, the beanstalk's outer bark will be covered with albino pods from which you can get Rainbow Seeds and very rarely a Lost Bean. The pods can be hard to spot, but they only grow under the knotted protrusions from the bark so you should be able to find all of them quickly.
 
 **[^Back To Top^](#)**
 

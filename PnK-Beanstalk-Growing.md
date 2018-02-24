@@ -6,12 +6,12 @@ Beanstalks come from [Lost Beans][beanstalk_lostbeans_desc]; there is no other w
 
 A beanstalk sapling has a specific set of requirements for successful growth:
  
-* **It grows best in the overworld**, preferably in a jungle or dark forest biome for the best chance at a _normal_ Beanstalk. Jungle and dark forest equivalent mod-generated biomes are also fine. Other types of biomes and other dimensions have a significant chance (over 90%) of generating a [_failed_ Beanstalk](#failed-beanstalks).
-* **It must be centered in a flat area at least 5x5 that contains only replaceable blocks above for at least 40-50 blocks**. Blocks such as leaves and cobwebs are obviously replaceable, however a beanstalk's trunk _will_ blow through a lot of block types that a regular tree would not, so be aware to what's above this area! Don't try to "stunt" the beanstalk by placing obstacles at lower heights; it just won't grow, ever. The 5x5 area can be of any block whose material is `ground` such as dirt or grass. Mycelium, Manure, or Dirty Dirt are also acceptable substrates for the sapling; however, do not use any kind of Compost or Blessed Earth. Finally, be sure to clear the planting area of any grass, flowers, mushrooms, etc. 
+* **It grows best in the overworld**, preferably in a jungle or dark forest biome for the best chance at a _normal_ Beanstalk. Jungle and dark forest equivalent mod-generated biomes are also fine. Other types of biomes and other dimensions have a significant chance (over 90%) of generating a [**Failed Beanstalk**](#failed-beanstalks).
+* **It must be centered in a flat area at least 5x5 that contains only replaceable blocks above for at least 40-50 blocks**. Blocks such as leaves and cobwebs are obviously replaceable, however a beanstalk's trunk _will_ blow through a lot of block types that a regular tree would not, so be aware of what's above this area! Don't try to "stunt" the beanstalk by placing obstacles at lower heights; it just won't grow, ever. The 5x5 area can be of any block whose material is `ground` such as dirt or grass. Mycelium, Manure, or Dirty Dirt are also acceptable substrates for the sapling; however, do not use any kind of Compost or Blessed Earth. Finally, be sure to clear the planting area of any grass, flowers, mushrooms, etc. 
 
 | | |
 |:---:|:---|
-|![][beanstalk_model_height] | Model: average space needed for beanstalk. Notice the diameter of the crown is HUGE! The orange ticks represent 5 blocks of vertical space. |
+|![][beanstalk_model_height] | Model: average space needed for beanstalk. Note that the crown is HUGE so plan accordingly! The orange ticks represent 5 blocks of vertical space. |
 * **It must be fertilized with [Beanstalk Grow!](#crafting-beanstalk-grow-)**. Regular bonemeal and other bonemeal equivalents, including this mod's other super fertilizers, will not work. Your sapling will sit there, ungrowing, forever. You need to apply the beanstalk fertilizer only once.
 * **It will only sprout at night in a light-level suitable for hostile mob spawning**. The best time to plant and fertilize your sapling is immediately after sleeping. The sapling goes through at least two more growth stages _after_ it's been fertilized, so planting in the morning gives the game "all day" to update the sapling to the ready-to-sprout stage in time for night. That said, _it can take a few day-night cycles_ so be patient. A poised to grow sapling will emit warning particles as shown in the pictured how-to steps below.
 
@@ -37,9 +37,9 @@ Sometimes your beanstalk sapling sprouts into a failed beanstalk. This will ofte
 
 ![Failed Beanstalk Example][beanstalk_failed_sample]
 
-Above is an example of a failed beanstalk nestled between two of its regular siblings in a test world. It's much smaller than a normal beanstalk and is not alive, but even a failed beanstalk is much taller than the tallest regular jungle trees. You don't get any shiny loot, but you can harvest a lot of fireproof wood and regular jungle leaves and saplings from a failed beanstalk.
+Above is an example of a failed beanstalk nestled between two of its regular siblings in a test world. It's much smaller than a normal beanstalk and is not "alive", but even a failed beanstalk is much taller than the tallest regular jungle trees. So you won't get any shiny loot, but you can harvest a lot of fireproof wood and regular jungle leaves and saplings from a failed beanstalk.
 
-![Failed Beanstalk Compared to Tall Jungle Trees][beanstalk_failed_vs_jungletree] Still much taller than a large jungle tree.
+![Failed Beanstalk Compared to Tall Jungle Trees][beanstalk_failed_vs_jungletree] Still much bigger than a large jungle tree!
 
 **[^Back To Top^](#)**
 

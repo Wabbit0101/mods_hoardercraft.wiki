@@ -1,3 +1,5 @@
+As of: mc1.12.2-4.0b1 (Feb-2018)
+
 ## Table of Contents
  * [Animal Waste](#animal-waste)
     * [Manure](#manure)
@@ -13,30 +15,30 @@
 
 ## Animal Waste
 
-These items are dropped directly from animals and require no crafting, just collecting. The easiest way to obtain a stable supply of animal waste is to create a small pen for the animal that produces the waste you want (3x3 is sufficient), and add hoppers underneath to collect all the drops into a chest. Drops are from _standard Minecraft animals_ unless noted otherwise.
+These items are dropped directly from animals and require no crafting, just collecting. The easiest way to obtain a stable supply of animal waste is to create a small pen for the animal that produces the waste you want (3x3 is sufficient), and add hoppers underneath to collect all the drops into a chest. Drops are from _standard Minecraft animals_ only unless noted otherwise.
 
 ### Manure 
 ![][generic_poop]
 
-Raw Manure is a new item that cows, sheep, horses, and llamas can drop. By default, only standard versions of these animals will drop manure. You can control the manure drop and despawn rate in the mod's configuration file (use the mod Options screen in Single Player).
+Raw Manure is a new item that cows, sheep, horses, and llamas can drop. For now, only standard versions of these animals can drop our manure, so animals from mods like Better Agriculture and Animania will not. You can control the manure item's drop and despawn rates in the mod's configuration file (use the mod Options screen in Single Player).
 
 Raw manure alone is a poor direct-use fertilizer but it is a critical ingredient for [Raw Compost][green_waste_desc] and [Wet Dung][drying_wetdung_desc] blocks and it is the only animal waste that produces Waastis Eaticus Larvae that are required for [Green Waste][green_waste_desc] production. To help with manure storage, you can combine manure items into blocks of manure and blocks of blocks or dense blocks of manure.
 
 ### Pinkly Poo of Rainbow Awesomeness
 ![][pinkly_poo]
 
-Pinkly Poo is one of the two magnificent er "products" of pinkly sheep. It's so grandly great it has both the words "Awesome" and "Rainbow" right in its full name. _Pinkly Poo is the stuff from which all other pinkly goodness grows and you should collect as much of it as you can._ Pinkly poo will drop from standard pink sheep only.
+Pinkly Poo is one of the two magnificent raw products of pinkly sheep. It's so grandly great it has both the words "Awesome" and "Rainbow" right in its full name. _Pinkly Poo is the stuff from which all other pinkly goodness grows and you should collect as much of it as you can._ Pinkly poo will drop from standard pink sheep only.
 
-Pinkly poo's simpliest use is as a direct-use crop and area super fertilizer-- use it to convert raw dirt blocks to grass, to fertilize 3x3 patches of crops at once, and to randomly spawn Albino Melon seedlings (on dirt or grass) and Wild Potato seedlings (on Dirty Dirt). There is no other way to get these two important seedlings initially; you'll need about a stack of pinkly poo to get a few of each seedling type. Unlike bonemeal and the other area fertilizers, pinkly poo only generates tall grass and pink or white tulip flowers, regardless of your current biome.
+Pinkly poo's simpliest use is as a direct-use crop and area super fertilizer-- use it to convert raw dirt blocks to grass, to fertilize 3x3 patches of crops at once, and to randomly spawn Albino Melon seedlings (on dirt or grass) and Wild Potato seedlings (on Dirty Dirt). There is no other way to get these two important seedlings initially; you'll need about a stack of pinkly poo to get a few of each seedling type. Unlike bonemeal and the other area fertilizers, pinkly poo only generates tall grass, alliums, and pink or white tulips regardless of your current biome. You can also use pinkly poo to harvest flowers including chorus flowers, vines, and lily pads.
 
-Some of the other items you craft with pinkly poo include: Pre-seeded Wheat and Wart Compost blocks, Whack-A-Leaf Sticks, Crop Flails, Pinkly Lilypads, Miracle Tree Grow, and Rainbow Slurry which is required to farm Albino Mycelium and Blessed Earth.
+In addition to using it as a fertilizer, you'll need pinkly poo to create other mod items including: Miracle Tree Grow, Pre-seeded Wheat and Wart Compost blocks, Whack-A-Leaf Sticks, Crop Flails, Pinkly Lilypads, and Rainbow Slurry. Rainbow Slurry is required to farm Albino Mycelium which produces Blessed Earth and Rainbow Wisps to make Mending Twine.
 
 ### Toxic Manure
 ![][toxic_poop]
 
-Toxic Manure, or pig waste, is a new drop from "the other pink animal." Its effect however, is likely to be the opposite of pinkly poo: it tends to poison or kill anything it touches, really dead. One exception to this poisoned touch is cactus; toxic manure acts like a bonemeal when applied to cactus.
+Toxic Manure, or pig waste, is a new drop from "the other pink animal." Its effect however, is likely to be the opposite of pinkly poo as it tends to poison or kill anything it touches, really dead. One exception to this poisoned touch is cactus; toxic manure acts like a bonemeal when applied to cactus.
 
-Like regular manure, toxic manure is not a very effective direct-use fertilizer (having the same 1 in 8 chance of affecting the targeted plant or area), but you need it to create the really interesting stuff like Pig Slurry and Sludge blocks. To help with manure storage, you can combine toxic manure items into blocks of toxic manure and blocks of blocks or dense blocks of toxic manure.
+Like regular manure, toxic manure is not a very effective direct-use fertilizer (having the same 1 in 8 chance of affecting the targeted plant or area), but you need it to create the really interesting stuff like Pig Slurry and various Sludge blocks including Condemned Earth and the horrendous Darkened Soul Sand. To help with manure storage, you can combine toxic manure items into blocks of toxic manure and blocks of blocks or dense blocks of toxic manure.
 
 ### Moo Shroo Poo
 ![][mooshroo_poo]
@@ -55,7 +57,7 @@ If you apply moo shroo poo directly to Pinkly Mushrooms planted on Albino Myceli
 
 Vermi Meal (vermimeal) is a collection of earthworm casings and other organic materials. Use it as a direct fertilizer as well as a super fertilizer enhancer called Vermi Cake. You get vermimeal by [Earthworm farming][farming_squirmies_desc] with Green Waste; vermimeal is most abundant when you let the Green Waste ripen to its prime stage while surrounded by other earthworm-friendly biowaste such as Compost blocks. We recommend using a Squirmies Farm Box if you need very large quantities of vermimeal.
 
-If you use it directly, vermimeal will act as bonemeal on regular grass blocks and crops and accelerate the curing of certain bio-waste products. For example, you can use vermimeal on Raw Compost blocks to speed the transition to productive Compost.
+If you use it directly, vermimeal will act as bonemeal on regular grass blocks and crops and accelerate the curing of certain bio-waste products. For example, you can use vermimeal on Raw Compost blocks to speed the transition to productive Compost. You can use a dispenser to apply vermimeal for tree farming like you do with regular bonemeal.
 
 Vermimeal is most powerful when you convert it to Vermi Cake (vermicake). To create vermicake, use the recipes shown below. You'll need to pack the vermimeal into Packed Vermimeal before making vermicake; packed vermimeal is also useful as a temporary storage mechanism for vermimeal.
 
@@ -80,7 +82,7 @@ Depleted compost blobs is what you harvest from an aged Compost Block. If applie
 **[^Back To Top^](#)**
 
 ## Miracle Tree Grow
-Miracle Tree Grow is a super fertilizer that you use to grow trees in one go. If you apply it directly to a tree sapling or mushroom, you're very likely to get a fully grown tree or giant mushroom immediately. If you apply it to sugarcane, you'll get a giant cane at least 6 blocks tall. If you apply it to an area, you will get the effect of bonemeal except it will try to grow at least one biome-specific tree within the affected area (~8x8). Like all mod super fertilizers, you can apply tree grow to a plain dirt area to convert dirt to grass immediately. Has no effect on beanstalk saplings.
+Miracle Tree Grow is a crafted super fertilizer that you use to grow trees in one go. If you apply it directly to a tree sapling or mushroom, you're very likely to get a fully grown tree or giant mushroom immediately. If you apply it to sugarcane, you'll get a giant cane at least 6 blocks tall. If you apply it to an area, you will get the effect of bonemeal except it will try to grow at least one biome-specific tree within the affected area (~8x8). Like all mod super fertilizers, you can apply tree grow to a plain dirt area to convert dirt to grass immediately. Has no effect on beanstalk saplings.
 
 ![Tree Grow Recipe][tree_grow] ![][tree_grow_label]
 
@@ -103,11 +105,11 @@ You will find fecundity dust in jungle temple loot chests and, occasionally, in 
 **[^Back To Top^](#)**
 
 ## Sludge Renew!
-Sludge Renew! is a super "anti-fertilizer" used to replenish slurry to Sludge blocks so they do not degrade to form Condemned Earth. You also use sludge renew to [farm Dirty Dirt][farming_dirtydirt_desc] for use in wild potato farming and to create your first Toxic Potatoes or Stunted Carrots. Note that you must use _standard slime balls_ in the recipe for this anti-fertilizer; slime ball equivalents like SuperBlock's tree resin will not work.
+Sludge Renew! is a super "anti-fertilizer" used to replenish slurry to Sludge blocks so they do not degrade to form Condemned Earth. You also use sludge renew to [farm Dirty Dirt][farming_dirtydirt_desc] for use in wild potato farming and to create your first batch of Toxic Potatoes or Stunted Carrots. Note that you must use _standard slime balls_ in the recipe for this anti-fertilizer.
 
 ![Sludge Renew Recipe][sludge_renew] ![][sludge_renew_label]
 
-Use sludge renew to convert regular crops like potatoes, carrots, and wheat into their toxic equivalents. This is how you can get your first seeds for all the mod's toxic crops. **Tip:** this is a fast way to obtain large quantities of Toxic Potatoes and Blighted Wheat as these crops do not reproduce consistently when planted. To replenish the damaged farmland, apply lots of Earthworms or just keep that dirty dirt for use in wild potato farms.
+Use Sludge Renew to convert regular crops like potatoes, carrots, and wheat into their toxic equivalents. This would be the only way to get your first seeds and tubers for all the mod's toxic crops if toxic crop crafting has been disabled. **Tip:** this is a fast way to obtain large quantities of Toxic Potatoes and Blighted Wheat as these two crops do not reproduce consistently when planted. To replenish farmland dirtied by sludge renew, apply lots of Earthworms or better yet harvest the Dirty Dirt for use in a [wild potato farm][farming_wild_potatoes].
 
 In the example picture below where a bit of sludge renew! has been applied to the bottom right area, you can see the dirtied dirt and [affected carrots][special_crops_pg].
 
@@ -126,6 +128,7 @@ You can also use sludge renew to poison plants besides basic crops. You can pois
 [beanstalk_desc]: PnK-Beanstalk-Overview
 [beanstalk_grow_desc]: PnK-Beanstalk-Overview#crafting-beanstalk-grow-
 [farming_squirmies_desc]: PnK-Farming-Squirmies
+[farming_wild_potatoes]: PnK-Farming-WildPotatoes
 [farming_dirtydirt_desc]: PnK-Farming-WildPotatoes#farming-dirty-dirt
 [drying_wetdung_desc]: PnK-Farming-DungCake
 [green_waste_desc]: PnK-GreenWaste
