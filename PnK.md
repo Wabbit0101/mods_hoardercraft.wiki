@@ -41,7 +41,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 [pg_pinkly_eggs]: PnK-PinklyEggs
 [pg_eggnades]: PnK-PinklyEggs#eggnades
 [pg_melee_weaponry]:  PnK-PinklyEggs#melee-weaponry
-[pg_slingshot]: PnK-PinklyEggs#squishies-slingshot
+[pg_slingshot]: PnK-PinklyEggs##squishies-slingshot-1
 
 [pg_beanstalk_overview]: PnK-Beanstalk-Overview
 [pg_table_beanstalk_drops]: PnK-Beanstalk-Drops

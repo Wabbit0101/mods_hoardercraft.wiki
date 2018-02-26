@@ -5,20 +5,20 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
  * [Corruption...](#corruption)
  * [Mob-Zappers - Near, Far](#mob-zappers)
     * [Mob Zapometers](#mob-zapometers)
-    * [Partially Blinded](#partially-blinded)
+    * [Partially Blinded](#partially-blinded-filters)
  * [Eggnades - Narrow, Wide](#eggnades)
     * [Spawner Destroyer](#spawner-destroyer)
  * [Melee Weaponry](#melee-weaponry)
     * [Pinkly Rod](#pinkly-rod)
     * [Enhanced Diamond Sword](#enhanced-diamond-sword)
-    * [Mob-Luv Cudgel](#)
+    * [Mob-Luv Cudgel](#mob-luv-cudgel-stained-bone-club)
     * [Hack Sword](#hack-sword)
-        * [Skull Ooze](#skull-ooze)
-    * [Macuahuitl](#macuahuitl-wip)
+        * [Skull Ooze](#-skull-ooze)
+    * [Macuahuitl](#macuahuitl-in-development)
     * [Ragers Staff](#ragers-staff)
     * [Extreme Diamond Sword](#extreme-diamond-sword)
-    * [Bewitched Oaken Sword](#bewitched-oaken-sword-development-)
- * [Squishies Slingshot](#squishies-slingshot)
+    * [Bewitched Oaken Sword](#bewitched-oaken-sword-in-development)
+ * [Squishies Slingshot](#squishies-slingshot-1)
     * [The Slingshot](#the-slingshot)
     * [Squishy Ammo](#squishy-ammo)
         * [Cooldown Period](#cooldown-period)
@@ -26,6 +26,7 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
     * [Squishy Ammo Pouch](#squishy-ammo-pouch)
  * [Utility Items](#utility-items)
     * [Enhanced Diamond](#enhanced-diamond)
+    * [Pinkly Infused Gem](#pinkly-infused-gem)
     * [Reinforced Hide Strap](#reinforced-hide-strap)
     * [Entwined Handle](#entwined-handle)
     * [Elastic Hide Strap](#elastic-hide-strap)
@@ -36,14 +37,14 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
 
 Pinkly Eggs are one of two new items dropped by Pinkly Sheep. Yes, you read that right. One of the great mysteries of Minecraft is now solved: the great life purpose of pink sheep is to lay a very unique "egg" players can use to their great advantage.
 
-Unlike Pinkly Poo, the other awesome gift from pink sheep, which brings you harvest abundance, rainbow snacks, and pretty flowery things, the pinkly egg gives you an uncompromising force of hostile mob destruction.
+Unlike Pinkly Poo, the other awesome gift from pink sheep, which brings you harvest abundance, rainbow snacks, and pretty flowery things, the Pinkly Egg gives you an uncompromising force of hostile mob destruction.
 
 Throw a pinkly egg to the ground and you often get baby chickens and occasionally a cutsie pinkly lamb. Throw a pinkly egg at another player or passive mob and they get a teensy health regen buff like a quick hug. But throw a pinkly egg at a hostile mob and you get unforgiving pinkly berserker mayhem; the mob will not know what's hit it!
 
 And that's just the beginning.
 
 ## Corruption
-By default, pinkly eggs are harmless to non-hostile mobs and all players (in-between entities like angry wolves and killer bunnies notwithstanding). To change this so eggs negatively affect whatever they're thrown at, you need to "corrupt" the egg using a few Sludge Grubs.
+By default, pinkly eggs are harmless to non-hostile mobs and all players (in-between entities like angry wolves and killer bunnies notwithstanding). To change this so pinkly eggs negatively affect whatever they're thrown at, you need to "corrupt" the egg using a few Sludge Grubs.
 
 ![Crafting Corrupted Pinkly Egg][crafting_corrupted_pinkly_egg] ![][label_corrupted_pinkly_egg]
 
@@ -161,7 +162,7 @@ In addition to the thrill (or terror) of pursuing every type of hostile mob in y
 
 ![Becoming a Hacker][advancement_becoming_ahacker] ![Getting A-Head][advancement_getting_ahead]
 
-### Macuahuitl [WIP]
+### Macuahuitl (in development)
 
 The Macuahuitl is an smart hacking weapon like the pinkly Hack Sword, with the additional benefit that its smarts get smarter, and deadlier, as you use it to dispatch a variety of mobs over time and across game dimensions. While the hack sword uses cudgel shards for its deadly hits, a Macuahuitl is made with Flaked Obsidian embedded in Beanstalk wood and of course an Entwined handle.
 
@@ -185,7 +186,7 @@ A Ragers Staff is the big pink panic button weapon of the mod. You use a staff w
 
 A side note: the Ragers Staff really does "blow away" the surrounding mobs, as in it tosses them high into the air where they soon die and rain down lovely experience orbs confetti and loot. And you can expand the affected area by enchanting your staff with the Power enchantment: for each enchantment level, the affected area is expanded by two(2) blocks; so for example, a Power III enchant will affect a 29x29 square with you at its center. The maximum affectable area is 33x33 or +/- 16 blocks along x/z axis from where you stand, or same as the Power IV enchant.
 
-To repair a Ragers Staff you can use a Pinkly Rod in a standard anvil. Without repair, you can use a ragers staff 16 times, before it breaks.
+To repair a Ragers Staff you can use a Pinkly Rod in a standard anvil. Without repair, you can use a ragers staff 8 times, before it breaks.
 
 
 ### Extreme Diamond Sword
@@ -200,7 +201,7 @@ The extreme version maintains the same durability, enchantibility, and cooldown 
 
 ### Bewitched Oaken Sword (in development)
 
-The Bewitched Oaken Sword is a unique and rare loot item found in the underground root pods of the Giant Pinkly Mushrooms. It is only present if the mushroom has grown within a thick patch of standard dark oak trees in close proximity to a Witch's Hut.
+The Bewitched Oaken Sword is a unique and rare loot item found in the underground root pods of the Giant Pinkly Mushrooms. It is only present if the mushroom has grown within a thick patch of standard dark oak trees in close proximity to a Witch's Hut. More to come...
 
 **[^Back To Top^](#)**
 
@@ -221,7 +222,18 @@ For the straps and pouch you need Animal Hide. You can cut straps from leather o
 ### Squishy Ammo
 ![Squishy Ammo on Display][squishy_ammo_gallery]
 
-PinklySheep let's you use any of its "throwable things" in a Squishies Slingshot. So for instance, you can use Lumiballs or ender pearls as ammunition in addition to the more obvious weapon-related choices like Eggnades. Also, the mod adds some new slingable ammo based on a few standard items that are a natural fit for the squishies slingshot; items like snowballs (Snowball Surprise: looks like a snowball, tastes like a snowball, hits like a rock) and chicken eggs (Rotten Eggs: they really do stink and are bad bad bad to the core).
+PinklySheep let's you use any of its "throwable things" in a Squishies Slingshot. So for instance, you can use Lumiballs or ender pearls as ammunition in addition to the more obvious weapon-related choices like Eggnades. Also, the mod adds some new slingable ammo based on a few standard items that are a natural fit for the squishies slingshot; items like snowballs (Snowball Surprise: looks like a snowball, tastes like a snowball, hits like a rock) and chicken eggs (Rotten Eggs: they really do stink and are bad bad bad to the core). All the things you can catapult from your portable catapult:
+ * Chicken eggs, Pinkly Eggs, Eggnades, Rotten Eggs (all)
+ * Balls o' Manure
+ * Snowballs, Snowball Surprise
+ * Fetid Mulch
+ * Slimeballs, Ricochet Slimeballs
+ * Small Rocks, Stone Marbles
+ * Splash Potions, Lingering Potions
+ * TnT Potatoes (all including the 'Dud')
+ * Lumiballs
+ * Ender Pearls
+    
 
 #### Cooldown Period
 All squishy ammunition have a cooldown period. Note that this cooldown is not on the slingshot but on each type of ammo and that the value can differ from type to type. In general the cooldown is less than 1 second and isn't noticeable; however, more powerful ammo like Eggnades and TnT Potatoes can have noticeably longer cooldowns.
@@ -234,7 +246,7 @@ In order to give "lamo ammo" like snowballs and eggs a bigger bite against the h
 ![Crafting Potion-Soaked Dirty Snow Balls][crafting_soaked_dirty_snowballs] ![][label_soaked_dirty_snowballs]
 
 ### Squishy Ammo Pouch
-Unlike the standard bow and arrow setup, you need to put your squishy ammunition into a Squishy Ammo Pouch in your inventory (it does NOT have to be on your hotbar). A single pouch can hold up to 4 stacks of any kind of ammo and you can carry as many pouches as you like. If you do carry multiple pouches, the order in which the slingshot searches and ultimately picks a pouch is not determinate as of now.
+Unlike the standard bow and arrow setup, you need to put your squishy ammunition into a Squishy Ammo Pouch in your inventory (it does NOT have to be on your hotbar). A single pouch can hold up to 4 stacks of any kind of ammo and you can carry as many pouches as you like. If you do carry multiple pouches, the order in which the slingshot searches and ultimately picks a pouch is not determinate as of now. If you name a slingshot and an ammo pouch the same thing, the slingshot will only use items from that pouch (if the pouch is empty the slingshot will not fire, even if there are other pouches available).
 
 ![Crafting an Squishies Pouch][crafting_squishy_ammo_pouch] ![][label_squishy_ammo_pouch]
 
@@ -244,6 +256,11 @@ The recipe above shows Animal Hide as the two ties for the pouch, but any `strin
 
 ## Utility Items
 
+### Pinkly Infused Gem
+A pinkly infused gem is like a pinkly rod except instead of transfering the pinkliness into a stick form, you use a crystal like diamond or ruby. These gems are used to magnify the damage done by Bossnades and Rager Staffs.
+
+![Crafting Infused Gem][crafting_pinkly_infused_diamond]
+
 ### Enhanced Diamond
 An enhanced diamond is a more durable and flexible form of diamond. It is crafted from three(3!) regular diamonds, some Ancient Iron, and Lapis Lazuli Fragments. You get this special iron from breaking [Ancient Netherrack][ores_pg] and the lapis fragments from splitting regular Lapis Lazuli or as an occasional drop from witches.
 
@@ -252,11 +269,14 @@ An enhanced diamond is a more durable and flexible form of diamond. It is crafte
 Ancient Iron drops come in multiple weights. The recipe requires the standard weight so you might have to either reduce heavier drops, or combine lighter ones.
 
 ### Reinforced Hide Strap
-Reinforced hide strap is a toughened and long-lasting version of the animal hide strap from the VFP mod; it's also very sparkley. The new strap is made from Mending Twine that is further infused with Old Gold Quartz from [Ancient Netherrack][ores_pg] found only in the Nether. Reinforced hide strap is used exclusively to make Entwined Handles for the mod's various weapons.
+Reinforced hide strap is a toughened and long-lasting version of the animal hide strap from the VFP mod; it's also very sparkly. The new strap is made from Mending Twine that is further infused with Old Gold Quartz from [Ancient Netherrack][ores_pg] found only in the Nether. Reinforced hide strap is used exclusively to make Entwined Handles for the mod's various weapons.
 
 ![Crafting Reinforced Hide Strap][crafting_reinforced_hide_strap]
 
 ### Entwined Handle
+An entwined handle is an infused pinkly rod that is wrapped with reinforced hide strap to form a handle for clubs, swords, and other weapons.
+
+![Crafting Entwined Handle][crafting_entwined_handle]
 
 ### Elastic Hide Strap
 Elastic Hide Strap is animal hide that is elasticized after a soaking process with Liquid Slime. Currently, its only use is as straps for the Squishy Slingshot.
@@ -329,6 +349,7 @@ Elastic Hide Strap is animal hide that is elasticized after a soaking process wi
 [label_soaked_dirty_snowballs]: images/PnK/weaponry/pnk_label_poison_soaked_dirty_snowballs.png
 [crafting_soaked_manureballs]: images/PnK/weaponry/pnk_crafting_soaked_manure_balls.png
 
+[crafting_pinkly_infused_diamond]: images/PnK/weaponry/pnk_crafting_pinkly_infused_diamond.png
 [crafting_entwined_handle]: images/PnK/weaponry/pnk_crafting_entwined_handle.png
 [crafting_enhanced_diamond]: images/PnK/weaponry/pnk_crafting_enhanced_diamond.png
 [crafting_enhanced_diamond_small]: images/PnK/weaponry/pnk_crafting_enhanced_diamond_small.png
