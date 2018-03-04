@@ -1,4 +1,3 @@
-# PnK: Curatives
 A curative is a special item you can use as an antidote for some of the poisonous items you may choose to consume because of some other desired side-effect(s) of that item. For example, eating Hearty Blood Stew is usually a very bad idea; however, blood stew can make a player almost impervious to all damage for several minutes which might be useful in some situations. So armed with the right curative, you can eat the stew and then the curative to eliminate or reduce some of the undesired effects.
 
 ## Edible Clay

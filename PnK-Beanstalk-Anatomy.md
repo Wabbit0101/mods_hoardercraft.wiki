@@ -1,4 +1,5 @@
-# PnK: Beanstalk Anatomy
+As of: mc1.12.2-4.0b1 (Feb-2018)
+
 A normal beanstalk is a giant smorgasbord of pain, lots of logs, awesome loot, a bit of odd breathing, annoying vines, a little death, too many leaves, and even more awesome loot. It looks like a big jungle tree, but if you try to chop a beanstalk down, it _will_ chop back, hard. This page gives you a little insight into how a beanstalk is constructed so you can plan how to best attack it for raiding. Read the [Beanstalk Loot Summary][beanstalk_loot_overview] for a description of the items you can find in a beanstalk.
 
 ![Example Beanstalk][beanstalk_anatomy_callouts]

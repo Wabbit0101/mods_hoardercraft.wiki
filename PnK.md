@@ -18,14 +18,20 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
    * [Eggnades and Mob-Zappers?][pg_eggnades]
    * [Squishies Slingshot][pg_slingshot]
    * [Melee Weaponry][pg_melee_weaponry]
- * Miscellaneous
-   * [Curatives][pg_curatives]
-   * [Enchantments][pg_enchantments_overview]
  * [Beanstalks!][pg_beanstalk_overview]
    * [Beanstalk Drops][pg_table_beanstalk_drops]
    * [Lost Beans][pg_lost_beans]
    * [Beanstalk Keys][pg_ffff_keys]
    * [Beanstalk Anatomy][pg_beanstalk_anatomy]
+ * [Better Fishin'][pg_fishing_overview]
+   * [The Rod Auto-Caster][pg_rod_autocaster]
+   * [Squirmies Box Farms][pg_squirmies_boxfarm]
+   * [Ocean Trawling][pg_trawl_station]
+     * [Setup Examples][pg_trawl_setup_examples]
+ * Miscellaneous
+   * [Curatives][pg_curatives]
+   * [Enchantments][pg_enchantments_overview]
+   * [Potions][pg_potions_overview]
  * Reference
    * [Green Litter Dictionary][pg_green_litter_dict]
 
@@ -41,13 +47,19 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 [pg_pinkly_eggs]: PnK-PinklyEggs
 [pg_eggnades]: PnK-PinklyEggs#eggnades
 [pg_melee_weaponry]:  PnK-PinklyEggs#melee-weaponry
-[pg_slingshot]: PnK-PinklyEggs##squishies-slingshot-1
+[pg_slingshot]: PnK-PinklyEggs#squishies-slingshot-1
 
 [pg_beanstalk_overview]: PnK-Beanstalk-Overview
 [pg_table_beanstalk_drops]: PnK-Beanstalk-Drops
 [pg_lost_beans]: PnK-Beanstalk-LostBeans
 [pg_ffff_keys]: PnK-Beanstalk-Keys
 [pg_beanstalk_anatomy]: PnK-Beanstalk-Anatomy
+
+[pg_fishing_overview]: PnK-Trawling
+[pg_rod_autocaster]:  PnK-Trawling#lazy-fishing-the-rod-auto-caster
+[pg_squirmies_boxfarm]:  PnK-Trawling#squirmies-box-farm
+[pg_trawl_station]:  PnK-Trawling#trawl-stations
+[pg_trawl_setup_examples]:  PnK-Trawling#setup-examples
 
 [pg_enchantments_overview]: PnK-Enchantments
 [pg_potions_overview]: PnK-Potions

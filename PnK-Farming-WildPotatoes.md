@@ -8,4 +8,7 @@ Wild potatoes grow best in a 3-block deep area prepared with Dirty Dirt as the t
   1. Spam with Sludge Renew!
   1. Harvest converted dirt blocks
 
+
+**[^Back To Top^](#)**
+
 [sludge_renew_recipe_link]: PnK-Fertilizers#sludge-renew-

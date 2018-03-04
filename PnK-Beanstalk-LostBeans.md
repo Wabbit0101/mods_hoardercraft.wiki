@@ -1,4 +1,3 @@
-# PnK: Finding Lost Beans
 ![][icon_lost_bean]
 
 You need a Lost Bean to [grow a Beanstalk Sapling][growing_beanstalk_desc]. There are several ways to obtain your first Lost Beans. If you're playing on a server or LAN, and **another player** has already grown a beanstalk, the easiest method is to trade with that player for one bean. If trading isn't possible, you can try to obtain lost beans by locating and raiding a few **unopened stronghold library** chests. You can also try your hand at **stunted beanstalk sapling farming** for lost beans. Farming for lost beans is arguably the most tedious method, but it's also reliably consistent and with some patience, you'll get yourself a few beans. Finally, you can try **trading with nitwit villagers**; sometimes they'll trade you a lost bean for a few cookies.
@@ -35,7 +34,7 @@ There is one big 'gotcha' with this technique: it requires that you have some me
   1. Get your player's luck value above zero; you **MUST** do this!
   1. Regenerate the nitwit from the Stork Egg and check his inventory.
 
-**![][icon_swap_bag]Inventory Swap Pouch** (requires SmH)
+**![][icon_swap_bag]Inventory Swap Pouch** (from SmartHoppers)
 
 ![Nitwit Bribe Inventory][nitwit_bribe_inventory] Use cookies to swap with your nitwit --
 

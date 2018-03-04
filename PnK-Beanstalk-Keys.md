@@ -1,7 +1,6 @@
-
 All of the loot boxes associated with a normal [Beanstalk][beanstalk_overview_link] are locked with some kind of key. These boxes include the ones you find around the trunk of the beanstalk, those you obtain from using Golden Eggs, and those you find in the base, heart, and crown of the beanstalk. In general, regular chests are seldom locked but might be trapped to trigger a response when opened.
 
-Some keys you must find, others you have to create yourself by renaming items with an anvil. You can rename _any_ item with a key value; the examples below use blaze rods. However, you probably want to avoid using placeable items like torches, or consumable items like food or arrows, or easily lost or mixed-up items like sticks.
+Some keys you must find, others you have to create yourself by renaming items with an anvil. You can rename _any_ item with a key value; the examples below use blaze rods. Note however, you probably want to avoid using placeable items like torches, or consumable items like food or arrows, or easily lost or mixed-up items like sticks.
 
 **Finally, BEFORE you even touch or try to open any beanstalk loot box or chest (even if it's locked), make sure you have as much luck effect as possible. The amount and quality of beanstalk loot is _significantly_ affected by the player's luck status!**
   * [The FFFF Key](#ffff-key)

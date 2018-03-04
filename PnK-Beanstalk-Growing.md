@@ -1,4 +1,3 @@
-# PnK: Growing a Beanstalk
 Beanstalks come from [Lost Beans][beanstalk_lostbeans_desc]; there is no other way to get one. When you plant a lost bean, you get a Beanstalk Sapling that you must fertilize once. Then you wait for that sapling to grow into a beanstalk. Visually beanstalks resemble large jungle trees -- only much much bigger and stuffed full of plunderable loot!
 
 ## Growth Requirements
