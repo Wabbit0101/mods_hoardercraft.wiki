@@ -20,8 +20,8 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
    * [Squishies Slingshot][pg_slingshot]
    * [Melee Weaponry][pg_melee_weaponry]
  * [Enchantments][pg_enchantments_overview]
-   * [Enchantment Stripping](#pg_enchantment_strippin)
-   * [X-Enchanted Books and Gear](#pg_xenchantments)
+   * [Enchantment Stripping][pg_enchantment_strippin]
+   * [X-Enchanted Books and Gear][pg_xenchantments]
  * [Beanstalks!][pg_beanstalk_overview]
    * [Beanstalk Drops][pg_table_beanstalk_drops]
    * [Lost Beans][pg_lost_beans]
@@ -66,7 +66,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 
 [pg_enchantments_overview]: PnK-Enchantments
 [pg_enchantment_strippin]: PnK-Enchantments#manual-stripping-books-only
-[pg_xenchantments]:  PnK-Enchantments#x-enchantments
+[pg_xenchantments]: PnK-Enchantments#x-enchantments
 
 [pg_potions_overview]: PnK-Potions
 
