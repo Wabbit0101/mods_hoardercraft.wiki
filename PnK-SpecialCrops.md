@@ -42,7 +42,7 @@ Farming wild potatoes effectively takes a little planning but you'll want to set
 **[^Back To Top^](#)**
 
 ## Albino Pods
-Albino Pods are found growing under the bark knots of normal [Beanstalks][beanstalk_desc]. This is the only natural source for the pods and you cannot farm them. When harvested albino pods drop Rainbow Seeds and very rarely, they will reveal a hidden Lost Bean. A single pod will drop one rainbow seed typically, but if you harvest the pod with at least a Fortune III enchanted axe you have a good chance of getting more seeds.
+Albino Pods are found growing under the bark knots of normal [Beanstalks][beanstalk_desc]. This is the only natural source for the pods and you cannot farm them. When harvested, albino pods drop Rainbow Seeds and very rarely, they will reveal a hidden Lost Bean. A single pod will drop one rainbow seed typically, but if you harvest the pod with at least a Fortune III enchanted axe you have a good chance of getting more seeds.
 
 ![Albino Pods on Beantalk][albino_pods_on_beanstalk] Beanstalk Albino Pod...harvest for rainbow seeds.
 
@@ -51,7 +51,7 @@ Rainbow Seeds are dropped by the Albino Pods found growing on normal [Beanstalks
 
 ![Rainbow Seeds Recipe][rainbow_seeds_crafting] ![][rainbow_seeds_label]
 
-Use rainbow seeds to plant an area up to 5x5 with a random assortment of crops or fungi. The choice of crops and fungi is not biome-dependent but does depend on the set of crop-suppling mods present. PinklySheep mod automatically integrates Harvestcraft and RealWorld crops and plants if those mods are active. Other mods can register their crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
+Use rainbow seeds to plant an area up to 5x5 with a random assortment of crops or fungi. The choice of crops and fungi is not biome-dependent but does depend on the set of crop-supplying mods present. VFP will automatically integrate Harvestcraf, RealWorld, and Natura crops and plants if those mods are active. Other mods can register their crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
 
 **[^Back To Top^](#)**
 

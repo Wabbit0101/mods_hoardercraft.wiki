@@ -12,12 +12,16 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
    * [Farming Overview][pg_table_farming_items]
      * [Fertilizers][pg_fertilizers]
      * [Special Crops][pg_special_crops]
+     * [Farming Wild Potatoes][pg_wildpotatoes]
    * [New Ores][pg_ores_worldgen]
      * [Bleaching Ore][pg_ores_bleach]
  * [Pinkly Eggs][pg_pinkly_eggs]
    * [Eggnades and Mob-Zappers?][pg_eggnades]
    * [Squishies Slingshot][pg_slingshot]
    * [Melee Weaponry][pg_melee_weaponry]
+ * [Enchantments][pg_enchantments_overview]
+   * [Enchantment Stripping](#pg_enchantment_strippin)
+   * [X-Enchanted Books and Gear](#pg_xenchantments)
  * [Beanstalks!][pg_beanstalk_overview]
    * [Beanstalk Drops][pg_table_beanstalk_drops]
    * [Lost Beans][pg_lost_beans]
@@ -30,7 +34,6 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
      * [Setup Examples][pg_trawl_setup_examples]
  * Miscellaneous
    * [Curatives][pg_curatives]
-   * [Enchantments][pg_enchantments_overview]
    * [Potions][pg_potions_overview]
  * Reference
    * [Green Litter Dictionary][pg_green_litter_dict]
@@ -62,7 +65,12 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 [pg_trawl_setup_examples]:  PnK-Trawling#setup-examples
 
 [pg_enchantments_overview]: PnK-Enchantments
+[pg_enchantment_strippin]: PnK-Enchantments#manual-stripping-books-only
+[pg_xenchantments]:  PnK-Enchantments#x-enchantments
+
 [pg_potions_overview]: PnK-Potions
 
 [pg_greenwaste]: PnK-GreenWaste
+[pg_wildpotatoes]: PnK-Farming-WildPotatoes
 [pg_green_litter_dict]: PnK-GreenWaste#green-litter-registry
+
