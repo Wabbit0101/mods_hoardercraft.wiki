@@ -3,6 +3,8 @@ As of: mc1.12.2-4.1.0 (Oct-2017)
 
 VFP adds many new passive mob drops and a couple hostile mob drops to the standard Minecraft game. The VFP drops will add to the regular drops for the large farm animals like pigs and cows, and will introduce something new for bats, squid, wolves, horses, llamas, ocelots, polar bears, and even guardians. For example, if you can actually catch the little buggers, bats will give you bat meat, small bones, and even guano (yes, bat poop) for fertilizing your crops or making lingering potions.
 
+You can disable _all_ of the mod's new drops by setting the `drops_enabled` configuration option to `false`. Note that this option controls all kinds of drops not just mob drops. To disable a one or two specific drops, use the per-mob options described below.
+
 Many of the new drops will be very useful if you play in peaceful mode where you cannot easily obtain some critical items, like string or slimeballs, from hostile mobs. VFP doesn't add any new base potions, but several of the new drops allow you to make new [custom potion blends][pg_brewing] of existing items.
 
  * [Pigs](#pigs)
@@ -15,6 +17,7 @@ Many of the new drops will be very useful if you play in peaceful mode where you
  * [Calves](#calves)
  * [Ocelots](#ocelots)
  * [Guardians](#guardians)
+ * [Zombies](#zombie-villagers)
 
 ### Important Notes
  * Although named `upsize_meat_drops` this configuration option applies to all items normally dropped by animals. So it includes things like hide, feathers, or wool as well as meat.
@@ -26,11 +29,11 @@ Many of the new drops will be very useful if you play in peaceful mode where you
  * Ocelot drops are _living_ drops; you must keep the animal alive and healthy to obtain.
 
 ### Butchering Tools
-To ensure you always get the new animal drops, use a butchering tool; otherwise, the new items may or may not get dropped as that's randomly selected by the game. A Butchering Axe is very easy to make but has a fairly limited durability and cannot be enchanted. Note that a butchering axe is effective only on animals and squash like pumpkins and melons. You cannot use it as a weapon against other players or against hostile mobs (no matter what the tooltip says).
+To ensure you always get the new animal drops, use a butchering tool; otherwise, the new items may or may not get dropped as that's randomly selected by the game. A Butchering Axe is very easy to make but has a fairly limited durability and cannot be enchanted. Note that a butchering axe is effective only on animals, gourds like pumpkins and melons, and large mushroom blocks. You cannot use it as a weapon against other players or against hostile mobs (no matter what the tooltip says).
 
-![Crafting a Butchering Axe][crafting_butchering_tool] Craft a Butchering Axe from flint and a stick.
+![Crafting a Butchering Axe][crafting_butchering_tool] Craft a Butchering Axe from any flint and a stick.
 
-A butchering tool doesn't only help with new animal drops, it increases the efficiency of existing animal drops as well. This means you get more food for each animal killed with such a tool.
+A butchering tool doesn't only help with new animal drops, it increases the efficiency of existing animal drops as well. This means you get more food for each animal killed with such a tool. You can also use a butchering tool as a substitute for the flint cutter item in crafting recipes (the tool takes 1pt of damage per recipe).
 
 **[^Back To Top^](#)**
 
@@ -60,6 +63,8 @@ Related configuration: `include_bat_drops`.
 
 ## Polar Bears
 Related configuration: `include_bear_drops`.
+
+**Note #1:** if you kill a polar bear with fire, the meat dropped is the burnt variant of the raw meat and it can poison you still.
 
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|
@@ -141,7 +146,7 @@ Related configuration: `include_ocelot_drops`.
 |:---:|:---|:---:|:---:|:---:|:---|
 |![][icon_felis_life]|Felis Life Essence|-|-|-|Living drop from untamed ocelets that are fed pufferfish. Used to reanimate villagers from dropped zombie villager's souls and to brew [potions of Undying][pg_brewing]. |
 
-Neither luck nor looting have an effect on the amount of life essence you get from an ocelot. The only way to possibly increase the drop rate is with the special "Bane of Ocelots" pufferfish dropped occasionally by Creepers. **Tip:** Try to _slow down_ the ocelot with a potion of slowness or other means, before feeding it the pufferfish.
+Neither luck nor looting have an effect on the amount of life essence you get from an ocelot. The only way to possibly increase the drop rate is with the special "Bane of Ocelots" pufferfish dropped occasionally by Creepers. **Tip:** To improve your chance of getting the essence drop, try to _slow down_ the ocelot with a potion of slowness or other means, before feeding it the pufferfish.
 
 **[^Back To Top^](#)**
 
@@ -163,11 +168,11 @@ Related configuration: `include_guardian_drops`, `exclude_guardian_meat`.
 ## Zombie Villagers
 Related configuration: `include_ocelot_drops`.
 
-**Note #1:** these drops are linked to ocelot drop configuration as they require ocelot essence drops to be of any use.
+**Note #1:** these drops are linked to ocelot drop configuration as they require ocelot life essence drops to be of any use.
 
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|
-|![][icon_tainted_soul]|Tainted Villager Soul|-|-|-|Special item dropped by zombie villagers rarely. Use to reanimate villagers when combined with an ocelot's Life Essence. |
+|![][icon_tainted_soul]|Tainted Villager Soul|-|-|-|Special item dropped rarely by zombie villagers. Use to reanimate villagers when combined with an ocelot's Life Essence. |
 
 
 **[^Back To Top^](#)**

@@ -95,7 +95,7 @@ Unlike the simple sandwich breads, the variable ingredients in specialty breads 
 
 #### Muscle Bread
 
-Muscle Bread is one of the mod's few Enhanced Foods; its food value is nuts at 20 food points (**4x** ![][hunger_5pts]) _and_ it gives bonus effects for enhanced combat abilities like Max Health Boost, Strength, and Damage Resistance for 2 minutes (all after removing negative effects like Weakness and Mining Fatigue). Muscle Bread is excellent to have with some Bottled Milk when you go mob hunting. To craft muscle bread, you'll need some [Muscle Mix][foodpowders_overview_desc] powder.
+Muscle Bread is one of the mod's few Enhanced Foods; its food value is nuts at 20 food points (**4x** ![][hunger_5pts]) _and_ it gives bonus effects for enhanced combat abilities like Max Health Boost, Strength, and Damage Resistance for 2 minutes (after removing negative effects like Weakness and Mining Fatigue). Muscle Bread is excellent to have with some Bottled Milk when you go mob hunting. To craft muscle bread, you'll need some [Muscle Mix][foodpowders_overview_desc] powder.
 
 ![Muscle Bread Recipe][muscle_bread] + ![Smelting][smelting] = ![][muscle_bread_label] & ![][muscle_bread_effects]
 

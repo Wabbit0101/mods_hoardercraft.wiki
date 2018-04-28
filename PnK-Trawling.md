@@ -17,7 +17,7 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
        * [Cousteau Mode (Squid and Guardians)](#cousteau-mode-squid-and-guardians)
 
 ## Better Fishing Rods
-The first way PinklySheep helps you be more productive with fishing is to provide a pair of baited fishing rods. The rods are actually standard fishing rods pre-enchanted with Lure to represent the beneficial effect of the earthworms you've added. You'll need Balls o' Earthworms for the recipe; you craft these with 9 individual worms. Note that these rods are great for catching _fish_; earthworms don't attract old leather boots or enchanted books much.
+The first way PinklySheep helps you be more productive with fishing is to provide a pair of baited fishing rods. The rods are actually standard fishing rods pre-enchanted with Lure to represent the beneficial effect of the earthworms you've added. You'll need Balls o' Earthworms for the recipe; you can craft these with 9 individual worms. Note that these rods are great for catching _fish_; earthworms don't attract old leather boots or enchanted books much.
 
 ![Crafting Pre-baited Fishing Rod][crafting_baited_fishing_rod_1] ![][label_baited_fishing_rod_1]
 
@@ -30,7 +30,7 @@ If you've not got spare Unbreaking enchants lying around to use for fishing rods
 ## Lazy Fishing - The Rod Auto-Caster
 Some players love fishing, most don't, and some like fishing fine but also like the occasional automatic AFK-isque session when they need to improve their chances of getting a particular treasure item. The Fishin' Line Caster is a gadget you can retrofit into a typical AFK farm or install independently. It automates the rod casting part with support for applying experience drops to a rod if it has the Mending enchant just like with regular fishing.
 
-You'll need a source of Mending Twine to create some Reinforced Twine for the caster and an earthworm or grub farm if you want to increase the volume of fish beyond what the rod's enchantments will do. The caster accepts up to 2 standard rods or any derivative thereof. If at least one of the rods has the Mending enchantment, the caster will automatically apply durability mending from the generated Xp so you never have to restock the rod basically. If you stock the caster with additional bait, this increases the amount of caught fish; the bait has no effect on junk and treasure item rates. Effective bait includes earthworms(meh), Balls o' Earthworms(good), and Blight Grubs (BEST!). 
+You'll need a source of Mending Twine to create some Reinforced Twine for the caster and an earthworm or grub farm if you want to increase the volume of fish beyond what the rod's enchantments will do. The caster accepts up to 2 standard rods or any derivative thereof. If at least one of the rods has the Mending enchantment, the caster will automatically apply durability mending from the generated Xp so you'll probably never have to restock the rod. If you stock the caster with additional bait, this increases the amount of caught fish; the bait has no effect on junk and treasure item rates. Effective bait includes earthworms(meh), Balls o' Earthworms(good), and Blight Grubs (BEST!). 
 
 ![Crafting Reinforced Twine][crafting_reinforced_twine] Create lots of reinforced twine.
 
@@ -48,7 +48,7 @@ If you're building a new farm, the layout below shows the requirements for water
 **[^Back To Top^](#)**
 
 ## Squirmies Box Farm
-In order to outfit a Trawl Station for fishing, you need very large amounts of Earthworms. Although you should construct a compost based earthworm farm to get started, in order to maintain a steady high-volume supply and get the compressed Earthworm Mass bait you need, you have to eventually setup and use a Squirmies Box Farm. You can use either Wet Dung or Raw Compost blocks to create the farm sections.
+In order to outfit a Trawl Station for fishing, you need very large amounts of Earthworms. Although you can construct a simple compost based earthworm farm to get started, in order to maintain a steady high-volume supply to get the compressed Earthworm Mass bait you need for trawling, you should setup and use a Squirmies Box Farm. You can use either Wet Dung or Raw Compost blocks to create the farm sections.
 
 ![Crafting Squirmies Farm Section][crafting_squirmies_farm_section] ![][arrow_right] ![Crafting Squirmies Farm][crafting_squirmies_farm]
 
@@ -56,11 +56,11 @@ Place your farm box so that it has an air block above or below and at least two 
 
 ![A squirmy box farm][example_squirmies_farm] ![][arrow_right] ![Earthworms Farm GUI][example_squirmies_farm_gui_1]
 
-Drop any loose earthworms you're harvesting from a compost farm and green waste blocks into the left side slots; the green waste is what feeds the worms and should be replenished. Over time, any excess squirmies and waste by-products are dropped off in the right side slots. _Make sure you pipe the waste products out of the box_ (see the hopper and chest in the picture above as an example), otherwise the waste begins to negatively impact the health of the farm. Presently, a box farm can hold up-to 16K or 32 masses of squirmies before it becomes over-crowded. At this point, you can simply remove some of the masses to other storage and let the farm refill.
+Drop any loose earthworms you're harvesting from a compost farm and green waste blocks into the left side slots; the green waste is what feeds the worms and must be replenished occasionally. Over time, any excess squirmies and waste by-products are dropped off in the right side slots. _Make sure you pipe the waste products out of the box_ (see the hopper and chest in the picture above as an example), otherwise the waste begins to negatively impact the health of the farm. Presently, a box farm can hold up-to 16K or 32 masses of squirmies before it becomes over-crowded. At this point, you can simply remove some of the masses to other storage and let the farm refill.
 
 ![Example Farm Waste Products][example_squirmies_farm_waste] Farm waste products (this is good stuff!)
 
-Although the trawl station uses only earthworm masses for bait, you can use a squirmies farm for Waastis Eaticus Larvae as well. As you'll need a bit of larvae to create Green Waste blocks, having at least a box farm for each type of squirmy is a good idea. For larvae in particular, a farm box is a more efficient way to get new squirmies from a block of manure and you get waste products to craft into slimeballs and Guardian Chum.
+Although the trawl station uses only earthworm masses for bait, you can use a squirmies farm for Waastis Eaticus Larvae as well. As you'll need a bit of larvae to create Green Waste blocks, having a box farm for each type of squirmy is a good idea. For larvae in particular, a farm box is a more efficient way to get new squirmies from a block of manure plus you get waste products to craft into slimeballs and Guardian Chum.
 
 ![Larvae Farm GUI][example_squirmies_farm_gui_2] Use blocks of manure for nutrients!
 
@@ -112,7 +112,7 @@ Once your station is properly installed, it will start capturing or hauling fish
   1. New Trawl Netting for repairs...
   1. Appropriate bait or lures to improve the quality and quantity of each haul...
 
-The last two items have already been discussed in the preceding sections. A Trawl Crate is a customized, chest-sized container used by trawl stations. The empty version lets you stack a supply of 64 single chests into a single trawl station materials slot. As the station trawls for fish and other things, it fills a single crate until there are no more crate slots, then the station uses the crate's reinforced twine to seal the crate and moves it to one of the station's output slots. From the station's GUI, you can see the remining empty crates (2nd slot left side), the crate being filled (last slot, top right side), and sealed crates ready for pickup (4 bottom right rows). Look at the screenshots in the Examples section below.
+The last two items have already been discussed in the preceding sections. A Trawl Crate is a customized, chest-sized container used by trawl stations. The empty crate lets you stack a supply of 64 single chests of storage into a single trawl station materials slot. As the station trawls for fish and other things, it fills a single crate until there are no more crate slots, then the station uses the crate's reinforced twine to seal the crate and moves it to one of the station's output slots. From the station's GUI, you can see the remining empty crates (2nd slot left side), the crate being filled (last slot, top right side), and sealed crates ready for pickup (4 bottom right rows). Look at the screenshots in the Examples section below.
 
 ![Crafting Trawl Crate][crafting_trawl_crate] ![][label_trawl_crate]
 

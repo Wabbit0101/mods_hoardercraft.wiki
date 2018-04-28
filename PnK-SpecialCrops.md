@@ -1,3 +1,5 @@
+As of: mc1.12.2-4.0b2 (Mar-2018)
+
 ## Table of Contents
  * [Albino Melons](#albino-melons)
  * [Wild Pinkly Potatoes](#wild-potatoes)
@@ -14,6 +16,8 @@ To obtain the seed of an albino melon plant for farming, you MUST allow the orig
 
 (On Left) Melon seedling found after spaming a grass area with pinkly poo. (On Right) An albino melon farm.
 
+**TIP:** Because of their lack of color, the generated seedlings can be very difficult to spot in their early growth stages. However, the seedlings emit bright light during this stage. Just check the area where you've applied the fertilizer as it gets dark; any block that is now hosting a melon seedling will be lit and easy to spot. Plant a marker near the seedling so you don't accidentally destroy it before it's grown enough to be clearly visible.
+
 #### Rainbow Slices
 Rainbow slices are the edible fruit drops of an albino melon plant. Every slice restores 5 hunger points(![][_5pts]) immediately, has a very high saturation value, and a 2 min saturation buff (which restores even more hunger and health). There are several types of rainbow slices as indicated by their different colors. When eaten, some types have additional beneficial effects such as instant health regeneration or good luck. These special slices are always edible and their bonus effect is shown in their tooltips. Note that a bonus effect's duration depends on the type of the effect; the duration can also vary based on what potions are in effect when a player eats the rainbow slice.
 
@@ -26,9 +30,9 @@ You can convert many enhanced rainbow slices into their equivalent potions. Just
 **[^Back To Top^](#)**
 
 ## Wild Potatoes
-Wild Potato plants are a random seedling generated when you apply [Pinkly Poo][pinkly_poo_link] to a [Dirty Dirt][farming_dirtydirty_link] area. All wild potatoes are more nutritious and hardy than standard potatoes and they come in a variety of sub-types natural to different biomes. Some wild potatoes provide unique extracts you need to craft or farm other mod products. Most wild potatoes are unsafe for direct consumption raw as they can be poisonous; you'll need to prepare these potatoes with some [Edible Clay][edible_clay_link] before eating them.
+Wild Potato plants are a random seedling generated when you apply [Pinkly Poo][pinkly_poo_link] to a [Dirty Dirt][farming_dirtydirty_link] area with a water source nearby. All wild potatoes are more nutritious and hardy than standard potatoes and they come in a variety of sub-types natural to different biomes. Some wild potatoes provide unique extracts you need to craft or farm other mod products. Most wild potatoes are unsafe for direct consumption raw as they can be poisonous; you'll need to prepare these potatoes with some [Edible Clay][edible_clay_link] before eating them.
 
-Please note that in the table descriptions "generating" refers to the generation rate for farm-planted wild potato crops. Wild potatoes are not part of normal Minecraft biome generation and you must use Pinkly Poo to obtain your original seedlings.
+Please note that in the table descriptions "generating" refers to the generation rate for farm-planted wild potato crops. Wild potatoes are not part of normal Minecraft biome generation and you must use Pinkly Poo to obtain your original plantlings.
 
 | Icon | Name | Natural Biome | Description |
 |:---:|:---|:---|:---|
@@ -51,23 +55,23 @@ Rainbow Seeds are dropped by the Albino Pods found growing on normal [Beanstalks
 
 ![Rainbow Seeds Recipe][rainbow_seeds_crafting] ![][rainbow_seeds_label]
 
-Use rainbow seeds to plant an area up to 5x5 with a random assortment of crops or fungi. The choice of crops and fungi is not biome-dependent but does depend on the set of crop-supplying mods present. VFP will automatically integrate Harvestcraf, RealWorld, and Natura crops and plants if those mods are active. Other mods can register their crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
+Use rainbow seeds to plant an area up to 5x5 with a random assortment of crops or fungi. The choice of crops and fungi is not biome-dependent but does depend on the set of crop-supplying mods present. VFP will automatically integrate Harvestcraft, RealWorld, and Natura crops and plants if those mods are active. Other mods can register their crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
 
 **[^Back To Top^](#)**
 
 ## Toxic Crops
-Toxic crops result when you apply some form of poison or infestation to a regular crop such as potatoes or carrots. When harvested, the toxic variant will produce its own custom drop and usually enough seeds or replant tubers for some level of reproduction via regular farming. The most effective way to obtain toxic crops is to spam a field of regular crops with [Sludge Renew! anti-fertilizer][sludge_renew_link]. None of these crops are edible.
+Toxic crops result when you apply some form of poison or infestation to a regular crop such as potatoes or carrots. When harvested, the toxic variant will produce its own custom drop and usually enough seeds or replant tubers for some level of reproduction via regular farming. The most effective way to obtain toxic crops is to spam a field of regular crops with [Sludge Renew! anti-fertilizer][sludge_renew_link]. None of these crops are edible. 
 
 #### ![][icon_toxic_carrot] Stunted Carrots
-Toxic version of a regular carrot. When harvested drops multiple stunted carrots so is easily reproduced via farming once you've created one or two carrots from direct poison. Brew stunted carrots to create potions of weakness from water or potions of harming from awkward potion. Stunted carrots also have the modifier effects of fermented spider eye on other potions. Has a horrible side-effect when fed to innocent bunnies.
+Toxic version of a regular carrot. When harvested drops multiple stunted carrots so is easily reproduced via farming once you've created one or two carrots from direct poison. These carrots are an easy, abundant source of potion ingredients for tipped arrows and soaked squishy ammo. Brew stunted carrots to create potions of weakness from water or potions of harming from awkward potion. Stunted carrots also have the modifier effects of fermented spider eye on other potions. Will have a horrible side-effect when fed directly to innocent bunnies.
 
 #### ![][icon_blighted_seeds] Blighted Wheat
-Toxic version of regular wheat. Difficult to reproduce via farming due to typical infestation of blight grubs which consume most of the host plant. When harvested, drops Blighted Seeds very rarely but occasionally will drop one or two juicy Blight Grubs if its been really infested. Blight grubs are an excellent nutrition source and Fish Trap bait. You can create large amounts of blighted wheat quickly by poisoning a field of regular wheat directly.
+Toxic version of regular wheat. Difficult to reproduce via farming due to typical infestation of blight grubs which consume most of the host plant. When harvested, drops Blighted Seeds very rarely but occasionally will drop one or two juicy Blight Grubs if its been really infested. Blight grubs are an excellent nutrition source and fish trap bait especially for salmon. You can create large amounts of blighted wheat quickly by poisoning a field of regular wheat directly.
 
 ![Garden of Toxic Crops][farming_toxic_crops] You can grow toxic crops on farmland like other crops.
 
 #### ![][icon_toxic_potato] Toxic Potatoes
-Toxic version of a regular potato. When harvested will drop a poisonous potato and most times a toxic potato replant tuber so you can use a toxic potato farm as a reliable source of poisoned potatoes. Will be difficult to sustain solely on replant tubers as they are dropped only ~80% of the time. The best way to create large amounts of toxic potatoes is to poison a field of regular potatoes directly. Brew toxic potatoes to create potions of poison from water or awkward potion.
+Toxic version of a regular potato. When harvested will drop a poisonous potato and most times a toxic potato replant tuber so you can use a toxic potato farm as a reliable source of poisoned potatoes which are required to make the drying agent used to create food powders and wild potato enzyme powders. A toxic potato farm will be difficult to sustain solely on replant tubers as they are dropped only ~80% of the time. The best way to create large amounts of toxic potatoes is to poison a field of regular potatoes directly. Brew toxic potatoes to create potions of poison from water or awkward potion.
 
 #### Oozy Beets (in development)
 Toxic version of regular beet root plants.
@@ -79,7 +83,7 @@ Tainted Souls Wart grows spontaneously from very slurry-saturated soul sand bloc
 
 ![Farming Souls Wart][farming_souls_wart]
 
-Souls wart has a variety of uses. For example, you can use it to create Darkened Eyes to control Mob Zappers or to create Withering Potion to craft tipped arrows for use in PvP battles or against hostile mobs.
+Souls wart has a variety of uses: you can use it to create Darkened Eyes to control Mob Zappers, or to create Instant Damage or Withering Potion to craft tipped arrows for use in PvP battles or against hostile mobs, or to farm Tainted Souls for villager breeding and as a source of max health buffs.
 
 
 **[^Back To Top^](#)**

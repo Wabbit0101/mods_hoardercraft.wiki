@@ -1,4 +1,4 @@
-As of: mc1.12.2-4.0b1 (Feb-2018)
+As of: mc1.12.2-4.0b2 (Mar-2018)
 
 ## Table of Contents
  * [What Are They?](#what-are-they-)
@@ -18,9 +18,11 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
     * [Ragers Staff](#ragers-staff)
     * [Extreme Diamond Sword](#extreme-diamond-sword)
     * [Bewitched Oaken Sword](#bewitched-oaken-sword-in-development)
+    * [Corrupted Ender Sword](#corrupted-ender-sword)
  * [Squishies Slingshot](#squishies-slingshot-1)
     * [The Slingshot](#the-slingshot)
     * [Squishy Ammo](#squishy-ammo)
+        * [Listing](#listing)
         * [Cooldown Period](#cooldown-period)
         * [Soakable Ammo](#soakable-ammo)
     * [Squishy Ammo Pouch](#squishy-ammo-pouch)
@@ -30,6 +32,7 @@ As of: mc1.12.2-4.0b1 (Feb-2018)
     * [Reinforced Hide Strap](#reinforced-hide-strap)
     * [Entwined Handle](#entwined-handle)
     * [Elastic Hide Strap](#elastic-hide-strap)
+    * [Corrupted Ender Diamond](#corrupted-ender-diamond)
 
 ## What Are They?
 
@@ -102,15 +105,15 @@ Eggnades are corrupted pinkly eggs that have been enhanced with the explosive po
 
 ![Crafting Level-1 Eggnade][crafting_eggnade_1] ![][label_eggnade_1] Least powerful.
 
-There are four(4) power levels of eggnades with each level affecting a larger horizontal area than the previous one. All eggnades affect a fixed +2/-2 vertical zone. The affected area is determined _from the point where the egg lands_ not the position it is thrown from. The most powerful level-4 eggnade is called a "Bossnade" and is designed to help you take on the toughest hostile mobs including withers and dragons. (Note that no eggnade has a one-shot kill force against dragons...yeah I'm looking at you J-Man.)
+There are four(4) power levels of eggnades with each level affecting a larger horizontal area than the previous one. All eggnades affect a fixed +3/-3 vertical zone. The affected area is determined _from the point where the egg lands_ not the position it is thrown from. The most powerful level-4 eggnade is called a "Bossnade" and is designed to help you take on the toughest hostile mobs including withers and dragons. (Note that no eggnade has a one-shot kill force against dragons...yeah I'm looking at you J-Man.)
 
 ![Crafting Bossnade][crafting_bossnade] ![][label_bossnade] Most powerful eggnade.
 
 #### Spawner Destroyer
-If a standard mob spawner is hit by an eggnade, that spawner is destroyed unconditionally--  it doesn't matter what's being spawned or what kind of eggnade was used; however, you must have a direct hit on the spawner to destroy it. The spawner hit triggers _a real explosion_ that will do damage like a regular TnT explosion does, so beware. On rare occasion a destroyed spawner will drop an impressed [Darkened Eye][tainted_wart_farming_pg].
+If a standard mob spawner is hit by an eggnade, that spawner is destroyed unconditionally--  it doesn't matter what's being spawned or what kind of eggnade was used; however, you must have a direct hit on the spawner to destroy it. The spawner hit triggers _a real explosion_ that will do damage like a regular TnT explosion does, so beware. On rare occasion the egg-destroyed spawner will drop a single spawn egg for the creatures spawned from the spawner.
 
 #### Squishies Slingshot
-You'll want to reserve your eggnades for when you really need them. As there is only the slightest cooldown on an eggnade, it's quite common to accidentally over-fire the eggs in the heat of battle. To prevent this, you can use your eggnades as ammunition in a Squishies Slingshot instead of throwing them directly. The slingshot lets you aim better, fling farther, and it has a longer cooldown that helps prevent accidental firing.
+You'll want to reserve your eggnades for when you really need them. As there is only a slight cooldown on an eggnade, it's quite common to accidentally over-fire the eggs in the heat of battle. To prevent this, you can use your eggnades as ammunition in a Squishies Slingshot instead of throwing them directly. The slingshot lets you aim better, fling farther, and it has a longer cooldown that helps prevent accidental firing.
 
 **[^Back To Top^](#)**
 
@@ -129,7 +132,7 @@ An Enhanced Diamond Sword is basically a much better diamond sword: it hits hard
 
 ![Crafting Enhanced Diamond Sword][crafting_enhanced_diamond_sword] ![][label_enhanced_diamond_sword]
 
-Note: to repair any kind of enchanced diamond weapon, you must supply at least two(2) regular diamonds at the anvil. 
+Note: to repair any kind of enchanced diamond weapon, you must supply at least two(2) regular diamonds at the anvil eventhough just one is used in the operation.
 
 ### Mob-Luv Cudgel (Stained Bone Club)
 If you manage to obtain some Stained Bones either from pillaging a Beanstalk or from a desert pyramid's loot chest, you can make yourself one of these crude but very effective clubs. These brute force bashing babies can usually wipe out most standard hostiles, including creepers and armored skeletons, in one or two hits. As a bonus, as you bludgeon the hapless target, rather than blood, the victim often spews experience orbs.
@@ -205,7 +208,18 @@ The Bewitched Oaken Sword is a unique and rare loot item found in the undergroun
 
 **[^Back To Top^](#)**
 
+### Corrupted Ender Sword
+
+The Corrupted Ender Sword is a late game craftable sword that you make with Corrupted Ender Diamonds. To create the corrupted diamonds, you need an ender dragon Eye of Giants which is a new loot item dropped by ender dragons killed by players. Very rarely, the extremely lucky Beanstalk looter will discover one of these eyes hidden in the drops from an angry protector block; however, it's probably more productive to just slay an ender dragon. Read the [Utility Items](#utility-items) section below for details on how to create Corrupted Ender Diamonds.
+
+![Crafting Corrupted Ender Sword][crafting_endersword] ![][label_endersword]
+
+This sword deals special damage to mobs native to the End dimension like endermen and dragons; in particular, endermen are so debilitated as to no longer be able to teleport away from the player when attacked. Other kinds of mobs are infected with the corrupting Ender Fever in addition to receiving severe hit damage. Ender fever makes a mob teleport randomly at an accelerating pace until it literally explodes. The sword is highly durable at 2x that of an enhanced diamond sword or ~5x that of a diamond sword.
+
+**[^Back To Top^](#)**
+
 ## Squishies Slingshot
+![Into The Sling of Things][advancement_into_the_slingofthings]
 
 The Squishy Slingshot is the mod's answer for a bow-like implement that lets you toss squishable (splatable?) projectiles like Pinkly Eggs, Eggnades, Fetid Mulch, and disgusting Balls o' Manure with a bit more control than just spam-throwing. Note that by default you must have the Vanilla Food Pantry (VFP) mod installed to craft some of the items shown below. In particular, the Elastic Hide Strap used to make the slingshot requires Hide Straps; standard string or string-substitutes will not work.
 
@@ -219,21 +233,23 @@ The slingshot's body is a single item, the Sturd-Y Branch, that you get from cho
 
 For the straps and pouch you need Animal Hide. You can cut straps from leather or rabbit hide using a piece of Red Flint. Then soak the straps in a bucket of Liquid Slime to create Elastic Hide Straps. For the pouch, any `portionHide` item will work. Read the [Utility Items](#utility-items) section below for details.
 
+#### Enchantment
+You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot.
+
 ### Squishy Ammo
 ![Squishy Ammo on Display][squishy_ammo_gallery]
 
-PinklySheep let's you use any of its "throwable things" in a Squishies Slingshot. So for instance, you can use Lumiballs or ender pearls as ammunition in addition to the more obvious weapon-related choices like Eggnades. Also, the mod adds some new slingable ammo based on a few standard items that are a natural fit for the squishies slingshot; items like snowballs (Snowball Surprise: looks like a snowball, tastes like a snowball, hits like a rock) and chicken eggs (Rotten Eggs: they really do stink and are bad bad bad to the core). All the things you can catapult from your portable catapult:
- * Chicken eggs, Pinkly Eggs, Eggnades, Rotten Eggs (all)
- * Balls o' Manure
- * Snowballs, Snowball Surprise
- * Fetid Mulch
- * Slimeballs, Ricochet Slimeballs
- * Small Rocks, Stone Marbles
+PinklySheep let's you use any of its "throwable things" in a Squishies Slingshot. So for instance, you can use Lumiballs or ender pearls as ammunition in addition to the more obvious weapon-related choices like Eggnades. Also, the mod adds some new slingable ammo based on a few standard items that are a natural fit for the squishies slingshot; items like snowballs (Snowball Surprise: looks like a snowball, tastes like a snowball, hits like a rock) and chicken eggs (Rotten Eggs: they really do stink and are bad bad bad to the core). The things you can catapult from your portable catapult include:
+ * Chicken eggs, Pinkly Eggs, Eggnades, Rotten Eggs (soakable)
+ * Balls o' Manure (soakable)
+ * Snowballs, Snowball Surprise (soakable)
+ * Fetid Mulch (soakable)
+ * Slimeballs (soakable), Ricochet Slimeballs (soakable)
+ * Small Rocks, Stone Marbles (soakable), Stone Strikers
  * Splash Potions, Lingering Potions
- * TnT Potatoes (all including the 'Dud')
+ * TnT Potatoes (soakable)
  * Lumiballs
  * Ender Pearls
-    
 
 #### Cooldown Period
 All squishy ammunition have a cooldown period. Note that this cooldown is not on the slingshot but on each type of ammo and that the value can differ from type to type. In general the cooldown is less than 1 second and isn't noticeable; however, more powerful ammo like Eggnades and TnT Potatoes can have noticeably longer cooldowns.
@@ -257,7 +273,7 @@ The recipe above shows Animal Hide as the two ties for the pouch, but any `strin
 ## Utility Items
 
 ### Pinkly Infused Gem
-A pinkly infused gem is like a pinkly rod except instead of transfering the pinkliness into a stick form, you use a crystal like diamond or ruby. These gems are used to magnify the damage done by Bossnades and Rager Staffs.
+A pinkly infused gem is like a pinkly rod except instead of transfering the pinkliness into a stick form, you use a crystal like a diamond or ruby. These gems are used to magnify the damage done by Bossnades and Rager Staffs.
 
 ![Crafting Infused Gem][crafting_pinkly_infused_diamond]
 
@@ -279,9 +295,19 @@ An entwined handle is an infused pinkly rod that is wrapped with reinforced hide
 ![Crafting Entwined Handle][crafting_entwined_handle]
 
 ### Elastic Hide Strap
-Elastic Hide Strap is animal hide that is elasticized after a soaking process with Liquid Slime. Currently, its only use is as straps for the Squishy Slingshot.
+Elastic hide strap is animal hide that is elasticized after a soaking process with Liquid Slime. Currently, its only use is as straps for the Squishy Slingshot.
 
 ![][crafting_liquid_slime_bucket] (Liquid Slime) ![][arrow_right] ![Crafting Elastic Hide Strap][crafting_elastic_hide_strap]
+
+### Corrupted Ender Diamond
+A corrupted ender diamond is used to create special weapons for fighting End-native mobs. To get these diamonds, you first need to corrupt an ender dragon Eye of Giants which requires a Dark Tome, an anvil, and a boatload of experience points as shown below. The Dark Tome's level (I-III) indicates how many corrupted diamonds the eye can produce.
+
+![][crafting_corrupted_enderdragon_eye] ![][label_corrupted_enderdragon_eye]
+
+Now using a regular crafting grid, you can convert [Enhanced Diamonds](#enhanced-diamond), into corrupted ender diamonds.
+
+![][crafting_corrupted_ender_diamond]
+
 
 **[^Back To Top^](#)**
 
@@ -339,7 +365,13 @@ Elastic Hide Strap is animal hide that is elasticized after a soaking process wi
 [example_ocelot_macuahuitl_tier]: images/PnK/weaponry/label_ocelot_macuahuitl_details.png
 [crafting_ragerstaff]: images/PnK/weaponry/pnk_crafting_ragers_staff.png
 [label_ragerstaff]: images/PnK/weaponry/label_ragers_staff.png
+[crafting_endersword]: images/PnK/weaponry/pnk_crafting_corrupted_ender_sword.png
+[label_endersword]: images/PnK/weaponry/pnk_label_corrupted_ender_sword.png
+[crafting_corrupted_enderdragon_eye]: images/PnK/weaponry/pnk_crafting_corrupted_ender_eye.png
+[label_corrupted_enderdragon_eye]: images/PnK/weaponry/pnk_label_corrupted_ender_eye.png
+[crafting_corrupted_ender_diamond]: images/PnK/weaponry/pnk_crafting_corrupted_diamond.png
 
+[advancement_into_the_slingofthings]: images/PnK/weaponry/advancement_into_the_sling_of_things.png
 [squishy_ammo_gallery]: images/PnK/weaponry/example_gallery_squishy_ammo.png
 [crafting_squishy_slingshot]: images/PnK/weaponry/pnk_crafting_squishy_slingshot.png
 [label_squishy_slingshot]: images/PnK/weaponry/pnk_label_squishy_slingshot.png

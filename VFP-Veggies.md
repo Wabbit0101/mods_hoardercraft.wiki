@@ -9,6 +9,7 @@ VFP's focus is on making standard Minecraft fruit and vegetables more useful to 
  * [Roasted Seeds](#roasted-seeds)
  * [Caramelized Alliums](#caramelized-alliums)
  * [Edible Cactus](#edible-cactus)
+ * [Glazed Carrots](#molasses-glazed-carrots)
  
 ## Pumpkin Slices
 VFP allows you to use standard pumpkins as a direct food source in addition to its usual use in pumpkin pie. To get edible pumpkin you slice a pumpkin block like you would slice up a melon block using a [Flint Cutter][utensils_overview_desc] on a crafting table. Smelt the Pumpkin Slices to get Roasted Pumpkin. The roasted item restores 2 food points (![][hunger_2pts]), the raw slice just 1 point (![][hunger_1pt]). There are also many recipes that can use raw and roasted pumpkin slices as ingredients.
@@ -88,6 +89,12 @@ A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as
 
 ![Using Edible Cactus In Recipe 1][example1_use_edible_cactus]
 
+**[^Back To Top^](#)**
+
+## Molasses Glazed Carrots
+Carrots are one of the first and easiest foods for a player to obtain. As with mushrooms, VFP provides many more ways to use carrots for food than just eating them raw. Molasses Glazed Carrots is a recipe designed for carrots specifically. It lets you create a dish that works as its own meal (restores ![][hunger_10pts]) or as a salad or sandwich ingredient. 
+
+![Crafting Molasses Glazed Carrots][glazed_carrots] ![][label_glazed_carrots]
 
 **[^Back To Top^](#)**
 
@@ -106,6 +113,7 @@ A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as
 [hunger_2pts]: images/HUD/hunger_2pts.png
 [hunger_6pts]: images/HUD/hunger_6pts.png
 [hunger_4pts]: images/HUD/hunger_4pts.png
+[hunger_10pts]: images/HUD/hunger_10pts.png
 
 [crafting_pumpkin_slices]: images/VFP/fooditems/vfp_crafting_pumpkin_slices.png
 [label_pumpkin_slice]: images/VFP/fooditems/vfp_label_raw_pumpkin_slice.png
@@ -144,3 +152,6 @@ A Veggie Kebab. Uses prepared cactus pads as the main ingredient. Yumilicious as
 [label_grilled_cactus_pad]: images/VFP/fooditems/vfp_label_grilled_cactus_pad.png
 [example1_use_edible_cactus]: images/VFP/fooditems/vfp_crafting_vkebabs_with_cactus.png
 [example2_use_edible_cactus]: images/VFP/fooditems/vfp_crafting_deckers_with_cactus.png
+
+[glazed_carrots]: images/VFP/fooditems/vfp_crafting_molasses_glazed_carrots.png
+[label_glazed_carrots]: images/VFP/fooditems/vfp_label_molasses_glazed_carrots.png

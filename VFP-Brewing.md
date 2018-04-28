@@ -21,10 +21,11 @@ Read the [New Mob Drops][pg_new_mob_drops] page to get details about the differe
 | Item | Name | For | Description |
 | :---: | :--- | :--- | :--- |
 |![Fire Proofing][icon_fire_proofing]|Fire Proofing | Magma Cream | Fire proofing is a new compound you craft from netherrack and ice blocks. Use it as a reactant to brew Fire Resistance potions. ![Crafting Fire Proofing Compound][craft_fire_proofing]|
-|![Fermented Feather][icon_fermented_feather]|Fermented Feather| Fermented Spider Eye | You craft fermented feathers from standard chicken feathers. Use it as you would fermented spider eye (many different potion effect combinations), to create an Instant Damage potion from plain water, or to convert a Luck potion into an Unluck one. ![Crafting Fermented Feathers][craft_fermented_feathers]|
+|![Fermented Feather][icon_fermented_feather]|Fermented Feather| Fermented Spider Eye | You craft fermented feathers from chicken feathers. Use it like fermented spider eye (many different potion effect combinations), to create an Instant Damage potion from plain water, or to convert a Luck potion into an Unluck one. ![Crafting Fermented Feathers][craft_fermented_feathers]|
 |![Bat Sonar][icon_bat_sonar]|Bat Sonar|Golden Carrot| Bat sonar is a new uncommon drop from bats. Use it as a reactant to brew Night Vision potions. |
 |![Horse Tear][icon_horse_tear]|Horse Tear|Ghast Tear| Horse tears are a new rare drop from adult horses. Use it as a reactant to brew Regeneration II potions. |
 |![Bat Poop][icon_bat_poop]|Bat Poop|Dragon's Breath| Bat poop (guano) is a new drop from bats. Use it as a reagent to convert splash potions to lingering potions. |
+|![Guardian Air Sac][icon_guardian_airsac]|Guardian Air Sac|Dragon's Breath| Air sacs are a new drop from regular guardians. Use it as a reagent to convert splash potions to lingering potions. |
 |![Flower Powder][icon_flower_powder]|Flower-Power Powder|--| Flower-power powder is a compound food powder you craft from a variety of flowers. Use it to brew Luck and Goood JuJu potions. ![Crafting Flower-Power Powder][craft_flower_power]|
 |![Horse Sweat][icon_horse_sweat]|Horse Sweat|Blaze Powder| Horse sweat is a new uncommon drop from adult horses. Use it to brew Strength II potions. |
 
@@ -143,6 +144,7 @@ Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (whi
 [icon_horse_tear]: images/VFP/drops/icon_horse_tear.png
 [icon_horse_sweat]: images/VFP/drops/icon_horse_sweat.png
 [icon_bat_poop]: images/VFP/drops/icon_bat_poop.png
+[icon_guardian_airsac]: images/VFP/drops/icon_guardian_airsac.png
 [icon_flower_powder]: images/VFP/powders/icon_flower_powder.png
 [icon_ink_pearl_fragment]: images/VFP/drops/icon_ink_fragment.png
 
