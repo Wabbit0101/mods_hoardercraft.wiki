@@ -45,12 +45,12 @@ You can use either three awkward or three thick potions as the base for Witherin
 
 ![Withering Potion][withering_potion_brewing] 1 wart => 3 potions ![][withering_potion_brewed] ![][withering_potion_label]
 
-Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion; however you need it to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply (add gunpowder or silverfish dust to convert to splash then add dragon's breath or bat poop for lingering). Once you have the lingering potions you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
+Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion; however you need it to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply (add gunpowder to convert to splash then add dragon's breath or bat poop for lingering). Once you have the lingering potions you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
 
 ### Craft Tipped Arrows
 ![Arrow of Withering][wither_tipped_arrow] ![][wither_tipped_arrow_label]
 
-The short-lived bit of glowing in the potion let's you know if you've hit your intended target successfully. For non-players (mobs and npcs like villagers), the hunger component probably won't have any effect.
+The short-lived bit of glowing in the potion lets you know if you've hit your intended target successfully. For non-players (mobs and npcs like villagers), the hunger component probably won't have any effect.
 
 **[^Back To Top^](#)**
 

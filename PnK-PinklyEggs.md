@@ -152,7 +152,7 @@ The pinkly Hack Sword's name says it all. This weapon is meant to cut, hack, sla
 
 ![Crafting a Pinkly Hack Sword][crafting_hacksword] ![][label_hacksword]
 
-You can repair a pinkly Hack Sword on an anvil with Mending Twine or any of its derivatives like Reinforced Twine. Every time you behead a mob, the sword will automatically repair some damage, up to 6% of its max durability.
+The downside of a hack sword, is that it has pretty poor durability. However, you can repair a pinkly Hack Sword on an anvil with Mending Twine or any of its derivatives like Reinforced Twine. Also every time you behead a mob, the sword will automatically repair some of its damage, up to 6% of its max durability.
 
 As of now, the only way to enchant a hack sword is with X-Enchantments and then only a small subset of enchants will stick: Sharpness, Protection, Looting, Corrupting Taint, Sweeping Edge, and Silk Touch. Looting and Silk Touch are particularly important if you want to ensure each kill drops a mob head; otherwise, the drop rate for mob heads is approximately 1 per 16 _kills_ if no looting is present.
 
@@ -210,7 +210,7 @@ The Bewitched Oaken Sword is a unique and rare loot item found in the undergroun
 
 ### Corrupted Ender Sword
 
-The Corrupted Ender Sword is a late game craftable sword that you make with Corrupted Ender Diamonds. To create the corrupted diamonds, you need an ender dragon Eye of Giants which is a new loot item dropped by ender dragons killed by players. Very rarely, the extremely lucky Beanstalk looter will discover one of these eyes hidden in the drops from an angry protector block; however, it's probably more productive to just slay an ender dragon. Read the [Utility Items](#utility-items) section below for details on how to create Corrupted Ender Diamonds.
+The Corrupted Ender Sword is an advanced-game craftable sword that you make with Corrupted Ender Diamonds. To create the corrupted diamonds, you need an ender dragon Eye of Giants which is a new loot item dropped by ender dragons killed by players. Very rarely, the extremely lucky Beanstalk looter will discover one of these eyes hidden in the drops from an angry protector block; however, it's probably more productive to just slay an ender dragon. Read the [Utility Items](#utility-items) section below for details on how to create Corrupted Ender Diamonds.
 
 ![Crafting Corrupted Ender Sword][crafting_endersword] ![][label_endersword]
 
@@ -234,7 +234,7 @@ The slingshot's body is a single item, the Sturd-Y Branch, that you get from cho
 For the straps and pouch you need Animal Hide. You can cut straps from leather or rabbit hide using a piece of Red Flint. Then soak the straps in a bucket of Liquid Slime to create Elastic Hide Straps. For the pouch, any `portionHide` item will work. Read the [Utility Items](#utility-items) section below for details.
 
 #### Enchantment
-You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot.
+You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot. (Well, a _regular_ infinity enchantment has no effect... wink wink wink hint hint wink wink.)
 
 ### Squishy Ammo
 ![Squishy Ammo on Display][squishy_ammo_gallery]

@@ -1,4 +1,5 @@
-# Ores Summary
+As of: mc1.12.2-4.0b4 (May-2018)
+
 The table below gives a quick overview for most of the new ores and their related-items that you'll find in PinklySheep. You can disable the generation of all these blocks by changing the appropriate configuration option.
 
 ## Ores Roll Call
@@ -8,7 +9,7 @@ The table below gives a quick overview for most of the new ores and their relate
 |![Bleaching Crystals Ore][bleaching_ore_b]|Bleaching Crystals Ore| Nether | Raw ore form of Bleaching Crystals, the only source material for Bleaching Powder. |
 |![Pigman Poo Ore][pigman_poo_netherrack_b]|Fossilized Pigmanosaurus Poo Ore| Nether, Overworld| Blocks of netherrack, soul sand, and clay that contain the fossilized drops of pigmanosaurus. Drops Pigmanosaurus Poo when broken. Very rare in the overworld. |
 |![Primordial Paleosoil][primordial_paleosol_b]|Primordial Paleosol Rock| Nether | One of the original dimensional ores like bedrock formed in the earliest beginning of the dimensional multi-verses of Minecraft (yeah...that's it...waaay back 'then'...). Inert in the nether and end dimensions, but assuming the surrounding overworld conditions are right, Primordial Paleosol will terraform any surrounding basic rock materials to their next geo stages. For example, it will trigger the weathering of netherrack to Netherrack Gravel and then to Pre-Gravel and then to gravel. Like bedrock, is resistant to wither and dragon explosions. |
-|![Ancient Netherrack Ore][ancient_netherrack_b]|Ancient Netherrack Ore| Nether| Blocks of ancient netherrack as created by the original primeordial terraforming processes. Uncommon. Drops dense Nether Crystals when broken. Gravity aware block that falls like gravel or sand. If dropped into a body of lava in the overworld, will release some of the embedded dense nether, terraforming the surrounding area into netherrack spikes. |
+|![Ancient Netherrack Ore][ancient_netherrack_b]|Ancient Netherrack Ore| Nether| Blocks of ancient netherrack as created by the original primordial terraforming processes. Uncommon. Drops dense Nether Crystals when broken. Gravity aware block that falls like gravel or sand. If dropped into a body of lava in the overworld, will release some of the embedded dense nether, terraforming the surrounding area into netherrack spikes. |
 
 ## Ore Related Drops
 

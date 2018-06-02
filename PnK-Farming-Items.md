@@ -1,6 +1,8 @@
-# Farming Summary
+As of: mc1.12.2-4.0b2 (Mar-2018)
+
 The table below gives a quick overview for most of the new farming-related items you'll find in PinklySheep. To get more details about the various items, read their respective wiki pages as linked in the summary descriptions. Note that by "Farming-Related" we mean crop and tree farming, passive mob (animal) farming, _and_ hostile mob (monster) farming.
 
+## Table of Contents
  * [Poo](#-poo-roll-call)
  * [Squirmies](#squirmies-roll-call)
  * [Slurry](#slurry-roll-call)
@@ -83,9 +85,9 @@ Many of the animal "[Poo](#)" items are also viable crop and plant fertilizers. 
 |:---|:---|:---|
 |![Compost blob][compost]|[Compost Blob][compost_details]|A fabulous bonemeal substitute. Compost is renewable and easily obtained by players even in peaceful or easy game modes. Works on flowers and crops as expected as well as other growables such as sugar cane, vines, water lilies, and chorus fruit. |
 |![Tree Grow][treegrow]|[Miracle Tree Grow][treegrow_details]|A super fertilizer that you use to grow trees in one go. Apply it directly to a tree sapling or mushroom, and you're very likely to get a fully grown tree or giant mushroom immediately. Use it against sugar cane to grow super-tall sugar cane as decoration. Required ingredient in [Beanstalk Grow! fertilizer][beanstalk_grow_details].|
-|![Fecundity Dust][fecundity_dust]|[Fecundity Dust][fecund_dust_details]|A super fertilizer enhancer you use to create other mod fertilizer items. You can also combine Albino Seeds with fecundity dust to create Rainbow Seeds. |
+|![Fecundity Dust][fecundity_dust]|[Fecundity Dust][fecund_dust_details]|A super fertilizer enhancer you use to create other mod fertilizer items. You can also combine Albino Melon Seeds with fecundity dust to create Rainbow Seeds. |
 |![Sludge Renew!][sludge_renew]|[Sludge Renew!][sludge_renew_details]|A super anti-fertilizer used to affect Sludge blocks so they do not form Condemned Earth. You can also apply it to plain dirt or farmland to produce Dirty Dirt for farming wild potatoes, or against cacti to grow giant cacti.|
-|![Beanstalk Grow!][beanstalk_grow]|[Beanstalk Grow!][beanstalk_grow_details]|Special super-fertilizer used to feed viable beanstalk saplings. Required to grow sapling to final beanstalk. |
+|![Beanstalk Grow!][beanstalk_grow]|[Beanstalk Grow!][beanstalk_grow_details]|Special super-fertilizer used to feed viable beanstalk saplings. Required to grow the sapling into a beanstalk. |
 
 **[^Back To Top^](#)**
 

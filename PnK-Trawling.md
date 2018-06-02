@@ -56,11 +56,11 @@ Place your farm box so that it has an air block above or below and at least two 
 
 ![A squirmy box farm][example_squirmies_farm] ![][arrow_right] ![Earthworms Farm GUI][example_squirmies_farm_gui_1]
 
-Drop any loose earthworms you're harvesting from a compost farm and green waste blocks into the left side slots; the green waste is what feeds the worms and must be replenished occasionally. Over time, any excess squirmies and waste by-products are dropped off in the right side slots. _Make sure you pipe the waste products out of the box_ (see the hopper and chest in the picture above as an example), otherwise the waste begins to negatively impact the health of the farm. Presently, a box farm can hold up-to 16K or 32 masses of squirmies before it becomes over-crowded. At this point, you can simply remove some of the masses to other storage and let the farm refill.
+Drop green waste blocks and any loose earthworms you're harvesting from a compost farm into the left side slots; the green waste is what feeds the worms and must be replenished occasionally. Over time, any excess squirmies and waste by-products are dropped off in the right side slots. _Make sure you pipe the waste products out of the box_ (see the hopper and chest in the picture above as an example), otherwise the waste begins to negatively impact the health of the farm. Presently, a box farm can hold up-to 16K or 32 masses of squirmies before it becomes over-crowded. At this point, you can simply remove some of the masses to other storage and let the farm refill.
 
 ![Example Farm Waste Products][example_squirmies_farm_waste] Farm waste products (this is good stuff!)
 
-Although the trawl station uses only earthworm masses for bait, you can use a squirmies farm for Waastis Eaticus Larvae as well. As you'll need a bit of larvae to create Green Waste blocks, having a box farm for each type of squirmy is a good idea. For larvae in particular, a farm box is a more efficient way to get new squirmies from a block of manure plus you get waste products to craft into slimeballs and Guardian Chum.
+Although the trawl station uses only earthworm masses for bait, you can use a squirmies farm for Waastis Eaticus Larvae as well. As you'll need a bit of larvae to create Green Waste blocks, having a box farm for each type of squirmy is a good idea. For larvae in particular, a farm box is a more efficient way to get new squirmies from a block of manure plus you get waste products to craft into slimeballs, Guardian Chum, and other things.
 
 ![Larvae Farm GUI][example_squirmies_farm_gui_2] Use blocks of manure for nutrients!
 
@@ -87,13 +87,13 @@ A trawl station has a set of environment requirements for installation and prope
 
 ![Placing a Trawl Station in a river][trawl_station_river_placement] A trawl station installed in a deep river.
 
-Second, the station has to be set into one of six modes of operation. Depending on the mode, additional requirements for materials and surrounding biome may exist; see the table below. The default and simpliest mode, the "Minecraft" mode matches what you'd get from manual fishing and requires a mass of earthworms for bait; read the "[Squirmies Box Farm](#squirmies-box-farm)" section above to find out how to get this bait.
+Second, the station has to be set into one of six modes of operation. Depending on the mode, additional requirements for materials and surrounding biome may exist; read the table below. The default and simpliest mode, the "Minecraft" mode matches what you'd get from manual fishing and requires a mass of earthworms for bait; read the "[Squirmies Box Farm](#squirmies-box-farm)" section above to find out how to get this bait.
 
 To change the station's mode you have to put a specific selector item into the left topmost slot in the station's GUI. You can switch between modes for a single station without breaking the block.
 
 |Item|Mode|Bait|Description
 |:---:|:---|:--:|:---|
-|(none)|Minecraft|Y|Default mode. Everything caught is kept and items (fish vs junk vs treasure) have the same distribution as manual fishing. |
+|(none)|Minecraft|Y|Default mode. Everything caught is kept, and items (fish vs junk vs treasure) have the same distribution as manual fishing. |
 |![][icon_scavenger]|Scavenger|Y|Most non-fish items are recycled or discarded, including damaged armor, tools, and weapons. All fish, enchanted books and a few choice standard items are kept; you can extend the list of kept items using configuration options. Note that only standard game items like potion water bottles and saddles are reduced to stackable material items. |
 |![][icon_fisherman]|Fisherman|Y|Only fish and edible items like shellfish are kept. To capture massive amounts of fish, use an _additional_ bait like Blighted Grubs; earthworm mass bait is required always. This mode is very useful for generating player food and bait fish for the two Cousteau modes.|
 |![][icon_librarian]|Librarian|N|Any caught book, tool or weapon that is enchanted and not too damaged is stripped to one or more Locked Enchantment books. All other items are discarded unconditionally. Live bait is not required, but books are if you want the stripping of tools and weapons. Otherwise, only enchanted books are saved as caught. |

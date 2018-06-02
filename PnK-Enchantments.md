@@ -114,7 +114,7 @@ Then then again, sometimes luck is with you (seriously luck helps a lot when hun
 ![][x_book_sample4] 
 
 ### X-Enchanted Gear
-All of the golden gear (armor, tools, weapons) you find in a beanstalk's heart loot boxes will be X-enchanted. However, many other items like bows, shields, elytras, even shears can also include bonus exchantments. In general the X-enchantments tweak a golden item so it performs at a level comparable to a diamond counterpart.  The golden items almost always come with Mending and an over-level of Unbreaking enchants, so _in combat_ they actually exhibit very good durability properties.
+All of the golden gear (armor, tools, weapons) you find in a beanstalk's heart loot boxes will be X-enchanted. However, many other items like bows, shields, elytras, even shears can also include bonus exchantments. In general the X-enchantments tweak a golden item so it performs at a level comparable to a diamond counterpart. The golden items almost always come with Mending and an over-level of the Unbreaking enchant, so _in combat_ they actually exhibit very good durability properties.
 
 #### Examples
 Most X-enchanted items are the golden tools, swords, and armor you find in the heart loot boxes of a regular beanstalk. There is a X-enchanted variant of every standard golden tool, weapon, and armor piece (excluding horse armor).

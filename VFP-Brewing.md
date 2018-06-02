@@ -1,8 +1,10 @@
-# VFP: Brewing Items
-As of: mc1.12.2-4.1.0 (Oct-2017)
+As of: mc1.12.2-4.2.0 (May-2018)
 
-VFP adds a few items to your brewing pantry. Most items are substitute ingredients or reactants but some let you create new custom potions blends. You can brew most of the new blends with either Awkward potion or Thick potion as a base; this allows you to brew our potions with glowstone dust or an equivalent (like SuperBlock's Luminesce) instead of nether warts.
+VFP adds a few items and a new craft-technique to your brewing pantry. Most new items are substitute ingredients or reactants but some let you create new custom potions blends. You can brew most of the new blends with either Awkward potion or Thick potion as a base; this allows you to brew our potions with glowstone dust or an equivalent, like SuperBlock's Luminesce, instead of nether warts.
 
+The new craft-technique lets you combine existing potions into a new item called a "Moonshine Potion" or tonic. Moonshine tonics (and the related Bootleg Gelo) are stackable and you can customize their coloring so each blend easily identified in your hotbar or player inventory. Read the [Moonshine Potions][pg_moonshine_potions] for more information.
+
+## Table of Contents
  * [Item Substitutions](#item-substitutions)
  * [Potion of The Ocean Deep](#potion-of-the-ocean-deep)
  * [Potion of Bear's Spirit I+II](#potion-of-bear-s-spirit-i-ii)
@@ -13,7 +15,7 @@ VFP adds a few items to your brewing pantry. Most items are substitute ingredien
    * [Raw Caffeine](#raw-caffeine)
    * [Goood and Baaad JuJu](#goood-and-baaad-juju)
 
-You can disable _all_ of the mod's brewing extensions and recipes by setting the `potions_enabled` configuration option to `false`. Note that you will still be subject to food poisioning effects if you eat certain foods.
+You can disable _all_ of the mod's brewing extensions and recipes by setting the `potions_enabled` configuration option to `false`. Note that you will still be subject to food poisioning effects if you eat certain foods. To disable the crafting recipes for moonshine potions and bootleg gelos (which does not depend on our potions specifically), disable the `moonshine_mixing_enabled` configuration option.
 
 ## Item Substitutions
 Read the [New Mob Drops][pg_new_mob_drops] page to get details about the different drops referenced below.
@@ -71,7 +73,7 @@ Like other VFP's potion blends, you can brew Wolf's Spirit with either awkward p
 **[^Back To Top^](#)**
 
 ## Potion of Undying
-Potion of Undying is brewed from a crafted Phoenix Feather item and [Goood JuJu potion](#goood-and-baaad-juju). To create a phoenix feather you need three(3) [Felis Life Essence][pg_new_mob_drops] items and three special feathers. VFP's own Colored Feather is considered a special feather as is PinklySheep's parrot feathers and Animania's peacock feathers.
+Potion of Undying is brewed from a crafted Phoenix Feather item and [Goood JuJu potion](#goood-and-baaad-juju). To create a phoenix feather you need three(3) [Felis Life Essence][pg_new_mob_drops] items and three special feathers. VFP's own Colored Feather is considered a special feather as is PinklySheep's parrot feathers and Animania's or Exotic Bird's peacock feathers.
 
 ![Crafting Phoenix Feather][crafting_phoenix_feather] -or- ![][crafting_phoenix_feather_pnk]
 
@@ -105,6 +107,8 @@ Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (whi
 **[^Back To Top^](#)**
 
 [pg_new_mob_drops]: VFP-MobDrops
+[pg_moonshine_potions]: VFP-Moonshine-Potions
+[right_arrow]: images/HUD/arrow_right.png
 
 [craft_fire_proofing]: images/VFP/brewing/vfp_crafting_fire_proofing_compound.png
 [craft_fermented_feathers]: images/VFP/brewing/vfp_crafting_fermented_feathers_inline.png

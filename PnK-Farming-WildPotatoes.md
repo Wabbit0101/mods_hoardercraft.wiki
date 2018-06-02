@@ -49,7 +49,7 @@ Create your elevated farm so you have access to see the current depth to which t
 
 ![Example of elevated bed][elevated_bed_2] A simple 4x4 elevated bed in a test world
 
-For this to work the kind of substrate you use in the bed's layers is important. Make sure you make the top layer Dirty Dirt always. The bottom two layers can be be either more dirty dirt or coarse dirt. Coarse dirt is much easier to obtain and it's what you get back when you harvest a tuber-filled block. The picture below shows a typical farmland layout next to the right dirty dirty and coarse dirt combination so you can see what happens over time between these two layouts.
+For this to work, the kind of substrate you use in the bed's layers is important. Make sure you make the top layer Dirty Dirt always. The bottom two layers can be be either more dirty dirt or coarse dirt. Coarse dirt is much easier to obtain and it's what you get back when you harvest a tuber-filled block. The picture below shows a typical farmland layout next to the right dirty dirty and coarse dirt combination so you can see what happens over time between these two layouts.
 
 ![Example of substrate layout][elevated_bed_3] Comparison of potato bed layouts
 
