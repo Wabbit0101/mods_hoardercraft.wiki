@@ -90,7 +90,7 @@ Once you have the potion mixture you want, you might want to change the auto-gen
 
 ![Example of a Moonshine Formatted Name Tag][label_moonshine_potion]
 
-The basic format is: "_[[colorname|rgbvalue]|]New Name_" where _colorname_ is one of the 16 standard Minecraft colors like "yellow" or "orange", _rgbvalue_ is a hex-encoded RGB value for a color like "0x3f2420", and _New Name_ is whatever you'd like to call your moonshine potion like "First Aid Kit II".
+The basic format is: "_[[colorname|rgbvalue]|]New Name_" where _colorname_ is one of the 16 standard Minecraft colors like "yellow" or "orange", _rgbvalue_ is a hex-encoded RGB value for a color like "0x3f2420", and _New Name_ is whatever you'd like to call your moonshine potion like "First-Aid Kit II".
 
 ![Tagging a Moonshine Tonic][tagging_hunters_brew] ![][label_hunters_brew] Name tag is not consumed!
 
