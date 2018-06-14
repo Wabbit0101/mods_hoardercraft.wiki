@@ -14,6 +14,7 @@ The new craft-technique lets you combine existing potions into a new item called
    * [Food Poisoning](#food-poisoning)
    * [Raw Caffeine](#raw-caffeine)
    * [Goood and Baaad JuJu](#goood-and-baaad-juju)
+   * [The Sugar Bomb](#the-sugar-bomb)
 
 You can disable _all_ of the mod's brewing extensions and recipes by setting the `potions_enabled` configuration option to `false`. Note that you will still be subject to food poisioning effects if you eat certain foods. To disable the crafting recipes for moonshine potions and bootleg gelos (which does not depend on our potions specifically), disable the `moonshine_mixing_enabled` configuration option.
 
@@ -93,16 +94,21 @@ Food "poison" is an effect that combines nausea (confusion) and hunger but does 
 ### Raw Caffeine
 Drinkable Raw Caffeine is brewed from Caffeine Mush. When consumed, raw caffeine gives you a big 60% speed boost but it also poisons you. You can brew this stimulant with either plain water or awkward potion. Raw caffeine comes in a single strength and its speed buff duration is 3 minutes (the poison lasts for a much shorter time); you cannot further boost the base potion's strength or duration. 
 
-**Tip:** For a weaker but longer-lasting speed boost without the poison, try some Golden Sugar instead.
+**Tip:** For a weaker but longer-lasting speed boost without the poison, try some [Golden Sugar](#the-sugar-bomb) instead.
 
 ### Goood and Baaad JuJu
 Goood JuJu is our long-lasting variant for the standard Minecraft Luck potion which  has no brew recipe in Survival mode. To brew some Luck potion, react a single Flower-Power powder with Awkward potion. To convert that Luck potion into Goood JuJu for double-the-luck, add another Flower-Power powder.
 
-![Brewing Some Goood JuJu][brewing_goood_juju_potion] ==> ![][icon_goood_juju_potion] ![][potion_goood_juju]
+![Brewing Some Goood JuJu][brewing_goood_juju_potion] ![][right_arrow] ![][icon_goood_juju_potion] ![][potion_goood_juju]
 
 Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (which is actually the same as a Luck potion but with negative values). To get some baaad juju potion, add a Fermented Feather or Fermented Spider Eye to a Luck potion.
 
-![Brewing Some Baaad JuJu][brewing_baaad_juju_potion] ==> ![][icon_baaad_juju_potion] ![][potion_baaad_juju]
+![Brewing Some Baaad JuJu][brewing_baaad_juju_potion] ![][right_arrow] ![][icon_baaad_juju_potion] ![][potion_baaad_juju]
+
+### The Sugar Bomb
+The "sugar bomb effect" is what you get when you consume the potion created by a Golden Sugar. Basically it's a supercharged sugar rush without the negative effects a caffeine potion has. Because a golden sugar rush is all encompassing, this potion includes buffs for movement speed, haste or mining and attack speed, as well as jumping. Note that these potions provide the same effects you'd get if you just eat the golden sugar directly; however, the effect's duration is much shorter with the potion than it would be with the sugar item.
+
+![Brewing The SugarBomb][brewing_the_sugarbomb] ![][right_arrow] ![][icon_sugarbomb_potion] ![][label_the_sugarbomb]
 
 **[^Back To Top^](#)**
 
@@ -159,3 +165,7 @@ Baaad JuJu is the undoer of luck, i.e. the standard Minecraft UnLuck potion (whi
 [brewing_baaad_juju_potion]: images/VFP/brewing/vfp_brewing_baaad_juju_potion.png
 [icon_baaad_juju_potion]: images/VFP/brewing/icon_baaad_juju_potion.png
 [potion_baaad_juju]: images/VFP/brewing/vfp_potion_baaad_juju.png
+
+[brewing_the_sugarbomb]:  images/VFP/brewing/vfp_brewing_sugarbomb_potion.png
+[icon_sugarbomb_potion]: images/VFP/brewing/icon_the_sugarbomb.png
+[label_the_sugarbomb]: images/VFP/brewing/vfp_label_the_sugarbomb.png
