@@ -17,9 +17,10 @@ You need to create some Tainted Souls Sand sludge to obtain your _initial_ Taint
 | |[Optional] If you have lots of slimeballs you can seriously speed up the tainting of the soul sand by spamming a newly converted block with some [Sludge Renew!][pg_sludgerenew]|
 | |[Optional] When a tainted souls sand block becomes too toxic (a Poop o' Meter shows brown), temporarily remove the slurry source block and replace the sludge with fresh soul sand or harvest the sludge for traps.|
 
-Tainted Souls Sand's primary utility is to help grow souls wart; however, because of its general I-will-vampire-suck-everything-that-touches-me-ery, you can use it as an effective player or hostile mob trap.
+### Mob Traps and Tainted Souls
+Tainted Souls Sand's primary utility is to help grow souls wart; however, because of its general I-will-vampire-suck-everything-that-touches-me-ery, you can use it as an effective player or hostile mob trap. Also, when harvested, a really saturated block can drop a Tainted Soul. You can feed this soul an Albino Apple then consume it to gain its former experience and health for a short time. Kindof gross but useful to jump your experience by 2-3 levels at a time regardless of the level you're currently at!
 
-### Less Toxic Soul Sand (long term farming)
+### Less Toxic Sand For Farming
 Once you have the seeder warts, you'll want to create a less dangerous long term growing medium. Tainted Souls Wart will grow fine on tainted souls sand that is only "slightly" toxic-- i.e. slurry-saturated to levels 2-4. To obtain such sand, just harvest the tainted soul sand away from the Slurry source when a Poop o' Meter shows green for the block. Tainted souls sand needs direct slurry contact to degrade fully, without it the block's toxic state remains near the value it had when you removed the slurry. Alternatively, you can apply [Sludge Renew!][pg_sludgerenew] to newly tainted soul sand until the sand gets to the right saturation level.
 
 | Example | Description |
@@ -38,19 +39,19 @@ Tainted Souls Wart won't reproduce on anything but viable Tainted Souls Sand. Wh
 **[^Back To Top^](#)**
 
 ## Arrows of Withering
-For every Tainted Souls Wart you can create 24 tipped Arrows of Withering. A tipped Arrow of Withering will infect a hit player with withering poison for 20-22 seconds. This isn't as long as the 40 seconds a withering skull hit lasts in hardcore mode, but it's worse than being hit by a wither's skull in normal mode. The added soul-sucking weakness and hunger effects will further hinder the hit player's attack (or retaliation) against you. Note that you will need a source of dragon's breath or similar potion modifier to create the lingering potion all tipped arrow recipes use. 
+With every Tainted Souls Wart you can create 24 tipped Arrows of Withering. A tipped Arrow of Withering will infect a hit entity with withering poison for 20-22 seconds. This isn't as long as the 40 seconds a withering skull hit lasts in hardcore mode, but it's worse than being hit by a wither's skull in normal mode. The glowing lets you see immediately if you've hit your target. The added soul-sucking weakness and hunger effects will further hinder the hit mob's or player's retaliation against you. Note that you will need a source of dragon's breath or similar potion modifier to create the lingering potion all tipped arrow recipes use. (You can also create arrows from VFP's tonics which do not require lingering potions.)
 
 ### Craft Withering Potion
-You can use either three awkward or three thick potions as the base for Withering Potion. Using plain water just creates regular poison potions.
+You can use either three awkward or three thick potions as the base for Withering Potion. Using plain water will create regular harming potions.
 
 ![Withering Potion][withering_potion_brewing] 1 wart => 3 potions ![][withering_potion_brewed] ![][withering_potion_label]
 
-Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion; however you need it to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply (add gunpowder to convert to splash then add dragon's breath or bat poop for lingering). Once you have the lingering potions you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
+Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion (why would you ever drink it?). However, you need the regular potion to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply: add gunpowder to convert to a splash potion, then add dragon's breath or bat poop for the final lingering potion. Once you have the lingering potion you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
 
 ### Craft Tipped Arrows
 ![Arrow of Withering][wither_tipped_arrow] ![][wither_tipped_arrow_label]
 
-The short-lived bit of glowing in the potion lets you know if you've hit your intended target successfully. For non-players (mobs and npcs like villagers), the hunger component probably won't have any effect.
+The short-lived bit of glowing in the potion lets you know if you've hit your intended target successfully. Note that For non-players (mobs and npcs like villagers), the hunger component probably won't have any impact but all the other effects should.
 
 **[^Back To Top^](#)**
 

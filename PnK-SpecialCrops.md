@@ -23,14 +23,19 @@ Rainbow slices are the edible fruit drops of an albino melon plant. Every slice 
 
 ![Dropped Rainbow Slices][rainbow_slices_sample]  ![Regeneration Slice][rainbow_tooltip_1]
 
+Some rainbow slices have a special "(++)" marker next to their names; these are **magnifier slices**-- when consumed, they will increase the strength of an _active_ potion of the same type by one level to a max of level IV. You must harvest the melons with a tool that has at least a Fortune II enchant to get these types of slices.
+
 You can convert many enhanced rainbow slices into their equivalent potions. Just put the rainbow slice into your brewing stand with some prepared Awkward potion.
 
 ![Brewing Rainbow-Sourced potions][brewing_rainbow_potion]
 
+#### Longevity - Limited Lifespan
+Albino Melon plants have a limited lifespan. When planted on regular farmland or compost blocks each plant typically produces between 5-10 harvests before it dies. If you're lucky you can get up to 18 melons per plant. There is a way to extend an albino melon's life indefinitely-- use Blessed Earth as its growth medium instead of farmland or compost. The blessed earth will perpetually replenish the melon stems and they will produce melon harvests as long as the underlying blessed earth is present.
+
 **[^Back To Top^](#)**
 
 ## Wild Potatoes
-Wild Potato plants are a random seedling generated when you apply [Pinkly Poo][pinkly_poo_link] to a [Dirty Dirt][farming_dirtydirty_link] area with a water source nearby. All wild potatoes are more nutritious and hardy than standard potatoes and they come in a variety of sub-types natural to different biomes. Some wild potatoes provide unique extracts you need to craft or farm other mod products. Most wild potatoes are unsafe for direct consumption raw as they can be poisonous; you'll need to prepare these potatoes with some [Edible Clay][edible_clay_link] before eating them.
+Wild Potato plants are a random seedling generated when you apply [Pinkly Poo][pinkly_poo_link] to a [Dirty Dirt][farming_dirtydirty_link] area _with a water source nearby_. All wild potatoes are more nutritious and hardy than standard potatoes and they come in a variety of sub-types natural to different biomes. Some wild potatoes provide unique extracts you need to craft or farm other mod items. Most wild potatoes are unsafe for direct consumption raw as they can be poisonous; you'll need to prepare these potatoes with some [Edible Clay][edible_clay_link] before eating them.
 
 Please note that in the table descriptions "generating" refers to the generation rate for farm-planted wild potato crops. Wild potatoes are not part of normal Minecraft biome generation and you must use Pinkly Poo to obtain your original plantlings.
 

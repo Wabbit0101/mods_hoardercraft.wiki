@@ -101,7 +101,7 @@ Next lay the blocks out for drying in a cold biome such as Extreme Hills or Cold
 |![][sunfrost_drying_3]|The potato blocks will begin to dry shortly. While there are up to 6 stages of drying, the entire process usually takes between 2 to 4 Minecraft days, so to minimize loss due to dry rot, you should only start if you can stay close to harvest blocks as soon as they are ready. |
 |![][sunfrost_drying_stages] |Examples of the various stages of a drying potato block. Basically the potatoes change from a light yellow-green color (bottom-right) to a dark dried brown (top-left). |
 |![][sunfrost_drying_poopometer] |To help you determine when to harvest a block, you can use a Poop o' Meter. When the gauge turns green (good) or pink (better) you should harvest the block with an axe for best results; a fortune enchant will increase the dried potatoes drop count which is usually 2-5 items. Each drop can make one bowl of stew. |
-|![][sunfrost_drying_5] |If you leave the dried potatoes too long, they will eventually rot and be unusable for food. In the picture to the right, the center block (right of the gauge) has started to rot; it will not drop any dried potatoes.  |
+|![][sunfrost_drying_5] |If you leave the dried potatoes too long, they will eventually rot and become unusable for food. In the picture to the right, the center block (right of the gauge) has started to rot; it will not drop any dried potatoes.  |
 
 After you've got a harvest of dried potatoes, you can make one of four stews depending on the planned duration of your mining expedition. As with the undried potato, you need to add Edible Clay to all recipes to counteract the poison naturally found in wild potatoes. Eating raw chuno is an even worse idea than eating a raw wild potato! 
 

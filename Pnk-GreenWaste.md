@@ -8,7 +8,7 @@ As of: mc1.12.2-4.0b2 (Mar-2018)
  * [Green Litter Registry](#green-litter-registry)
 
 ## Green Waste
-Green Waste blocks are used to create Raw Compost blocks and to farm Earthworms. Making green waste requires 3 parts a green organic product like Green Leaves or grass, 2 parts crop waste or a brown organic product like Dried Leaves or hay, a bit of raw manure as an innoculant, and Wastis Eaticus Larvae to do the heavy lifting of converting the raw products into wasted goodness. No special processors are required; just use a standard crafting table with the appropriate ingredients.
+Green Waste blocks are used to create Raw Compost blocks and to farm Earthworms. Making green waste requires 3 parts a green organic product like Green Leaves or grass, 2 parts crop waste or a brown organic product like Dried Leaves or hay, a bit of raw manure as an innoculant, and Wastis Eaticus Larvae to do the heavy lifting of converting the raw products into wasted goodness. No special processing is required; just use a standard crafting grid with the appropriate ingredients.
 
 ![][crafting_green_waste_template] ![][arrow_right] ![Crafting Green Waste][crafting_green_waste_1] Using packed green & dried leaves.
 
@@ -55,15 +55,19 @@ Once you have your Green Waste blocks, you can convert them to Raw Compost block
 
 ![Crafting Raw Compost][crafting_raw_compost] ![][label_raw_compost]
 
-To convert Raw Compost to Compost, you simply place down the blocks in a dry place and wait for them to age and ripen. Make sure the ripened compost block is not exposed to air on more than one side because air will dry out and deteriorate the compost over time. As the raw compost ages, its color changes from the green tinted brown to a deep dark brown. If you're unsure about the block's state, use a Poop o' Meter gauge pole or a mod like HYWLA or The One Probe to test a block's state before harvesting it becasue breaking a raw compost block before it converts to compost drops lots of manure, not [Compost Blobs][compost_blobs_link].
+To convert Raw Compost to Compost, you simply place down the blocks in a dry place and wait for them to age and ripen. You can stack the compost multiple layers without affecting the process; however make sure no ripened compost block is exposed to air on more than one side because air will dry out and deteriorate the compost over time. As the raw compost ages, its color changes from the green tinted brown to a deep dark brown. If you're unsure about the block's state, use F3, a Poop o' Meter gauge pole, or a mod like HYWLA or The One Probe to test a block's state before harvesting it-- breaking a raw compost block before it converts to compost drops manure, not [Compost Blobs][compost_blobs_link].
 
 ![Aging Raw Compost][example_aging_raw_compost] Aging blocks of raw compost (only tops exposed)
 
+#### Tip: Crop Fields
+
 To grow crops, you can just place the raw compost blocks where you would have placed your tillable dirt and let the raw blocks cure in place. When the compost is ready, put down your water sources and plant your crops as usual. Do NOT put down the water sources before the compost cures as the liquid acts as a deterrent to the process. And remember, you can grow more than just crops on compost: you can grow fungi, sugarcane, cocoa pods, netherwarts, etc.
 
-![A compost crop farm][example_compost_crop_farm] One block of water is used by this compost bed
+![A compost crop farm][example_compost_crop_farm] ONE block of water is used by this compost field
 
-Natural aging or ripening is by far the cheapest way to make bulk compost but it is also the slowest way. For the impatient, you can speed up the process by applying lots of [Vermi Meal][fertilizer_link] to the raw compost blocks directly. However, this technique is fairly expensive even when used for just a few blocks of compost (vermimeal ain't cheap). If you want compost _NOW_, there is an instant but really very expensive craft recipe for compost; the recipe uses Vermi Cake which is a lot of vermimeal.
+#### Tip: Faster Aging
+
+Natural aging or ripening is by far the cheapest way to make bulk compost but it is also the slowest way. For the impatient, you can speed up the process by applying lots of [Vermi Meal][fertilizer_link] to the raw compost blocks directly. However, this technique is fairly expensive even when used for just a few blocks of compost as vermimeal is hard to obtain initially. If you must have compost _NOW_, there is an instant but very expensive craft recipe for compost; the recipe uses Vermi Cake which requires quite a lot of vermimeal.
 
 ![Crafting Compost][crafting_compost_fast] ![][label_compost] Expensive until you have an earthworm farm
 

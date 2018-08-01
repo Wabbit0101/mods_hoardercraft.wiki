@@ -25,11 +25,11 @@ Many of the new drops will be very useful if you play in peaceful mode where you
  * Any animal that can drop bones is affected by the `include_bone_drops` configuration option.
  * Drops are usually exclusive to adult animals. Calf Stomach Lining is the notable exception as it's dropped by adolescent cows _only_.
  * Many new items are not dropped _ever_ if the animal is on fire when it dies (typically from lava or a tool with Fire Aspect enchant). These items are flagged as such.
- * Meat will usually be dropped as a cooked version if the animal is on fire when it dies.
+ * Meat will usually be dropped as a cooked (or charred) version if the animal is on fire when it dies.
  * Ocelot drops are _living_ drops; you must keep the animal alive and healthy to obtain.
 
 ### Butchering Tools
-To ensure you always get the new animal drops, use a butchering tool; otherwise, the new items may or may not get dropped as that's randomly selected by the game. A Butchering Axe is very easy to make but has a fairly limited durability and cannot be enchanted. Note that a butchering axe is effective only on animals, gourds like pumpkins and melons, and large mushroom blocks. You cannot use it as a weapon against other players or against hostile mobs (no matter what the tooltip says).
+To ensure you always get the new animal drops, use a butchering tool; otherwise, the new items may or may not get dropped as that's randomly selected by the game. A Butchering Axe is very easy to make but has a fairly limited durability and cannot be enchanted. Note that a butchering axe is meant to be used on animals, gourds like pumpkins and melons, and large mushroom blocks. It's not a very effective weapon against other players or against hostile mobs.
 
 ![Crafting a Butchering Axe][crafting_butchering_tool] Craft a Butchering Axe from any flint and a stick.
 
@@ -155,7 +155,7 @@ Related configuration: `include_guardian_drops`, `exclude_guardian_meat`.
 
 **Note #1:** these drops are for regular guardians only, _not_ the boss elder guardians. 
 
-**Note #2:** because guardians are hostile mobs, a Butchering Axe is ineffective. Use a proper weapon with looting if trying to get special drops.
+**Note #2:** (VFP pre 4.2) because guardians are hostile mobs, a Butchering Axe is ineffective. Use a proper weapon with looting if trying to get special drops.
 
 |Item|Name|Loot|Luck|Axe|Description|
 |:---:|:---|:---:|:---:|:---:|:---|

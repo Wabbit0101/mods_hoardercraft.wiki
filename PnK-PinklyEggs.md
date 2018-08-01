@@ -42,7 +42,7 @@ Pinkly Eggs are one of two new items dropped by Pinkly Sheep. Yes, you read that
 
 Unlike Pinkly Poo, the other awesome gift from pink sheep, which brings you harvest abundance, rainbow snacks, and pretty flowery things, the Pinkly Egg gives you an uncompromising force of hostile mob destruction.
 
-Throw a pinkly egg to the ground and you often get baby chickens and occasionally a cutsie pinkly lamb. Throw a pinkly egg at another player or passive mob and they get a teensy health regen buff like a quick hug. But throw a pinkly egg at a hostile mob and you get unforgiving pinkly berserker mayhem; the mob will not know what's hit it!
+Throw a pinkly egg to the ground and you often get baby chickens and occasionally a cutsie pinkly lamb. Throw a pinkly egg at another player or passive mob and they get a teensy health regen buff like a quick hug. But throw a pinkly egg at a hostile mob and you get unforgiving pinkly berserker mayhem; the mob will not know what's hit it. You really need to see for yourself: try throwing a pinkly egg at any hostile mob to see it in action!
 
 And that's just the beginning.
 
@@ -51,7 +51,7 @@ By default, pinkly eggs are harmless to non-hostile mobs and all players (in-bet
 
 ![Crafting Corrupted Pinkly Egg][crafting_corrupted_pinkly_egg] ![][label_corrupted_pinkly_egg]
 
-Sludge Grubs drop from fetid blocks like rotted logs, compost, and hay bales where the original blocks have been exposed directly to toxic Pig Slurry for a period of time to rot and eventually become fetid with these squirmy monstrosities. Rotten, fetid logs are the best source of sludge grubs.
+Sludge Grubs drop from fetid blocks like rotted logs, compost, and hay bales where the original blocks have been exposed directly to toxic Pig Slurry for a period of time to rot and eventually become fetid with these squirmy monstrosities. Rotten, fetid logs are the best source of sludge grubs followed by rotting dung blocks.
 
 ![Farming Sludge Grubs From Logs][farming_sludge_grubs] Simple way to farm sludge grubs from logs.
 
@@ -61,7 +61,7 @@ Sludge Grubs drop from fetid blocks like rotted logs, compost, and hay bales whe
 
 ## Mob-Zappers
 
-Mob-Zappers are a pink-tech device that you use to protect a fixed area from most hostile mob spawns and movement including teleportation. We say "most hostile mobs" because on their own mob-zappers do not affect boss mobs such as withers and dragons. **Mob-zappers are not cheap** and you'll have to venture into the Nether dimension to obtain a couple of the ingredients to make them.
+Mob-Zappers are a device that you use to protect a fixed area from most hostile mob spawns and movement including teleportation. We say "most hostile mobs" because on their own mob-zappers do not affect boss mobs such as withers and dragons. **Mob-zappers are not cheap** and you'll have to venture into the Nether dimension to obtain a couple of the ingredients to make them.
 
 At the core of a Mob-Zapper is a Pinkly Graser crystal: a pinkly force-field generator thingy of certain mob doom. You'll need four packs of pinkly eggs (16 individual eggs) and an Enhanced Diamond to get started. You must get some standard weight Ancient Iron from [Ancient Netherrack][ores_pg] for the enhanced diamond.
 
@@ -105,12 +105,12 @@ Eggnades are corrupted pinkly eggs that have been enhanced with the explosive po
 
 ![Crafting Level-1 Eggnade][crafting_eggnade_1] ![][label_eggnade_1] Least powerful.
 
-There are four(4) power levels of eggnades with each level affecting a larger horizontal area than the previous one. All eggnades affect a fixed +3/-3 vertical zone. The affected area is determined _from the point where the egg lands_ not the position it is thrown from. The most powerful level-4 eggnade is called a "Bossnade" and is designed to help you take on the toughest hostile mobs including withers and dragons. (Note that no eggnade has a one-shot kill force against dragons...yeah I'm looking at you J-Man.)
+There are four(4) power levels of eggnades with each level affecting a larger horizontal area than the previous one. All eggnades affect a fixed +3/-3 vertical zone. The affected area is determined _from the point where the egg lands_ not the position it is thrown from. The most powerful level-4 eggnade is called a "Bossnade" and is designed to help you take on the toughest hostile mobs including withers, dragons, and other boss mobs. (Note that no eggnade has a one-shot kill force against dragons...yeah I'm looking at you J-Man.)
 
 ![Crafting Bossnade][crafting_bossnade] ![][label_bossnade] Most powerful eggnade.
 
 #### Spawner Destroyer
-If a standard mob spawner is hit by an eggnade, that spawner is destroyed unconditionally--  it doesn't matter what's being spawned or what kind of eggnade was used; however, you must have a direct hit on the spawner to destroy it. The spawner hit triggers _a real explosion_ that will do damage like a regular TnT explosion does, so beware. On rare occasion the egg-destroyed spawner will drop a single spawn egg for the creatures spawned from the spawner.
+If a standard mob spawner is hit by an eggnade, that spawner is destroyed unconditionally--  it doesn't matter what's being spawned or what kind of eggnade was used; however, you must have a direct hit on the spawner to destroy it. The spawner hit triggers _a real explosion_ that will do damage like a regular TnT explosion does, so beware. On rare occasion the egg-destroyed spawner will drop a single spawn egg for one of the creatures spawned from the spawner.
 
 #### Squishies Slingshot
 You'll want to reserve your eggnades for when you really need them. As there is only a slight cooldown on an eggnade, it's quite common to accidentally over-fire the eggs in the heat of battle. To prevent this, you can use your eggnades as ammunition in a Squishies Slingshot instead of throwing them directly. The slingshot lets you aim better, fling farther, and it has a longer cooldown that helps prevent accidental firing.
@@ -121,7 +121,7 @@ You'll want to reserve your eggnades for when you really need them. As there is 
 Eggnades are great from a distance and Mob-Zappers are about as hands-off and you can get, but most of the really interesting weapons in PinklySheep are the melee weapons that use the infused mob-bashing power of Pinkly Eggs in one form or the other. You will need to obtain Reinforced Hide Strap or Reinforced Twine to create handles for these items.
 
 ### Pinkly Rod
-The simpliest pink-tech weapon is the Pinkly Rod: basically a Pinkly Egg but in a non-throwable, whack-a-mob stick form. On its own the pinkly rod has a mean knockback and because of the negative effects it inflicts, will give most hostiles a pretty good head-ache without any durability cost. However, the pinkly rod's main function is as an ingredient in the Entwined Handle used by most of the other weapons.
+The simpliest weapon is the Pinkly Rod: basically a Pinkly Egg but in a non-throwable, whack-a-mob stick form. On its own the pinkly rod has a mean knockback and because of the negative effects it inflicts, will give most hostiles a pretty good head-ache without any durability cost. However, the pinkly rod's main function is as an ingredient in the Entwined Handle used by most of the other weapons.
 
 ![Crafting a Pinkly Rod][crafting_pinkly_rod] ![][label_pinkly_rod]
 
@@ -190,6 +190,8 @@ A Ragers Staff is the big pink panic button weapon of the mod. You use a staff w
 A side note: the Ragers Staff really does "blow away" the surrounding mobs, as in it tosses them high into the air where they soon die and rain down lovely experience orbs confetti and loot. And you can expand the affected area by enchanting your staff with the Power enchantment: for each enchantment level, the affected area is expanded by two(2) blocks; so for example, a Power III enchant will affect a 29x29 square with you at its center. The maximum affectable area is 33x33 or +/- 16 blocks along x/z axis from where you stand, or same as the Power IV enchant.
 
 To repair a Ragers Staff you can use a Pinkly Rod in a standard anvil. Without repair, you can use a ragers staff 8 times, before it breaks.
+
+If you're desperate to preserve your staff's durability, you can sneak + right-click to just "push back" the surrounding mobs without causing them any direct damage. This action does not damage your staff and is pretty effective at quickly giving you some manuvering room.
 
 
 ### Extreme Diamond Sword
@@ -262,7 +264,7 @@ In order to give "lamo ammo" like snowballs and eggs a bigger bite against the h
 ![Crafting Potion-Soaked Dirty Snow Balls][crafting_soaked_dirty_snowballs] ![][label_soaked_dirty_snowballs]
 
 ### Squishy Ammo Pouch
-Unlike the standard bow and arrow setup, you need to put your squishy ammunition into a Squishy Ammo Pouch in your inventory (it does NOT have to be on your hotbar). A single pouch can hold up to 4 stacks of any kind of ammo and you can carry as many pouches as you like. If you do carry multiple pouches, the order in which the slingshot searches and ultimately picks a pouch is not determinate as of now. If you name a slingshot and an ammo pouch the same thing, the slingshot will only use items from that pouch (if the pouch is empty the slingshot will not fire, even if there are other pouches available).
+Unlike the standard bow and arrow setup, you need to put your squishy ammunition into a Squishy Ammo Pouch in your inventory (it does NOT have to be on your hotbar). A single pouch can hold up to 4 stacks of any kind of ammo and you can carry as many pouches as you like. If you do carry multiple pouches, the order in which the slingshot searches and ultimately picks a pouch is not determinate as of now. However, if you name a slingshot and an ammo pouch the same thing, the slingshot will only use items from that pouch (if the pouch is empty the slingshot will not fire, even if there are other pouches available).
 
 ![Crafting an Squishies Pouch][crafting_squishy_ammo_pouch] ![][label_squishy_ammo_pouch]
 
