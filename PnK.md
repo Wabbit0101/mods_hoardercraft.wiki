@@ -1,6 +1,8 @@
 # Pinkly Sheep
 As of: mc1.12.2-4.0b8 (Dec-2018)
 
+[FULL CHANGELOG][pg_changelog]
+
 The Pinkly Sheep mod (or PnK) was created to answer that burning question that many a Minecraft player throughout the ages has asked: "What good are these super-duper rare spawned pink sheep? Is there some specialness to this 'generated' pink? Why not green or yellow sheep or maybe just a giant mutton sandwich?" Shortly thereafter most super-duper rare sheep are murdered so said player can see if a really epic drop is forthcoming...sadly none ever was. UNTIL NOW!
 
 This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep ones, the pinkly pigs ones, the greenish-pinkish pigmen ones, and the red-is-just-a-dark-pink moo shroo ones. We even uncover the hidden pinkly in that ever-present Minecraft block: dirt. You know what's in dirt? That's right...P-I-N-K earthworms. Millieuns of them! Coincidence? We don't think so. 
@@ -46,6 +48,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 
 **[^Back To Top^](#)**
 
+[pg_changelog]: changelogs/PnK_ChangeLog
 [pg_table_farming_items]: PnK-Farming-Items
 [pg_fertilizers]: PnK-Fertilizers
 [pg_special_crops]: PnK-SpecialCrops
