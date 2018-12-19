@@ -35,7 +35,7 @@ The table below defines the item attributes (or stats) that are altered or added
 ## Reforge Profiles
 This list represents the mod's current reforging capabilities up-to the version listed at the top of this page. For the Terraria fans reading this, the attributes (stats) associated with a particular name such as "Godly" have been adjusted for standard Minecraft gameplay and its teeny-tiny weapon selection. Attributes such as Size (Reach) have a much diminished role while enchantment-like modifiers have been added to provide more distinction between the profiles. Read the [Enchantments page][pg_enchantments] for information on these modifiers.
 
-|Profile|For?|Damage|Speed|Precision|Knockback|Reach|Other|
+|Profile|For?|Damage|Speed|Precision|Kback|Reach|Other|
 |:---|:---:|:---|:---|:---|:---|:---|:---|
 |__Adept__ | E |.| +20% | +15% |.|.|50% chance +5% to +10% Piercing bonus|
 |__Broken__ | E | -30% |.|.| -20% |.|.|
