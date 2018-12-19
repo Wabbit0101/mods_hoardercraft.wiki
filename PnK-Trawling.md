@@ -70,7 +70,7 @@ One last note: the current biome's temperature, humidity, and active weather can
 
 ## Trawl Stations
 
-A Trawl Station is a pink-tech contraption that combines deep water trawling, bulk fish processing and packaging, and debris recycling. With a single station, you can capture the equivalent of 24 chests of trawled items, like fish,  enchanted books, etc. _at least_. And by activating the station's recycling mode which discards useless items and reduces other items to more generic and stackable forms, you can get an even larger haul of useful stuff. Yea, it's truly pinkly magical.
+A Trawl Station is a Pinkly Sheep contraption that combines deep water trawling, bulk fish processing and packaging, and debris recycling. With a single station, you can capture the equivalent of 24 chests of trawled items, like fish,  enchanted books, etc. _at least_. And by activating the station's recycling mode which discards useless items and reduces other items to more generic and stackable forms, you can get an even larger haul of useful stuff. Yea, it's truly pinkly magical.
 
 To get started, you need to create lots of Trawl Netting from Reinforced Twine (see crafting recipe in "Lazy Fishing - The Rod Auto-Caster" section above). A new station can do just under 3000 casts, before its netting must be repaired to continue functioning. You can see the number of remaining casts as the 2nd number shown on the GUI's top right corner.
 
@@ -112,7 +112,7 @@ Once your station is properly installed, it will start capturing or hauling fish
   1. New Trawl Netting for repairs...
   1. Appropriate bait or lures to improve the quality and quantity of each haul...
 
-The last two items have already been discussed in the preceding sections. A Trawl Crate is a customized, chest-sized container used by trawl stations. The empty crate lets you stack a supply of 64 single chests of storage into a single trawl station materials slot. As the station trawls for fish and other things, it fills a single crate until there are no more crate slots, then the station uses the crate's reinforced twine to seal the crate and moves it to one of the station's output slots. From the station's GUI, you can see the remining empty crates (2nd slot left side), the crate being filled (last slot, top right side), and sealed crates ready for pickup (4 bottom right rows). Look at the screenshots in the Examples section below.
+The last two items have already been discussed in the preceding sections. A Trawl Crate is a customized, chest-sized container used by trawl stations. The empty crate lets you stack a supply of 64 single chests of storage into a single trawl station materials slot. As the station trawls for fish and other things, it fills a single crate until there are no more crate slots, then the station uses the crate's reinforced twine to seal the crate and moves it to one of the station's output slots. From the station's GUI, you can see the remaining empty crates (2nd slot left side), the crate being filled (last slot, top right side), and sealed crates ready for pickup (4 bottom right rows). Look at the screenshots in the Examples section below.
 
 ![Crafting Trawl Crate][crafting_trawl_crate] ![][label_trawl_crate]
 
@@ -156,7 +156,7 @@ Use the Squid-only Cousteau mode to farm ink sacs, luminesce sacs (for Lumiballs
 #### Cousteau Mode (Squid and Guardians)
 To use this mode you first need to obtain an Eye of Giants from an elder guardian or a Universal Eye of Giants via some other means. The eye of giants is a new drop added by PinklySheep to the elder guardian's player kill loot pool. While it depends on what other mods have modified the loot tables, if only PinklySheep has, you have ~20% chance per kill of getting this drop.
 
-If you want to maximize the amount of guardian-specific items the station takes in, make sure to keep your station stocked only with guardian bait such as Guardian Chum(Best), beanstalk Heart Worm(Best), Bone Leeches(Best), Putrid Fish(Good), and if Harvestcraft is enabled, octupus(Meh) and eel(Meh).
+If you want to maximize the amount of guardian-specific items the station takes in, make sure to keep your station stocked only with guardian bait such as Guardian Chum(Best), beanstalk Heart Worm(Best), Bone Leeches(Best), Putrid Fish(Good), and if Harvestcraft is available, octupus(Meh) and eel(Meh).
 
 ![Example setup for Cousteau mode 2][example_gui_cousteau_2] ![][arrow_right] ![Example full crate for Cousteau mode 2][example_crate_cousteau_2]
 

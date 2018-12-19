@@ -67,7 +67,7 @@ If you don't want standalone instant health tonics, you can save a funnel and ju
 **[^Back To Top^](#)**
 
 #### Example 3 (Betterer II)
-You can use moonshine mixing to extend the duration of a stronger version of a potion effect by using a weaker one. Remember the merging recipe, will use the first effect it reads as the baseline, so you may have to flip things around to get the best combination; it's usually best if you put the tonic with the stronger effect first (to the left).
+You can use moonshine mixing to extend the duration of a stronger version of a potion effect by using a weaker one. Remember the merging recipe will use the first effect it reads as the baseline, so you may have to flip things around to get the best combination; it's usually best if you put the tonic with the stronger effect first (to the left).
 
 Let's say you have two strengths of a potion "Corrosion"; we'll use equal durations for simplicity. From experience, you know the level I potion is pretty useless as it's just not strong enough to cause damage to a well-armored enemy. Corrosion II however, is pretty awesome. Without moonshine mixing, you'd probably consider the first loot item a loss.
 

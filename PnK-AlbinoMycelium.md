@@ -63,6 +63,10 @@ In low light levels, hostile mobs _can_ spawn on blessed earth; however, they ar
 
 While you can plant just about anything on blessed earth, it is not as good a general growth medium as [Compost][pg_compost] with the important exception of Albino Melons. When planted on blessed earth, albino melon plants will never age and can produce harvests for as long as the underlying blessed earth is viable (which is a very very long time in this case). 
 
+### Beanstalk Saplings
+
+If you plant a beanstalk sapling on blessed earth it will never grow because, like hostile mobs, a beanstalk is considered a hostile creature and the blessed earth will try to neutralize it (ie. it kills mobs and stunts beanstalk saplings).
+
 **[^Back To Top^](#)**
 
 [arrow_right]: images/HUD/arrow_right.png

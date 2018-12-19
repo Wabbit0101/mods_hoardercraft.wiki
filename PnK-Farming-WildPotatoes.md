@@ -49,7 +49,7 @@ Create your elevated farm so you have access to see the current depth to which t
 
 ![Example of elevated bed][elevated_bed_2] A simple 4x4 elevated bed in a test world
 
-For this to work, the kind of substrate you use in the bed's layers is important. Make sure you make the top layer Dirty Dirt always. The bottom two layers can be be either more dirty dirt or coarse dirt. Coarse dirt is much easier to obtain and it's what you get back when you harvest a tuber-filled block. The picture below shows a typical farmland layout next to the right dirty dirty and coarse dirt combination so you can see what happens over time between these two layouts.
+For this to work, the kind of substrate you use in the bed's layers is important. Make sure you make the top layer Dirty Dirt always. The bottom two layers can be be either more dirty dirt or coarse dirt. Coarse dirt is much easier to obtain and it's what you get back when you harvest a tuber-filled block. The picture below shows a typical farmland layout next to the right, and a dirty dirty and coarse dirt combination on the left so you can see what happens over time between these two layouts.
 
 ![Example of substrate layout][elevated_bed_3] Comparison of potato bed layouts
 
@@ -105,11 +105,11 @@ Next lay the blocks out for drying in a cold biome such as Extreme Hills or Cold
 
 After you've got a harvest of dried potatoes, you can make one of four stews depending on the planned duration of your mining expedition. As with the undried potato, you need to add Edible Clay to all recipes to counteract the poison naturally found in wild potatoes. Eating raw chuno is an even worse idea than eating a raw wild potato! 
 
-The stews are hefty meals; their base is a mushroom stew and they restore 14-18 food points(![][hunger_14pts]) at full saturation. Miner's stews will stack up to 6 per inventory slot.
+The stews are hefty meals; their base is a mushroom stew and they restore 14-18 food points(![][hunger_14pts]) at full saturation. Miner's stews will stack up to 6 per inventory slot by default.
 
 ![Crafting Miner's Stew][crafting_veggie_minerstew] ![][label_veggie_minerstew]
 
-If you plan to mine in the nether, you'll want to make the meat stew as it includes additional fire and fall protection effects as well as a 50% duration improvement, lasting 12 minutes instead of 8.
+If you plan to mine in the nether, you'll want to make the meat stew as it includes additional fire and fall protection buffs as well as a 50% duration improvement, lasting 12 minutes instead of 8.
 
 ![Crafting Meat Miner's Stew][crafting_meat_minerstew] ![][label_meat_minerstew]
 

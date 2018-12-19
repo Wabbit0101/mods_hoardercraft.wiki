@@ -39,7 +39,7 @@ Tainted Souls Wart won't reproduce on anything but viable Tainted Souls Sand. Wh
 **[^Back To Top^](#)**
 
 ## Arrows of Withering
-With every Tainted Souls Wart you can create 24 tipped Arrows of Withering. A tipped Arrow of Withering will infect a hit entity with withering poison for 20-22 seconds. This isn't as long as the 40 seconds a withering skull hit lasts in hardcore mode, but it's worse than being hit by a wither's skull in normal mode. The glowing lets you see immediately if you've hit your target. The added soul-sucking weakness and hunger effects will further hinder the hit mob's or player's retaliation against you. Note that you will need a source of dragon's breath or similar potion modifier to create the lingering potion all tipped arrow recipes use. (You can also create arrows from VFP's tonics which do not require lingering potions.)
+With every Tainted Souls Wart you can create 24 tipped Arrows of Withering. A tipped Arrow of Withering will infect a hit entity with withering poison for 20-22 seconds. This isn't as long as the 40 seconds a withering skull hit lasts in hardcore mode, but it's worse than being hit by a wither's skull in normal mode. A secondary glowing effect lets you see immediately if you've hit your target and the soul-sucking weakness and hunger effects will further hinder the hit mob's or player's retaliation against you. Note that you will need a source of dragon's breath or similar potion modifier to create the lingering potion all tipped arrow recipes use.
 
 ### Craft Withering Potion
 You can use either three awkward or three thick potions as the base for Withering Potion. Using plain water will create regular harming potions.
@@ -51,23 +51,23 @@ Except for soaking squishy ammo, a regular Withering Potion is pretty useless as
 ### Craft Tipped Arrows
 ![Arrow of Withering][wither_tipped_arrow] ![][wither_tipped_arrow_label]
 
-The short-lived bit of glowing in the potion lets you know if you've hit your intended target successfully. Note that For non-players (mobs and npcs like villagers), the hunger component probably won't have any impact but all the other effects should.
+The short-lived bit of glowing in the potion lets you know if you've hit your intended target successfully. Note that for non-players (mobs and npcs like villagers), the hunger component probably won't have any impact but all the other effects should.
 
 **[^Back To Top^](#)**
 
 ## Darkened Eyes
-Use Tainted Souls Wart to create Darkened Eyes to blind [Mob-Zappers][pg_mobzappers] to particular mobs or to create specific mob-heads from [Skull Ooze][pg_skullooze]. 
+Use Tainted Souls Wart to create Darkened Eyes to blind [Mob-Zappers][pg_mobzappers] to particular mobs, and to create specific mob-heads from [Skull Ooze][pg_skullooze], and to craft mob spawn eggs (the proper configuration option must be turned on to allow this last one). 
 
 ![Darkened Eye Recipe][darkened_eye] ![][darkened_eye_label]
 
 ### Bones Slinger
 ![][bones_collector_gallery]
 
-As crafted, darkened eyes are "unseeing." To impress the identity of a particular mob (hostile or passive) on the eye, you have to use it to create an Impressible Bone and then whack the mob you're interesting in targeting with the bone-- yes that's right, you literally have to go up to said mob and thwack it with this bone, dire consequences be damned! In preparation, you might want to review how your particular grave mod works.
+When crafted, darkened eyes are "unseeing." To impress the details of a particular mob (hostile or passive) on the eye, you have to use the eye to create an Impressible Bone and then whack the mob you're interesting in targeting with the bone-- yes that's right, you literally have to go up to said mob and thwack it with this bone, dire consequences be damned! In preparation, you might want to review how your particular grave mod works.
 
 ![Crafting an Impressible Bone][impressible_bone] ![][impressible_bone_label] Requires a stained bone.
 
-Once a mob has been thwacked, the impressible bone is transformed into an Impressed Bone-- impressed with the identity and other information about the mob. An impressed bone is darker than an impressible bone and does not stack. Put the impressed bone on a crafting grid to extract the now targeted "seeing" eye and get your stained bone back.
+Once a mob has been thwacked, the impressible bone is transformed into an Impressed Bone-- impressed with the identity and other particulars about that mob type. An impressed bone is darker than an impressible bone and does not stack. Put the impressed bone on a crafting grid to extract the now targeted "seeing" eye and get your stained bone back.
 
 ![][impressed_bone_label] ![][arrow_right] ![Extracting a targeted darkened eye][extracting_darkened_eye] ![][seeing_darkened_eye_label]
 
