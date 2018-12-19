@@ -28,6 +28,7 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
  * Reference
    * [Configuration][pg_config]
    * [Food (Ore-Id) Dictionary][pg_food_dict]
+   * [TAN Integration][pg_tan_integration]
    * [Tips][pg_tips]
 
 **[^Back To Top^](#)**
@@ -56,4 +57,5 @@ The VanillaFoodPantry mod (VFP for short) adds new uses for standard Minecraft c
 
 [pg_config]: VFP-Config
 [pg_food_dict]: VFP-FoodDictionary
+[pg_tan_integration]: VFP-Integration
 [pg_tips]: VFP-Tips
