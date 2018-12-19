@@ -7,6 +7,7 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 |![][icon_squishy_slingshot]|[Squishies Slingshot][pg_squishy_slingshot]|C|The bow equivalent for throwable "squishy things" like Eggnades, Snowball Surprises, and TnT Potatoes. Also excellent for slinging non-squishy marbles (bullets for slingshots). Comes with its own ammo pouch; never lose your marbles again. |
 |![][icon_enhanced_diamond_sword]|[Enhanced Diamond Sword][pg_enhanced_diamond_sword]|C|The diamond sword upgrade for grown-ups or that one guy on the server with a quarry the size of an ocean and more hoarded diamonds than De Beers. Excellent baseline weapon once you're established in your world. |
 |![][icon_rager_staff]|[Ragers Staff][pg_ragers_staff]|C|Portable Pink Panic Death Stick. Use when you're surrounded by monster hordes keen to make you dead. Right-click to release a vortex of pinkly mob-squishing rage. Sneak+Right-click to just tell them "Shoo!". |
+|![][icon_arley_necklace]|[Arley Necklace][pg_arley_necklace]|C,L|Wearable shield against creeper blasts and other dangerous explody and/or piercing happenings. Want a fun challenge: try to discover ALL the dangers a necklace can protect you against.|
 |![][icon_mob_luv_cudgel]|[Mob Luv Cudgel][pg_mobluv_club]|C|Special club made from Stained Bones found in [Beanstalk][pg_beanstalk_overview] and desert loot chests. Use to pummel mobs and create Seasoned Shards required for the Hack Swords. |
 |![][icon_hack_sword]|[Hack Sword][pg_hack_swords]|C|A fragile but deadly harvest sword you can use to farm custom mob skulls and Skull Ooze. Use to complete the "Becoming a Hacker" and "Hackathon Finalist" goal advancements -- if you can keep it from breaking first! |
 |![][icon_doublehack_sword]|[Double Hack Sword][pg_hack_swords]|C|A significant upgrade to the Hack Sword. Has much higher durability and deadlier cutting power and is unparalleled in its ability to separate mob from head. The must-have weapon if you're a serious skull collector.|
@@ -37,6 +38,7 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 **[^Back To Top^](#)**
 
 [arrow_right]: images/HUD/arrow_right.png
+[pg_arley_necklace]: PnK-Arley-Necklace
 [pg_fanciirite_swords]: PnK-FFFF-Fanciiness
 [pg_beanstalk_overview]: PnK-Beanstalk-Overview
 [pg_reforging_overview]: PnK-FFFF-Reforgers
@@ -56,6 +58,7 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 [pg_grim_reaper_sword]: PnK-Grim-Reaper-Sword
 [pg_bewitched_oaken_rod]: PnK-Bewitched-Oaken-Rod
 
+[icon_arley_necklace]: images/PnK/weaponry/icon_arley_necklace.png
 [icon_red_flint_sword]: images/PnK/weaponry/icon_red_flint_sword.png
 [icon_squishy_slingshot]: images/PnK/weaponry/icon_squishy_slingshot.png
 [icon_wooden_club]: images/PnK/weaponry/icon_wooden_club.png
