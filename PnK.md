@@ -27,7 +27,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
    * [X-Enchanted Books and Gear][pg_xenchantments]
  * [Potions][pg_potions_overview]
    * [Curatives][pg_curatives]
- * [Melee Weaponry][pg_melee_weaponry]
+ * [Weaponry and Armor][pg_melee_weaponry]
    * [Fancii Swords][pg_fancii_swords]
    * [The Reforgers][pg_reforgers]
    * [Reforged Profiles][pg_reforge_profiles]
