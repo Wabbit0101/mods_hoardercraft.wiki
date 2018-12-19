@@ -31,7 +31,7 @@ If TAN is present, all water used for food recipes should trace from a potable w
 
 You can (re)heat some foods and chill some drinks to provide relief from damaging cold and heat. In particular, all broths, soups, chowders, and stews (including their meal combos) can be easily reheated with a bit o' heat on a player's craft grid. If consumed, the warm food gives you a "Warming Food" buff of up to 2 levels, the same as two pieces of wool armor. Reheated food remains effective for up to 8 mins after it's been reheated; the amount of time left is shown in its tooltip. 
 
-![Crafting Heated Cave Stew][reheating_stew_1of]
+![Crafting Heated Cave Stew][reheating_stew_1of] Also has saturation boost!
 
 Currently only VFP's juices can be chilled to provide a cooling effect. You need a TAN ice cube to cool down your juice. Juices will cool your temperature between 1-2 levels for up to 4 mins. The fortified juices like Cactus Juice and Ugli Fruit Drink are the best thirst quenchers and invigorating chilled drinks (non-TAN). Sno-cones are a cheaper but less effective way to cooldown; they have a builtin 1-level cooling effect that lasts for 2 mins.
 
