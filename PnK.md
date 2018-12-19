@@ -48,7 +48,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
 
 **[^Back To Top^](#)**
 
-[pg_changelog]: changelogs/PnK_ChangeLog.md
+[pg_changelog]: PnK_ChangeLog
 [pg_table_farming_items]: PnK-Farming-Items
 [pg_fertilizers]: PnK-Fertilizers
 [pg_special_crops]: PnK-SpecialCrops
