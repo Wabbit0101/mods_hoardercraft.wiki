@@ -24,7 +24,7 @@ To find out what a beanstalk is actually made off (like bark, logs, leaf blocks,
 |![X Books][x_enchanted_books]|[X-Enchanted Books][enchantments_overview_pg]| In many of the Mr. G's throw-away junk chests you'll find X-Enchanted books which seem to be books Mr. G sees no value in. Trust us-- one giant's junk is your awesome treasure. Like regular enchanted books, you need an anvil to use these books. X-enchants will bind to almost any repairable item, regardless of what other enchantments are present. However, you cannot combine X-Enchanted books with other books.|
 |![Dark Tome][dark_tome]|Dark Tome|A special X-Enchanted book you need to embue items like Eye of Giants and Reforger Gems with a permanent Corrupting Taint to form new items and materials. Dark tomes are not like their regular enchanted book counterparts; you can use them only for these conversions on an anvil.|
 |![Bones Grinding Stone][bones_grinding_stone]|[Bones Grinding Stone][bones_bread_link]| A special grind stone Mr. G uses to mill Stained Bones and Stalk Nuts into fine bones flour for Bones Bread and Stalk Nut Paste. You can also use it to grind a skeleton bone into 10 bonemeal which is 2x more than the standard crafting recipe. |
-|![Bone Leech][beanstalk_leech]|Bone Leeches|Bone or blood leeches are dropped occasionally from beanstalk leaves. Their name sums up what they do: they live to leech (strength, health, whatever); keep them in your inventory at your own risk, but keep them _somewhere_ as you need them to create Undying Talisman. Also useful for converting your splash potions to lingering potions.|
+|![Bone Leech][beanstalk_leech]|Bone Leeches|Bone or blood leeches are dropped occasionally from beanstalk leaves. Their name sums up what they do: they live to leech (strength, health, whatever); keep them in your inventory at your own risk, but keep them _somewhere_ as you need them to create various Talisman. Also useful for converting your splash potions to lingering potions.|
 |![Reforger's Workbook][reforger_book]|[Reforger's Workbook][reforging_overview_pg]|A special item you can use to make new requests of the beanstalk's resident blacksmiths: Fee Fi Fo and Fum. Provide the right raw materials and you can create a variety of "fancii" and special swords like the Thirsty Crystal Sword, and ask to have old items reforged with new, hopefully better, attributes like hit precision and attack speed.|
 
 **[^Back To Top^](#)**
@@ -60,7 +60,7 @@ To find out what a beanstalk is actually made off (like bark, logs, leaf blocks,
 [heart_harvester]: images/PnK/beanstalk/icon_heart_harvester.png
 [bones_grinding_stone]: images/PnK/beanstalk/icon_bones_grinding_stone.png
 [beanstalk_leech]: images/PnK/beanstalk/icon_beanstalk_leech.png
-[reforger_book]: images/PnK/beanstalk/icon_reforger_workbook.png
+[reforger_book]: images/PnK/weaponry/ffff/icon_reforger_workbook.png
 
 [fecundity_dust_link]: PnK-Fertilizers#fecundity-dust
 [beanstalk_grow_link]: PnK-Beanstalk-Growing#crafting-beanstalk-grow-

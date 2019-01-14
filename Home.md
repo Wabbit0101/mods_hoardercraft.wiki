@@ -7,15 +7,19 @@ As of Apr-2017, I have started the migration of the various mods' detailed docum
 ## The Minecraft Mods
 
 * [Upsizer (UpS)][ups] ==> [CurseForge download][ups_curse]
+* [Personal Effects (PeF)][pef] ==> [CurseForge download][pef_curse]
+* [Armor Underwear (AUw)][auw] ==> [CurseForge download][auw_curse]
 * [Vanilla Food Pantry (VFP)][vfp] ==> [CurseForge download][vfp_curse]
 * [Super Blocks and Buckets (HCB)][hcb] ==> [CurseForge download][hcb_curse]
-* [Styled Blocks (StB)][stb] ==> [CurseForge download][stb_curse]
 * [Smart Hoppers (SmH)][smh] ==> [CurseForge download][smh_curse]
+* [Styled Blocks (StB)][stb] ==> [CurseForge download][stb_curse]
 * [Pinkly Sheep (PnK)][pnk] ==> [CurseForge download][pnk_curse]
-* [Personal Effects (PeF)][pef] ==> [CurseForge download][pef_curse]
 
 [ups]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/UpS
 [ups_curse]: http://minecraft.curseforge.com/projects/upsizer-mod/files
+
+[auw]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/AUw
+[auw_curse]: https://minecraft.curseforge.com/projects/armor-underwear-mod/files
 
 [vfp]: https://github.com/Wabbit0101/mods_hoardercraft/wiki/VFP
 [vfp_curse]: http://minecraft.curseforge.com/projects/vanillafoodpantry-mod/files

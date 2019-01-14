@@ -1,23 +1,21 @@
 # Upsizer Mod
+As of: mc1.12.2-4.0.1 (Jan-2018)
+
 ### What The Mod Does
 
 This mod does one thing-- it up-sizes or increases the max stack size per slot of various Minecraft items in inventories (player, chests, dispensers, etc.). Ever get frustrated that you can stack 64 anvils into a slot but only 16 eggs? Or that it's OK to stack 64 fences and gates, but only 16 signs? Well be frustrated no more! Stack your eggs to the sky (well, 64 high)! Need to carry a double-chest's worth of lava buckets? Just stack those empties to 64 and head to the nearest lava lake-- 64 lava buckets, 1 slot, done! 
 
-![](http://media-elerium.cursecdn.com/attachments/28/161/b_upsizer_overview.png)
+![](https://media.forgecdn.net/attachments/226/710/curseforge_upsizer_gallery.png)
 
-Out of the box, upsizer mod will up-size items that are already stackable like signs, eggs, empty buckets, etc. However, you can also up-size items that are limited to just one item per slot by default (but first, read "the warning" below). Up-sizing is not limited to vanilla Minecraft items, you can also extend the mod's configuration to up-size items from other mods.
+Out of the box, upsizer mod will up-size items that are already stackable like signs, eggs, empty buckets, etc. However, you can also up-size items that are limited to just one item per slot by default (but first, read "the warning" below). Up-sizing is not limited to vanilla Minecraft items, you can also extend the mod's configuration to up-size items from other mods. Compatible with the [StackUp! mod](https://minecraft.curseforge.com/projects/stackup).
 
-**MC 1.12.1 Mod Requirements**
-* Minecraft 1.12.1
-* Forge (at least 1.12.1-14.22.0.2467)
+**MC 1.12.2 Mod Requirements**
+* Minecraft 1.12.2
+* Forge (at least 1.12.2-13.20.1.2655)
 
 **MC 1.11.2 Mod Requirements**
 * Minecraft 1.11.2
 * Forge (at least 1.11.2-13.20.0.2255)
-
-**MC 1.11 Mod Requirements**
-* Minecraft 1.11
-* Forge (at least 1.11-13.19.1.2188)
 
 **MC 1.8.9 Mod Requirements**
 * Minecraft 1.8.9

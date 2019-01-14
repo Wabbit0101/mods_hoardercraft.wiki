@@ -8,18 +8,13 @@ The Grim Reaper Sword is an advanced-game [master reforger's][pg_reforging_overv
 ![Materials for a Grim Reaper Sword][crafting_grimreaper_sword]
 
 ### Targeted Insta-Kill
-The reaper has a secondary characteristic you can control in order to get the full effect of the sword. If you pair a reaper sword with a [targeted Darkened Eye][pg_mob_thwacking] it will hone in on or target that type of mob for ruthless 'insta-kill' regardless of the mob's max health. However, just targeting the sword to a mob is not enough. You also need to supply a source of tainted energy to the sword; otherwise it might just consume some 'energy' from you as it applies its grim touch. Fortunately you can use Darkened Souls as tainted fuel for the sword. Each soul you feed the reaper represents 16 "harvests" or insta-kills for the targeted mob.
+The reaper has a secondary characteristic you can control in order to get the full effect of the sword. If you pair a reaper sword with a [targeted Darkened Eye][pg_mob_thwacking] it will hone in on or target that type of mob for ruthless 'insta-kill' regardless of the mob's max health. However, just targeting the sword to a mob is not enough. You also need to supply a source of tainted energy to the sword; otherwise it might just consume some 'energy' from you as it applies its grim touch. Fortunately you can use Darkened Souls as tainted fuel for the sword. Each soul you feed the reaper represents 16 "harvests" or insta-kills for the targeted mob. For bosses, the reaper can do significant damage, but it will never kill a boss in one hit even if targeted to that boss entity. Of course, if your game environment is tailored to prevent single-hit killing sprees, the reaper's efficacy will be affected.
 
 ### Secondary Attacks
-If you're unable to obtain Darkened Souls or the sword runs out of harvests, the reaper has a secondary custom attack that inflicts the dangerous [X-Gravity debuff][pg_potions] for 40 seconds. The debuff is also applied to close-by targets affected by a Sweeping Edge enchant. For hit players, the venom debuff cannot be cleared with regular milk and requires antitoxin to purge completely from their systems (venom toxin accumulates otherwise, affecting health regen eventually).
-
-Even for hardened mobs, once targeted, the reaper is capable of killing the targeted mob in one-shot in most cases. For bosses, the reaper can do significant damage, but it will never kill a boss in one hit even if targeted to that boss entity. Of course, if your game environment is tailored to prevent single-hit killing sprees, the reaper's efficacy will be affected.
+If you're unable to obtain Darkened Souls or the sword runs out of harvests, the reaper has a secondary custom attack that inflicts the dangerous [X-Gravity debuff][pg_potions] for 40 seconds. 
 
 ### Feeding the Reaper
 You must supply a steady diet of Darkened Souls to your reaper sword in order for it to maintain its deadly insta-kill touch. If not fed, the sword's damage is only fractionally improved from the base stats shown in its tooltip (basically the same values as the Hellfire sword it's based on).
-
-### There Be Consequences
-If you ever accidentally infect yourself with venom (for instance by being too close to an exploding infected creeper's lingering death cloud), you'll need to clear the venom from your system by taking some antitoxin. Simply clearing or waiting-out the immediate effect DOES NOT REMOVE THE TOXIN, just the immediate symptoms of it. If you like using venom with explosives or lingering potions, you should always have some [venom antitoxin][pg_antivenom] handy. 
 
 ### Repair
 To repair a Grim Reaper sword you can use an anvil with a single Condemned Earth block or a Master Reforger's Gem. You can only extend the sword's durability with an Unbreaking and/or Mending X-enchantment.
