@@ -1,4 +1,4 @@
-As of: mc1.12.2-4.0b6 (Jul-2018)
+As of: mc1.12.2-4.0 (Feb-2019)
 
 ## Table of Contents
  * [Albino Mycelium](#albino-mycelium)
@@ -31,7 +31,7 @@ You need to keep an eye on the soaking mycelium blocks as they will begin to con
 
 ![Block Colors Mycelium to Albino Mycelium][stages_to_albino_mycelium] Mycelium to Albino Mycelium
 
-Wait until a few of the blocks have converted before picking up the slurry source block and harvesting the albino blocks. You do NOT need silk touch to harvest albino mycelium blocks, however, there is a small break-loss rate. Replace the harvested blocks with regular mycelium, put back the slurry source block, and wait for more blocks to convert. Repeat these steps until you've collected enough albino mycelium to create an pinkly mycelium farm about the same size as your mycelium farm. Mycelium doesn't need sky exposure so stacking these farms is a good idea.
+Wait until a few of the blocks have converted before picking up the slurry source block and harvesting the albino blocks. You do NOT need silk touch to harvest albino mycelium blocks, however, there is a small break-loss rate. Replace the harvested blocks with regular mycelium, put back the slurry source block, and wait for more blocks to convert. Repeat these steps until you've collected enough albino mycelium to create a pinkly mycelium farm about the same size as your mycelium farm. Mycelium doesn't need sky exposure so vertically stacking the different mycelium farms is a good idea.
 
 ## Pinkly Mycelium
 ![][header_pinkly_mycelium]

@@ -8,12 +8,14 @@ The sword's main material are two Corrupted Golem Bones. You'll need to create a
 
 ![Crafting Corrupted Eye of Golem][crafting_corrupted_eyeofgolem] ![][arrow_right] ![Crafting Corrupted Golem Bones][crafting_corrupted_golem_bones]
 
+An iron golem will rarely drop an Eye of Giants when killed by a player. Dark Tomes are found occasionally inside the crown chest of a Beanstalk.
+
 #### Loot Loot Loot! (maybe)
 Gathering the materials for a Pillaging Sword is a chore. The main reason to go through the trouble is because of the added drops you're going to get from using this sword versus another. The pillaging sword gets you role-based loot pouches as common drops. Each pouch's contents are based on the target's role within a village or in relation to a village. Villagers like Nitwits can provide a variety of uncommon items because they have no game-assigned role so they can drop pouches tied to general activities like "exploring" or "gathering" or even "thieving".
 
 ![Gallery of Loot Pouches][gallery_available_loot_pouches]
 
-Available roles include: Alchemist, Ammo, Butcher, Dye Mixer, Explorer, Farmer, Fisherman, Forester, Gatherer, Grocer, Healer, Hunter, Librarian, Metalsmith, Miner, Monster, Stone Cutter, Technician, Thief, and Tool Maker. Some pouches, like Alchemist and Metalsmith, have tiers that depend on a villager's age.
+These special pouches are available currently: Alchemist, Ammo, Butcher, Dye Mixer, Explorer, Farmer, Fisherman, Forester, Gatherer, Grocer, Healer, Hunter, Librarian, Metalsmith, Miner, Monster, Stone Cutter, Technician, Thief, and Tool Maker. Some pouches, like Alchemist and Metalsmith, have tiers that depend on a villager's age.
 
 ![Example contents of Librariam Loot Pouch][example_loot_pouch_1] A sample Librarian loot pouch
 

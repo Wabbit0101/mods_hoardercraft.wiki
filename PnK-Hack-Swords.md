@@ -6,13 +6,14 @@ The pinkly Hack Sword's name says it all. This weapon is meant to cut, hack, sla
 
 ![Crafting a Pinkly Hack Sword][crafting_hacksword] ![][label_hacksword]
 
-The downside of a hack sword, is that it has pretty poor durability. However, you can repair a pinkly Hack Sword on an anvil with Mending Twine or any of its derivatives like Reinforced Twine. Also, every time you behead a mob, the sword will automatically repair some of its damage, up to 10% of its max durability per kill.
+### Repair
+The downside of a hack sword, is that it has pretty poor durability. However, you can repair a pinkly Hack Sword on an anvil with Mending Twine or any of its derivatives like Reinforced Twine. Also, every time you behead a mob, the sword will automatically repair some of its damage, up to 10% of its max durability per kill. The sword's anvil repair cost is also reduced for every head the sword claims.
 
 ### Limited Enchanting
 As of now, the only way to enchant a hack sword is with X-Enchantments and then only a small subset of enchants will stick: Sharpness, Protection, Looting, Corrupting Taint, Sweeping Edge, and Silk Touch. Looting and Silk Touch are particularly important if you want to ensure each kill drops a mob head; otherwise, the drop rate for mob heads is approximately 1 per 16 _kills_ if no looting is present.
 
 ### ![][icon_skull_ooze] Skull Ooze
-Sometimes it's not possible to drop a mob's head; this is often the case for modded mobs. When this happens, a Hack Sword instead drops a substitute item, Skull Ooze. Using skull ooze, a properly impressed Darkened Eye, and a block of clay, you can craft standard Minecraft mob heads as well as most of PinklySheep's custom mob heads. 
+Sometimes it's not possible to drop a mob's head; this is often the case for modded mobs. When this happens, a Hack Sword instead drops a substitute item, Skull Ooze. While not as good as a fancy head, skull ooze gives you a way to craft other mob heads: using skull ooze, a properly impressed Darkened Eye, and a block of clay, you can craft standard Minecraft mob heads as well as most of PinklySheep's custom mob heads. 
 
 ![Crafting a Guardian Skull][crafting_custom_skull_from_ooze] ![][label_custom_skull_darkened_eye] Make your own guardian head!
 

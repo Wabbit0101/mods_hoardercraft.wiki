@@ -2,7 +2,7 @@ As of: mc1.12.2-4.0b8 (Oct-2018)
 
 ![][header_thirsty_crystal_sword]...
 
-A Thirsty Crystal Sword is a journeyman reforger's specialty sword. Even in its most plain state, this sword's finely honed crystal blade will inflict severe gashes that cause the target immediate heavy damage. If the blade also carries a Sharpness IV or higher enchant, direct hits will inflict the [Bleeding debuff][pg_potions] on the target; for players, this bleeding can prevent heal regen which could be a problem in a PvP situation.
+A Thirsty Crystal Sword is a journeyman reforger's specialty sword. Even in its most plain state, this sword's finely honed crystal blade will inflict severe gashes that cause the target immediate heavy damage. If the blade also carries a Sharpness IV or higher enchant, direct hits will inflict the [Bleeding debuff][pg_potions] on the target; for players, this bleeding can prevent healing which could be a problem in a PvP situation.
 
 #### Reforger's Request
 ![Materials for a Thirsty Crystal Sword][crafting_thirsty_crystal_sword] ![][arrow_right] ![][label_thirsty_crystal_sword]

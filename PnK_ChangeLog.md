@@ -1,36 +1,74 @@
+## mc1.12.2-4.0 Feb-18-2019 
+(Let's wrap this up! Time to mooove on...hellooo 1.13.2?!)
+- FIX: Economical enchant was being applied too late for pouch ammo 
+- FIX: Crash-waiting-to-happen after hitting armor stands with some specialized swords (grim reaper, hellfire, slapper)
+- FIX: Tweaked netherrack block ids for NetherEx v2 (item registry ids changed). Ores like ancient netherrack are available once again.
+- FIX: Flight boots now protects against fall damage even if flight features disabled and/or flying on dedicated servers turned OFF.
+- FIX: Arley necklace use stats now properly updated per successful diffusion
+- FIX: Various bonemeal substitutes (compost, vermimeal, earthworm balls, etc.) now track their player use properly
+- FIX: The luck attribute associated with certain reforging profiles now applied as modifier to looting for affected item
+- FIX: Extra damage of corrupted ender sword now applied to any end-spawnable mob including modded ones (not just the standard mobs anymore)
+- FIX: Dousing now neutralizes hellfire burning of player caught in a lingering cloud from an exploding creeper
+- FIX: Many broken advancement reward loot tables working agin
+- FIX: Dropped custom mobheads of same entity will now stack regardless of dimension entity killed in (does not apply to skull-ooze crafted heads which are unique per craft...sorry)
+- FIX: Loot table enrichment was defaulting OFF not ON as state in UI; not defaults ON
+- FIX: Mini club hammer's efficiency for breaking stone fixed to match cobblestone
+- FIX: Lampreys no longer drop from guardians if they're burning on death
+- CHG: Enhanced diamond recipe now accepts any 'nuggetLapis' instead of only this mod's version
+- CHG: Reforging a diamond-grade weapon (50+% durability) with fanciirite will result in a fanciirite sword even if a master reforger gem not provided
+- CHG: Tweaked buffed instant health hearts to be more 'instantly' effective for when player is almost dead!
+- CHG: Hack swords now also reduce existing repair cost per mob head won (in addition to self-repairing their damage)
+- CHG: Hellfire sword's custom damage affects native nether mobs regardless of the current dimension (before you HAD to be in the nether)
+- CHG: Animosity effects are now more likely to occur and are deadlier the more damaged the target entity is (amplification starts at ~30% of max health)
+- CHG: The summon reinforcement neutralizer effect of the corrupted ender, hellfire, golem slapper and other weapons reworked: target shows 'confused' particles and runs away from player
+- CHG: Nerfed pinkly rods and golem arm-bones to occasionally break if used as a melee weapon directly (~ 10% break chance per hit)
+- CHG: Using a grim reaper on a boss or mini-boss entity is now more costly in dark soul harvests (at least 4 harvests)-- a TARGETED boss will cost 1 full soul of harvests (16) PER hit
+- CHG: Slinging large/hard projectiles like rocks and marbles can occasionally (~5%-10%) jar loose the hit entity's held equipment (does not apply to bosses)
+- CHG: Reforger gem remnants added to beanstalk guardian vex drops (20% chance for player kills). Does not apply to regular vex drops
+- CHG: Beanstalk protector core blocks will no longer drop eye of giants already dropped by a boss mob (wither, ender dragon, elder guardian, etc.) or the universal eye (that is given only as challenge reward)
+- CHG: The effect of corrupting taint on the mod's various weapons has been refined. Left as an exercise for the player to discover exactly HOW each weapon is changed...
+- CHG: A couple o' texture tweaks...biggest one is the lumi light placed by a Lava Blade sword now looks like a thin sliver of lava (is NOT lava)
+- ENH: A Cleansing enchanted book can now remove corruption from an eye of giants (enderdragon, iron-golem, etc.)
+- ENH: Flight-not-Fight boots now have a 'bouncy-jump' option that adds a vertical jump boost (right-click in inventory to toggle) 
+- ENH: Added a new option list for items that are blocked from from X-enchanting
+- ENH: Hitting a guardian with a temple guard sword will occasionally 'scrape' off a lamprey
+- ENH: A few more advancements...
+- ENH: All non-trivial advancements (goals, challenges) now have some form of completion reward. More unique rewards to come in future; for now have some Xp!
+- ENH: A 'Packet of Seeds' item to replace the Farmer's Pouch in loot tables when SmartHoppers mod not present
+
 ## mc1.12.2-4.0b8 Dec-2018
 (Ugh, I lost track... Fixes and refinements to potions, enchantments, loot, and a little PvP!)
-- FIX: Fancii Swords with secondary potion effect also apply affect to sweeping edge touched targets
-- FIX: Using Slingshot has greater positive affect on splash potions and ender pearls targeting (no longer same as being manually thrown)
+- FIX: Fancii Swords with a secondary potion effect now also apply the affect to sweeping edge touched targets
+- FIX: Using a slingshot now has greater positive affect on splash potions and ender pearls targeting (no longer same as being manually thrown)
 - FIX: Looted Arley necklace with 'Enchantable' attribute now accepts enchantment from books on anvil
 - FIX: Burning marbles and TnTatoes will cause a directly hit TNT block to ignite or explode
-- FIX: Villager inventory contents dropped if a Pillaging sword used for kill
-- FIX: Error in damage computation of venom potion for player vs non-player entity
+- FIX: Villager inventory contents now dropped if a Pillaging sword used for the kill
+- FIX: Fixed error in damage computation of venom potion for player vs non-player entity
 - FIX: Various inventories now work as expected if StackUp mod installed and item max stack size is over 64
-- FIX: Accumulated venom toxin continues to affect player healing ability until toxin purged
-- FIX: Warding enchant will not remove secondary vanilla debuffs like slowness and weakness if a shock debuff is active
-- FIX: Potion soaked dud TnTatoes release their lingering clouds even if an entity is hit directly
-- FIX: Balanced damage for marbles and strikers against standard mob health scale (was balanced against 3x hardened mobs -- whoops)
+- FIX: Accumulated venom toxin now continues to affect player healing ability until toxin purged
+- FIX: Warding enchant will no longer remove secondary vanilla debuffs like slowness and weakness if a shock debuff is active
+- FIX: Potion soaked dud TnTatoes now release their lingering clouds even if an entity is hit directly
+- FIX: Damage for marbles and strikers now balanced against standard mob health scales (was balanced against 3x hardened mobs -- whoops)
 - CHG: Tooltip showing reforged or loot item attribute modification now merged into simpler format (no more separate section 'Reforged extras')
-- CHG: If SmartHoppers mod not present for loot pouches, using a Pillaging Sword will occasionally drop something from the villager's merchant trading list (sell)
+- CHG: If SmartHoppers mod not present for loot pouches, using a Pillaging Sword will occasionally drop something from the villager's merchant trading list (sell) if one exists
 - CHG: Fine tuning to Thirsty and Drunken Crystal Swords so the differences are starker
-- CHG: Format of lottery brew effects list: you can define potion by name, potion type by name, or (new) an adhoc potion mix; see (a NEW generated) config for samples
-- CHG: Texture of lottery rainbow slice is now a mixed-color glimmering rainbowy thing to emphasize it's different from others (white now used for new 'Power-Up!' slice)
+- CHG: Format of lottery brew effects list changed: you can define potion by name, potion type by name, or (new) an adhoc potion mix; see (a NEW generated) config for samples
+- CHG: Texture of lottery rainbow slice is now a mixed-color glimmering rainbowy thing to emphasize it's different from others (white now used for the new 'Power-Up!' slice)
 - CHG: Corrosion damage will not apply to leather armor
 - CHG: Being hit by a bigly or bigly-jr (colossus) sword now makes you whoozy...
-- CHG: The raider fancii swords have builtin Animosity attributes (which is lost if you reforge for a profile)
+- CHG: The raider fancii swords now include a builtin Animosity attribute (which is lost if you reforge for a profile)
 - ENH: Living Gold will live-repair items now if it's in your offhand -or- in your hotbar (explicitly right-clicking item works as before...)
 - NEW: You can now brew 'the Crazies' potion to add to the Drunken Crystal Sword directly (be warned: this isn't nearly as much fun as trying to stay tipsy while fighting the hordes...)
-- NEW: Knockback resistance Rainbow Slice & matching potion -- does what's in the name...works even for arrow knockback (rejoice!)
-- NEW: Bleeding debuff if hit by hacking, macuahuitl, and blooded fancii swords; useful for PvP when special killing effects of most PnK swords nerfed
-- NEW: More first-aid items for players to counter various debuffs: bandages for bleeding, antibiotics for infection, and anitoxin for venom and poisons. I smell a 'medikit' coming...
-- NEW: Added Slay Clay to help stretch those meager clay supplies for making more marbles! Required for Meatball-Z ammo
-- NEW: PowerUp! rainbow slice that is a generalized version of the various magnifier rainbow slices. It will +1 amplifer for every active effect on player where applicable
+- NEW: Knockback Resistance rainbow slice & matching potion -- does what's in the name...works even for arrow knockback (rejoice!)
+- NEW: A Bleeding debuff for entities hit by hacking, macuahuitl, and blooded fancii swords; useful for PvP when special killing effects of most PnK swords nerfed
+- NEW: More first-aid items for players to counter various debuffs: bandages for bleeding, antibiotics for infection, and antitoxin for venom and poisons. I smell a 'medikit' coming...
+- NEW: Slay Clay to help stretch those meager clay supplies for making more marbles! Required for Meatball-Z ammo. Uses soul sand-- yay, more nether mining!
+- NEW: PowerUp! rainbow slice that is a generalized version of the various magnifier(++) rainbow slices. PowerUp will +1 amplifer for every active effect on player where applicable
 - NEW: You can now fling magma cream from a squishy slingshot like you do regular slimeballs
-- NEW: Meatball-Z slingshot ammo! Cheaper alternative to stone and clay marbles
+- NEW: Meatball-Z slingshot ammo! Cheaper alternative to stone and clay marbles. Homing Meatball-Zs will auto-adjust their trajectory to hit the nearest entity. Don't use near cows...
 - KNOWN-BUG: Arley necklaces are still a bit hit-and-miss about killing off creepers (it's thoroughly disarmed, but not dead-ed for some reason)
 - KNOWN-BUG: Flight boots must be taken off and put back on if toggling between creative mode and survival with FTB-util mod installed (something is eating the command forge event)
-- KNOWN-BUG: Ammo pouches sometimes get out-of-sync (asof now, no clue why this happens...)
+- KNOWN-BUG: Rarely, Ammo pouches sometimes get out-of-sync (asof now, no clue why this happens...)
 
 **[^Back To Top^](#)**
 

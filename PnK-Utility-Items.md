@@ -58,7 +58,7 @@ A pinkly infused gem is like a pinkly rod except instead of transfering the pink
 ## Flaked Obsidian
 ![][icon_obsidian_obliterator] ![][arrow_right] ![Flaked Obsidian][icon_flaked_obsidian]
 
-You get Flaked Obsidian from mining obsidian blocks with the special Obsidian Obliterator pickaxe or from smashing obsidian blocks with a Mini Club Hammer. Unlike the special pickaxe which is found only in Beanstalk and end city loot chests, the mini club is craftable and cheap. However, the club will destroy the obsidian block in the process of giving you 1-2 flakes; fortune helps to increase the drop yield.
+You get Flaked Obsidian from mining obsidian blocks with the special Obsidian Obliterator pickaxe or from smashing obsidian blocks with a Mini Club Hammer. Unlike the special pickaxe which is found only in Beanstalk and end city loot chests, the mini club is craftable and cheap. However, the club will destroy the obsidian block in the process of giving you 1-2 flakes-- a small percent of the time; fortune helps to increase the drop yield.
 
 
 **[^Back To Top^](#)**

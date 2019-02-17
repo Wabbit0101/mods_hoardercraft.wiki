@@ -10,11 +10,11 @@ As of: mc1.12.2-4.0b7 (Oct-2018)
 ## Reforger Workbook
 ![][header_reforger_workbook]
 
-A Reforger's Workbook is an item you'll find occasionally in a [Beanstalk's][pg_beanstalk_overview] loot chests. The number of times you can use a workbook depends on where you find it: beanstalk crown loot boxes have the best versions with 16 uses per book; books found in other chests will have between 2-8 uses.
+A Reforger's Workbook is an item you'll find occasionally in a [Beanstalk's][pg_beanstalk_overview] various chests. A workbook has durability and the number of times you can use a workbook depends on where you found it: beanstalk crown loot boxes have the best workbooks with 16 uses per book; books found in other chests will have between 2-8 uses.
 
 ![Example 16-uses Crown Loot Workbook][example_16uses_workbook]
 
-Currently, a workbook is the only way to make requests of the FeeFiFoFum weaponsmiths associated with a beanstalk; these weaponsmiths are the ones responsible for all of the X-enchanted gear and books you find within a beanstalk. We call the beanstalk weaponsmiths **_The Reforgers_**. For the reforgers, it is inconceivable that anyone but Mr. G would possess one of their workbooks, so they respond to work requests without question. Novice weaponsmiths are responsible for the adhoc reforged swords you'll find abandoned in dungeons throughout your world. Yes, they do seem to be an absent-minded bunch just leaving their stuff everywhere, but their loss is your gain as even the poorest-made [Fancii Sword][pg_fancii_swords] is as deadly as a diamond sword.
+Currently, a workbook is the only way to make requests of the FeeFiFoFum weaponsmiths associated with a beanstalk; these weaponsmiths are the ones responsible for all of the special gear and books you find within a beanstalk. We call the beanstalk weaponsmiths **_The Reforgers_**. For the reforgers, it is inconceivable that anyone but Mr. G would possess one of their workbooks, so they respond to work requests without question. Novice weaponsmiths are responsible for the adhoc reforged tools and weapons you'll find abandoned in dungeons throughout your world. Yes, they do seem to be an absent-minded bunch just leaving their stuff everywhere, but their loss is your gain as even the poorest-made [Fancii Sword][pg_fancii_swords] (used to hone their reforging skills) is as deadly as a diamond sword.
 
 ### What You Get
 In addition to the ability to request new special weapons ([Fancii Swords][pg_fancii_swords], [Reforger Swords][pg_swords_overview]), you can also request a random [Reforge Profile][pg_reforge_profiles] be (re)applied to your current weapon even if it's a standard item or something from another mod.
@@ -26,7 +26,7 @@ To make a request, you must [prepare a regular chest][pg_reforging_usecases] wit
 
 The offer includes a token price you have to pay in order to unlock and seal the offer. The price is based on an easy-to-obtain item like a feather and experience levels, the amount of which depends on the item being offered. You unlock the offer on an anvil to seal the deal. Now to unpackage the items, use or place the accepted offer packet like you would a chest item. The packet will unpack into a generated chest filled with your new goodies.
 
-If you don't like the offer, you can just place down the offer packet _without unlocking it_, and the original chest and all the materials will be returned to you. Note however, even a rejected offer takes one page (use) from your workbook so be sure to double-check your materials and put on your lucky pants before making the request! Even the rarest workbooks have only a few pages in them.
+If you don't like the offer, you can just place down the offer packet _without unlocking it_, and the original chest and all the materials will be returned to you. Note however, even a rejected offer takes one page (use) from your workbook so be sure to double-check your materials and put on your lucky pants before making the request! Even the best workbooks have only a few pages in them.
 
 
 **[^Back To Top^](#)**

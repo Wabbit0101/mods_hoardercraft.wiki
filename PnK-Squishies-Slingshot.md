@@ -1,4 +1,4 @@
-As of: mc1.12.2-4.0b7 (Oct-2018)
+As of: mc1.12.2-4.0b8 (Oct-2018)
 
 ## Table of Contents
 
@@ -11,7 +11,7 @@ As of: mc1.12.2-4.0b7 (Oct-2018)
 
 ![Into The Sling of Things][advancement_into_the_slingofthings]
 
-The Squishy Slingshot is the mod's answer for a bow-like implement that lets you toss squishable and splatable projectiles like Pinkly Eggs, Eggnades, Fetid Mulch, and disgusting Balls o' Manure with a bit more control than just spam-throwing. It also lets you toss some standard projectiles like splash potions with a bit more 'umphf' behind them. Note that by default you must have the VanillaFoodPantry (VFP) mod installed to craft some of the items shown below. In particular, the Elastic Hide Strap used to make the slingshot requires Animal Hide Straps.
+The Squishy Slingshot is the mod's answer for a bow-like implement that lets you toss squishable and splatable projectiles like Pinkly Eggs, Eggnades, Fetid Mulch, and disgusting Balls o' Manure with a bit more control than just spam-throwing. It also lets you toss some standard projectiles like splash potions with a bit more 'umphf' behind them. Note that by default you must have the VanillaFoodPantry mod (VFP) installed to craft some of the items shown below. In particular, the Elastic Hide Strap used to make the slingshot requires Animal Hide Straps from VFP.
 
 ## The Slingshot
 
@@ -24,7 +24,7 @@ The slingshot's body is a single item, the Sturd-Y Branch, that you get from cho
 For the straps and pouch you need Animal Hide. You can cut straps from leather or rabbit hide using a piece of Red Flint. Then soak the straps in a bucket of Liquid Slime to create Elastic Hide Straps. For the pouch, any `portionHide` item will work. Read the [Utility Items page][pg_utility_items] for details.
 
 ### Enchantment
-You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot. (Well, a _regular_ infinity enchantment has no effect... wink wink wink hint hint wink wink wink.)
+You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot.
 
 **[^Back To Top^](#)**
 

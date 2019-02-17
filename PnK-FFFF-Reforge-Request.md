@@ -1,4 +1,8 @@
-As of: mc1.12.2-4.0b7 (Oct-2018)
+As of: mc1.12.2-4.0b8 (Dec-2018)
+
+## Table of Contents
+ * [New Fancii Weapon](#new-fancii-weapon)
+ * [Existing Weapon](#existing-weapon)
 
 ## New Fancii Weapon
 ![][mat_fancy_diamond_sword_basic]
@@ -14,7 +18,7 @@ Add these materials if you want the reforgers to pick from a larger pool of skin
 #### 2. Add Profile Reforging
 ![][mat_basic_modifier_reforging_1]
 
-Add these materials if you also want the reforgers to alter the base attributes of the new weapon in the hopes they can make it better. Now, hoping for something and actually getting it are two different things. If you're lucky to get an journeyman or master reforger, the attribute changes are likely to improve your weapon; but with an apprentice reforger....not so much. The final alterations will be summarized under a descriptive adjective like "Superior" or "Terrible"; read the [Reforge Profiles page][pg_reforge_profiles] for more information.
+Add these materials if you also want the reforgers to alter the base attributes of the new weapon in the hopes they can make it better. Now, hoping for something and actually getting it are two different things. If you're lucky to get an journeyman or master reforger, the attribute changes are likely to improve your weapon; but with an apprentice reforger...not so much. The final alterations will be summarized under a descriptive adjective like "Superior" or "Terrible"; read the [Reforge Profiles page][pg_reforge_profiles] for more information.
 
 ![][sample_new_fancii_sword]
 
@@ -47,7 +51,7 @@ Requests the re-skinning or re-casting of an existing Fancii weapon to another. 
 ### 3. Weapon Trade-In
 ![][mat_blind_recast_weapon]
 
-If you're just rolling in master reforger gems (!) you can make a request to completely swap out one kind of weapon for another in what amounts to a blind trade-in. You'll usually want to include some extra materials (read next section) to also get a random stats profile associated with the new weapon as that's the fun bit! The initial weapon must be of stone sword quality or better.
+If you're just rolling in master reforger gems (!) you can make a request to completely swap out one kind of weapon for another in what amounts to a blind trade-in. You'll usually want to include some extra materials (read next section) to also get a random stats profile associated with the new weapon as that's the fun bit! The to-be-swapped weapon must be of Iron sword quality or better.
 
 ![][sample_recast_weapon_1]
 
@@ -55,8 +59,9 @@ If you're just rolling in master reforger gems (!) you can make a request to com
 #### 1. Add Profile Reforging
 ![][mat_basic_modifier_reforging_1] _-or-_ ![][mat_basic_modifier_reforging_2] Use 2x gold if less than diamond quality
 
-Add these materials if you want the reforger to alter the base attributes of the weapon in the hopes they can make it better. These changes will apply to either a newly recast item (such as an axe recast from a sword) or to the original supplied item. The warnings given for new items regarding the quality of alterations apply here as well. For standard iron weapons, this is an alternate way to get a significantly better weapon without sacrificing too many diamonds!
+Add these materials if you want the reforger to alter the base attributes of the weapon in the hopes they can make it better. These changes will apply to either a newly recast item (such as an axe recast from a sword) or to the original supplied item. The warnings given for new items regarding the quality of alterations apply here as well. For standard iron-grade weapons, this is an alternate way to get a significantly better weapon without sacrificing too many diamonds!
 
+#### 2. Try Curse Stripping
 ![][mat_curse_stripping]
 
 Add these materials if your original item is a fancii-diamond sword or you're re-casting an iron or equivalent sword to a fancii-diamond sword. The reforger will attempt to remove the vanishing curse from the final item; the success rate isn't very high: about 10-17%. If unsuccessful, these materials are returned to you.

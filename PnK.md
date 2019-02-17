@@ -1,5 +1,5 @@
 # Pinkly Sheep
-As of: mc1.12.2-4.0b8 (Dec-2018)
+As of: mc1.12.2-4.0 (Feb-2019)
 
 [FULL CHANGELOG][pg_changelog]
 
@@ -23,13 +23,13 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
  * [Pinkly Eggs][pg_pinkly_eggs]
    * [Pinkly Eggnades!][pg_eggnades]
    * [Mob-Zappers][pg_mob_zappers]
-   * [Squishies Slingshot][pg_slingshot]
- * [Enchantments][pg_enchantments_overview]
+ * Enchantments][pg_enchantments_overview]
    * [Enchantment Stripping][pg_enchantment_strippin]
    * [X-Enchanted Books and Gear][pg_xenchantments]
- * [Potions][pg_potions_overview]
+ * [New Potions][pg_potions_overview]
    * [Curatives][pg_curatives]
- * [Weaponry and Armor][pg_melee_weaponry]
+ * [New Weaponry][pg_melee_weaponry]
+   * [Squishies Slingshot][pg_slingshot]
    * [Fancii Swords][pg_fancii_swords]
    * [The Reforgers][pg_reforgers]
    * [Reforged Profiles][pg_reforge_profiles]

@@ -4,7 +4,7 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 |:---:|:---|:---:|:---|
 |![][icon_red_flint_sword]|Red Flint Sword|C,L|Simple cheap effective sword for early game or if you just need to conserve a more valuable weapon. There are three variations of this sword; only the Red Flint one is craftable, the other two you'll find as loot. Flint swords are as deadly as a diamond sword but have less durability than a stone sword.|
 |![][icon_wooden_club]|Big Tiny Basher|C,L|Simple cheap wooden club for bashing all things big, small, or boney. Good substitute for an axe-as-weapon in early game; save your axe for chopping trees! Useful for clearing arthropod infested caves and dungeon rooms. A nice cheap tool for farming Skull Ooze.|
-|![][icon_squishy_slingshot]|[Squishies Slingshot][pg_squishy_slingshot]|C|The bow equivalent for throwable "squishy things" like Eggnades, Snowball Surprises, and TnT Potatoes. Also excellent for slinging non-squishy marbles (bullets for slingshots). Comes with its own ammo pouch; never lose your marbles again. |
+|![][icon_squishy_slingshot]|[Squishies Slingshot][pg_squishy_slingshot]|C|The bow equivalent for throwable "[squishy things][link_squishy_ammo]" like Meatballs, Eggnades, Snowballs, and TnT Potatoes. Also excellent for slinging non-squishy things like marbles and strikers (bullets for slingshots). Comes with its own ammo pouch; never lose your marbles again. |
 |![][icon_enhanced_diamond_sword]|[Enhanced Diamond Sword][pg_enhanced_diamond_sword]|C|The diamond sword upgrade for grown-ups or that one guy on the server with a quarry the size of an ocean and more hoarded diamonds than De Beers. Excellent baseline weapon once you're established in your world. |
 |![][icon_rager_staff]|[Ragers Staff][pg_ragers_staff]|C|Portable Pink Panic Death Stick. Use when you're surrounded by monster hordes keen to make you dead. Right-click to release a vortex of pinkly mob-squishing rage. Sneak+Right-click to just tell them "Shoo!". |
 |![][icon_arley_necklace]|[Arley Necklace][pg_arley_necklace]|C,L|Wearable shield against creeper blasts and other dangerous explody and/or piercing happenings. Want a fun challenge: try to discover ALL the dangers a necklace can protect you against.|
@@ -12,8 +12,8 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 |![][icon_hack_sword]|[Hack Sword][pg_hack_swords]|C|A fragile but deadly harvest sword you can use to farm custom mob skulls and Skull Ooze. Use to complete the "Becoming a Hacker" and "Hackathon Finalist" goal advancements -- if you can keep it from breaking first! |
 |![][icon_doublehack_sword]|[Double Hack Sword][pg_hack_swords]|C|A significant upgrade to the Hack Sword. Has much higher durability and deadlier cutting power and is unparalleled in its ability to separate mob from head. The must-have weapon if you're a serious skull collector.|
 |![][icon_extreme_diamond_sword]|[Extreme Diamond Sword][pg_enhanced_diamond_sword]|C|Important upgrade for the Enhanced Diamond Sword if you need to take on hardened armored mobs on a regular basis. This sword inflicts severe lacerating hits and causes non-trivial damage to armor. Easy to create and maintain once you've got the materials (the hard part). Very durable. |
-|![][icon_macuahuitl]|[Macuahuitl][pg_macuahuitl]|C|A storied alternative to the Hack Sword. |
-|![][icon_templeguard_sword]|Temple Guard Sword|L|Loot item dropped by regular Guardian mobs. Does increased damage to guardians or any mob if the bearer is wet (in rain, in water, etc.) Will also mend itself slowly as long as the bearer remains wet.|
+|![][icon_macuahuitl]|[Macuahuitl][pg_macuahuitl]|C|A storied alternative to the Hack Sword. There are many macuahuitl, but the ones you craft are yours; take care of them and they will most definitely take care of you.|
+|![][icon_templeguard_sword]|Temple Guard Sword|L|Loot item dropped by regular Guardian mobs. Does increased damage to guardians or any mob if the bearer is wet (in rain, in water, etc.) Will also mend itself slowly as long as the bearer remains wet. Excellent for farming Blood Lampreys off guardians. |
 |![][icon_golem_slapper]|Iron Golem Slapper|C|Lets you channel your inner golems with +200% damage and crazy knockback that mobs will just die for. Unfortunately also requires that you first do bad things to good golems to acquire the materials you need. There are two variations of the base slapper that can target specific mobs within the overworld and the nether; all three items are craftable.|
 |![][icon_pillaging_sword]|[Pillaging Sword][pg_pillaging_sword]|C|As if those poor villagers don't have enough on their plates with nightly zombie raids and everlasting beets for dinner...there's this thing. Made from the bones of Greed Corrupted iron golems, this sword is a village looter's dream weapon: with it you can extract all the secret goodies from those hapless villagers and their dinky towns. And yes, that does make you a bad person. |
 |![][icon_venomous_sword]|[Venomous Sword][pg_venomous_sword]|R|A biting harvest sword with a special secondary [toxic venom][pg_potions] attack. Particularly deadly in PvP. Required for farming spider venom and as a material for the Virulence Sword. |
@@ -44,6 +44,7 @@ As of: mc1.12.2-4.0b8 (Nov-2018)
 [pg_reforging_overview]: PnK-FFFF-Reforgers
 [pg_potions]: PnK-Potions
 [pg_squishy_slingshot]: PnK-Squishies-Slingshot
+[link_squishy_ammo]: PnK-Squishies-Slingshot#squishy-ammo
 [pg_mobluv_club]: PnK-Stained-Bone-Club
 [pg_enhanced_diamond_sword]: PnK-Enhanced-Diamond-Sword
 [pg_ragers_staff]: PnK-Ragers-Staff
