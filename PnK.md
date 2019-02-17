@@ -23,7 +23,7 @@ This mod unlocks all the secrets of the pinkly. All of them. The pinkly sheep on
  * [Pinkly Eggs][pg_pinkly_eggs]
    * [Pinkly Eggnades!][pg_eggnades]
    * [Mob-Zappers][pg_mob_zappers]
- * Enchantments][pg_enchantments_overview]
+ * [Enchantments][pg_enchantments_overview]
    * [Enchantment Stripping][pg_enchantment_strippin]
    * [X-Enchanted Books and Gear][pg_xenchantments]
  * [New Potions][pg_potions_overview]
