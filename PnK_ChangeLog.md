@@ -1,4 +1,4 @@
-## mc1.12.2-4.0 Feb-18-2019 
+## mc1.12.2-4.0 Feb-20-2019 
 (Let's wrap this up! Time to mooove on...hellooo 1.13.2?!)
 - FIX: Economical enchant was being applied too late for pouch ammo 
 - FIX: Crash-waiting-to-happen after hitting armor stands with some specialized swords (grim reaper, hellfire, slapper)
@@ -9,9 +9,9 @@
 - FIX: The luck attribute associated with certain reforging profiles now applied as modifier to looting for affected item
 - FIX: Extra damage of corrupted ender sword now applied to any end-spawnable mob including modded ones (not just the standard mobs anymore)
 - FIX: Dousing now neutralizes hellfire burning of player caught in a lingering cloud from an exploding creeper
-- FIX: Many broken advancement reward loot tables working agin
+- FIX: Many broken advancement reward loot tables working again
 - FIX: Dropped custom mobheads of same entity will now stack regardless of dimension entity killed in (does not apply to skull-ooze crafted heads which are unique per craft...sorry)
-- FIX: Loot table enrichment was defaulting OFF not ON as state in UI; not defaults ON
+- FIX: Loot table enrichment was defaulting OFF not ON as stated in UI; not defaults ON
 - FIX: Mini club hammer's efficiency for breaking stone fixed to match cobblestone
 - FIX: Lampreys no longer drop from guardians if they're burning on death
 - CHG: Enhanced diamond recipe now accepts any 'nuggetLapis' instead of only this mod's version
@@ -30,9 +30,9 @@
 - CHG: A couple o' texture tweaks...biggest one is the lumi light placed by a Lava Blade sword now looks like a thin sliver of lava (is NOT lava)
 - ENH: A Cleansing enchanted book can now remove corruption from an eye of giants (enderdragon, iron-golem, etc.)
 - ENH: Flight-not-Fight boots now have a 'bouncy-jump' option that adds a vertical jump boost (right-click in inventory to toggle) 
-- ENH: Added a new option list for items that are blocked from from X-enchanting
+- ENH: Added a new option list for items that are blocked from X-enchanting
 - ENH: Hitting a guardian with a temple guard sword will occasionally 'scrape' off a lamprey
-- ENH: A few more advancements...
+- ENH: A few more advancements...a few more fancii swords
 - ENH: All non-trivial advancements (goals, challenges) now have some form of completion reward. More unique rewards to come in future; for now have some Xp!
 - ENH: A 'Packet of Seeds' item to replace the Farmer's Pouch in loot tables when SmartHoppers mod not present
 

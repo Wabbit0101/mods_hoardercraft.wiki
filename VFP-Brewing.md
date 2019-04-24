@@ -2,7 +2,7 @@ As of: mc1.12.2-4.2.0 (May-2018)
 
 VFP adds a few items and a new craft-technique to your brewing pantry. Most new items are substitute ingredients or reactants but some let you create new custom potions blends. You can brew most of the new blends with either Awkward potion or Thick potion as a base; this allows you to brew our potions with glowstone dust or an equivalent, like SuperBlock's Luminesce, instead of nether warts.
 
-The new craft-technique lets you combine existing potions into a new item called a "Moonshine Potion" or tonic. Moonshine tonics (and the related Bootleg Gelo) are stackable and you can customize their coloring so each blend easily identified in your hotbar or player inventory. Read the [Moonshine Potions][pg_moonshine_potions] for more information.
+The new craft-technique lets you combine existing potions into a new item called a "Moonshine Potion" or tonic. Moonshine tonics (and the related Bootleg Gelo) are stackable and you can customize their coloring so each blend easily identified in your hotbar or player inventory. Read [Moonshine Potions][pg_moonshine_potions] for more information.
 
 ## Table of Contents
  * [Item Substitutions](#item-substitutions)

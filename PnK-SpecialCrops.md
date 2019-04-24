@@ -64,7 +64,7 @@ Rainbow Seeds are dropped by the Albino Pods found growing on normal [Beanstalks
 
 ![Rainbow Seeds Recipe][rainbow_seeds_crafting] ![][rainbow_seeds_label]
 
-Use rainbow seeds to plant a tilled area up to **5x5** with a random assortment of crops or fungi (use a mycelium patch instead of tilled earth). The choice of crops and fungi is not biome-dependent but does depend on the set of crop-supplying mods present. PinklySheep relies on VanillaFoodPantry integration to automatically support Harvestcraft, Natura, and PlantMegaPack crops and plants if those mods are active. Other mods can register their crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
+Use rainbow seeds to plant a tilled area up to **5x5** with a random assortment of crops or fungi (use a mycelium patch instead of tilled earth to get mushrooms). The choice of crops and fungi is not biome-dependent but does depend on the set of crop-supplying mods present. PinklySheep relies on Vanilla Food Pantry mod integration to automatically support Harvestcraft, Natura, and Plant Mega Pack crops and plants if those mods are active. Other mods or modpack makers can register other crops using one of the [Green Litter Registry][green_litter_registry_link] lists.
 
 **[^Back To Top^](#)**
 
@@ -95,9 +95,9 @@ Tainted Souls Wart grows spontaneously from very slurry-saturated soul sand bloc
 ![Farming Souls Wart][farming_souls_wart]
 
 #### Main Uses
- * Craft Darkened Eyes to create Impressible Bones for "mob thwacking"
- * Farm Tainted Souls to repair a Grim Reaper sword, for villager breeding, or as a source of experience
- * Brew Harming and Withering potions for tipped arrows, soaked squishy ammo, or a Thirsty Crystal Sword
+ * To craft Darkened Eyes to create Impressed Bones from "mob thwacking"
+ * To farm Tainted Souls to repair a [Grim Reaper sword][grim_reaper_sword], for villager breeding, or as a source of experience
+ * To brew Harming and Withering potions for tipped arrows, [soaked squishy ammo][squishy_ammo_link], or a [Thirsty Crystal Sword][thirsty_sword_link]
 
 
 **[^Back To Top^](#)**
@@ -114,6 +114,9 @@ Tainted Souls Wart grows spontaneously from very slurry-saturated soul sand bloc
 [souls_wart_farming_link]: PnK-SoulsWart
 [green_litter_registry_link]: PnK-GreenWaste
 [blessed_earth_link]: PnK-AlbinoMycelium#blessed-earth
+[squishy_ammo_link]: PnK-Squishies-Slingshot
+[thirsty_sword_link]: PnK-Thirsty-Crystal-Sword
+[grim_reaper_sword]: PnK-Grim-Reaper-Sword
 
 [albino_pods_on_beanstalk]: images/PnK/beanstalk/pnk_beanstalk_albino_pods_3.png
 [albino_melon_seedling]: images/PnK/farming/pnk_albino_melon_seedling_2.png

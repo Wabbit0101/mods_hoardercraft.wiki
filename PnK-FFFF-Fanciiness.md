@@ -3,10 +3,10 @@ As of: mc1.12.2-4.0b7 (Oct-2018)
 ### Fancii Swords
 ![][sampling_fancii_swords]
 
-The mainstay of the FeeFiFoFum weaponsmiths' arsenal is a couple of high quality swords called Fancii Swords. The term "Fancii" actually refers to the reforger's ability to change the skin or look of a sword without affecting its base attack attributes which are always equivalent to or better than a standard diamond sword; durability and other attributes can be less than diamond level.
+The mainstay of the FeeFiFoFum weaponsmiths' arsenal is a set of high quality swords called Fancii Swords. The term "Fancii" actually refers to the reforger's ability to change the skin or look of a sword without affecting its base attack attributes which are always equivalent to or better than a standard diamond sword; durability and other attributes can be less than diamond level.
 
 #### Collecting
-You'll find random fancii swords in loot chests and pillaged pouches. A few swords you get as advancement rewards only. If you'd like to collect all these swords, you'll have to actually provide raw materials and make forging [requests to the weaponsmiths direct(ish)][pg_reforgers].
+You'll find random fancii swords in loot chests and sometimes in pillaged weaponsmith villager pouches. A few swords you get as advancement rewards only. If you want to collect all the skins, you'll have to actually provide raw materials and make forging [requests to the weaponsmiths direct(ish)][pg_reforgers] to improve your chances of getting the entire set.
 
 #### Mini-Sets
 If you count each skin separately, there are over 50 fancii swords to choose from but many swords are just slight variations of a single form; these small informal collections are called Mini-Sets. Some of the obvious mini-sets are: the "Relics", the "Popsicles", the "Iron++", the "Redstoned", the "Skeleton Needles", the "Blooded", the "Bigly", and the "Named after players the mod-author knows". 

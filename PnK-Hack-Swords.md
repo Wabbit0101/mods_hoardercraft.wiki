@@ -1,4 +1,4 @@
-As of: mc1.12.2-4.0b7 (Oct-2018)
+As of: mc1.12.2-4.0b9 (Feb-2019)
 
 ![Mob Heads on Display][mobheads_gallery]
 
@@ -28,7 +28,7 @@ The Double Hack Sword is the more effective and longer-lasting big brother of th
 A Double Hack Sword will also hold a larger set of X-Enchantments than a base Hack Sword. First, no Silk Touch enchantment is required to maximize your head drop rate; it's builtin! Second, you can add Unbreaking to your sword although Mending and such derivatives are still not accepted.
 
 ## Advancements
-In addition to the thrill (or terror) of pursuing every type of hostile mob in your world for its head, you gain a couple of mod advancements for using your either kind of hack sword.
+In addition to the thrill (or terror) of pursuing every type of hostile mob in your world for its head, you gain a couple of mod advancements for using either kind of hack sword.
 
 ![Becoming a Hacker][advancement_becoming_ahacker] ![Getting A-Head][advancement_getting_ahead]
 

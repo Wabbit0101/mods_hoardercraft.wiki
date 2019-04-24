@@ -2,7 +2,7 @@ As of: mc1.12.2-4.0 (Feb-2019)
 
 ![][pnk_header_grimreaper_sword]
 
-The Grim Reaper Sword is an advanced-game [master reforger's][pg_reforging_overview] specialty sword. The Reaper is custom made for plowing through hordes of hostiles when you're no longer interested in their drops. Instead of the mob's usual drops you'll get a couple pieces of Grim Coal, if that. Note that this side-effect makes the reaper a bad choice for killing anything where you need the original drops, like bosses! The attack stats shown in the sword's tooltips are the _minimum_ damage the sword inflicts. Because it's base is a Hellfire Sword, if you're fighting in the Nether dimension a reaper sword can usually one-shot kill all standard mobs and even hardened mobs with up to 50 max health, 100 max health-- if the reaper's been fed with Darkened Souls.
+The Grim Reaper Sword is an advanced-game [master reforger's][pg_reforging_overview] specialty sword. The Reaper is custom made for plowing through hordes of hostiles when you're no longer interested in their drops. Instead of the mob's usual drops you'll get a couple pieces of Grim Coal, if that. Note that this side-effect makes the reaper a bad choice for killing anything where you need the original drops, like bosses! The attack stats shown in the sword's tooltips are the _minimum_ damage the sword inflicts. Because its source material includes that of a Hellfire Sword, if you're fighting in the Nether dimension a reaper sword can usually one-shot kill all standard mobs and even hardened mobs with up to 50 max health, 100 max health-- if the reaper's been sated with Darkened Souls.
 
 #### Reforger's Request
 ![Materials for a Grim Reaper Sword][crafting_grimreaper_sword]

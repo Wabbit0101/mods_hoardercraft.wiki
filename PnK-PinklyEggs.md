@@ -18,7 +18,7 @@ As of: mc1.12.2-4.0b8 (Dec-2018)
 
 Pinkly Eggs are one of two new items dropped by Pinkly Sheep. Yes, you read that right. One of the great mysteries of Minecraft is now solved: the great life purpose of pink sheep is to lay a very unique "egg" that players can use to their great advantage.
 
-Unlike Pinkly Poo, the other awesome gift from pink sheep, which brings you harvest abundance, rainbow snacks, and pretty flowery things, the Pinkly Egg gives you an uncompromising force of hostile mob destruction.
+Unlike Pinkly Poo, the other awesome gift from pink sheep which brings you harvest abundance, rainbow snacks, and pretty flowery things, the Pinkly Egg gives you an uncompromising force of hostile mob destruction.
 
 Throw a pinkly egg to the ground and you often get baby chickens and occasionally a cutsie pinkly lamb. Throw a pinkly egg at another player or passive mob and they get a teensy health regen buff like a quick hug. But throw a pinkly egg at a hostile mob and you get unforgiving pinkly berserker mayhem; the mob will not know what's hit it. You really need to see for yourself: try throwing a pinkly egg at any hostile mob to see it in action!
 
@@ -96,10 +96,12 @@ You'll want to reserve your eggnades for when you really need them. As there is 
 **[^Back To Top^](#)**
 
 ## Melee Weaponry
-Eggnades are great from a distance and Mob-Zappers are about as hands-off and you can get, but most of the really interesting weapons in PinklySheep are the [melee weapons][pg_weapons_overview] that use the infused mob-bashing power of Pinkly Eggs in one form or the other. You will need to obtain Reinforced Hide Strap or Reinforced Twine to create handles for these items.
+Eggnades are great from a distance and Mob-Zappers are about as hands-off and you can get, but most of the really interesting weapons in PinklySheep are the [melee weapons][pg_weapons_overview] that use the infused mob-bashing power of Pinkly Eggs in one form or another.
 
 ### Pinkly Rod
-The simpliest weapon is the Pinkly Rod: basically a Pinkly Egg but in a non-throwable, whack-a-mob stick form. On its own the pinkly rod has a mean knockback and because of the negative effects it inflicts, will give most hostiles a pretty good head-ache without any durability cost; it's even useful for breaking silverfish infested blocks as the pinkly egg residuals will vaporize the block and its critter inhabitants instantly. Ah, what fun times can be had in strongholds now! However, the pinkly rod's main function is as a material ingredient in the Entwined Handle used by most of the other weapons.
+The simpliest weapon is the Pinkly Rod which is basically a handful of Pinkly Eggs but in a non-throwable, whack-a-mob stick form. On its own the pinkly rod has a mean knockback and because of the negative effects it inflicts, will give most hostiles a pretty good head-ache without any durability cost; it's even useful for breaking silverfish infested blocks as the pinkly egg residuals will vaporize the block and its critter inhabitants instantly. Ah, what fun times can be had in strongholds now!
+
+Silverfish squishing aside, the pinkly rod's main function is as a material ingredient in the Entwined Handle used by most of the [other weapons][pg_weapons_overview].  You will need to obtain Reinforced Hide Strap or Reinforced Twine to create handles for these items.
 
 ![Crafting a Pinkly Rod][crafting_pinkly_rod] ![][label_pinkly_rod]
 
