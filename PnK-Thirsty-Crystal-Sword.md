@@ -2,14 +2,14 @@ As of: mc1.12.2-4.0b8 (Oct-2018)
 
 ![][header_thirsty_crystal_sword]...
 
-A Thirsty Crystal Sword is a journeyman reforger's specialty sword. Even in its most plain state, this sword's finely honed crystal blade will inflict severe gashes that cause the target immediate heavy damage. If the blade also carries a Sharpness IV or higher enchant, direct hits will inflict the [Bleeding debuff][pg_potions] on the target; for players, this bleeding can prevent healing which could be a problem in a PvP situation.
+A Thirsty Crystal Sword is a [journeyman reforger's][pg_reforging_overview] specialty sword. Even in its most plain state, this sword's finely honed crystal blade will inflict severe gashes that cause the target immediate heavy damage. If the blade also carries a Sharpness IV or higher enchant, direct hits will inflict the [Bleeding debuff][pg_potions] on the target; for players, this bleeding can prevent healing which could be a problem in a PvP situation.
 
 #### Reforger's Request
 ![Materials for a Thirsty Crystal Sword][crafting_thirsty_crystal_sword] ![][arrow_right] ![][label_thirsty_crystal_sword]
 
 The sword's name is derived mainly from its ability to absorb potions and potion mixes of any sort and to inject a small dose of that potion into any hit target. When a potion is present, even the sword's basic attributes are magnified. The more potion you give it, the more deadly the sword becomes.
 
-The recipe is shapeless and you can add up to 8 matching potions at once. Any registered potion works as well as VanillaFoodPantry's moonshine tonics.
+The recipe is shapeless and you can add up to 8 matching potions at once. Any registered potion works as well as Vanilla Food Pantry's moonshine tonics.
 
 ![][quenching_potion_tooltip_1] ![][arrow_right] ![Adding potions to Crystal Sword][quenching_thirsty_crystal_sword]  ![][label_quenched_crystal_sword] 
 
@@ -45,6 +45,7 @@ Most would consider this a bonus not a downside: a thoroughly sated drunken swor
 [pg_enchantments]: PnK-Enchantments
 [pg_potions]: PnK-Potions
 [pg_utility_items]: PnK-Utility-Items
+[pg_reforging_overview]: PnK-FFFF-Reforgers
 [link_rustic_mod]: https://minecraft.curseforge.com/projects/rustic
 
 [header_thirsty_crystal_sword]: images/PnK/weaponry/ffff/pnk_header_thirsty_crystal_sword.png

@@ -24,7 +24,7 @@ The slingshot's body is a single item, the Sturd-Y Branch, that you get from cho
 For the straps and pouch you need Animal Hide. You can cut straps from leather or rabbit hide using a piece of Red Flint. Then soak the straps in a bucket of Liquid Slime to create Elastic Hide Straps. For the pouch, any `portionHide` item will work. Read the [Utility Items page][pg_utility_items] for details.
 
 ### Enchantment
-You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot; see the (Economical enchantment)[#enchantment-1] for a less powerful version of Infinity for slingshots.
+You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot; see the [Economical enchantment][#enchantment-1] for a less powerful version of Infinity for slingshots.
 
 **[^Back To Top^](#)**
 
@@ -61,7 +61,7 @@ You can soak select ammo with potions and potion-mixes; _any_ potions. Soaking l
 
 ![Crafting Potion-Soaked Dirty Snow Balls][crafting_soaked_dirty_snowballs] ![][label_soaked_dirty_snowballs]
 
-To soak the ammo, simply put a standard brewed potion or mix in the center of a 3x3 crafting grid and surround with eight (8) of the throwable ammo to soak. The potion's effect and duration is split 8-ways between the items; nothing else about the ammo is changed. You can only soak ammo once, so if you want to combine potion effects, you'll need some mechanism to do that to the brewed potion directly. VanillaFoodPantry allows you to do this easily with its Moonshine Tonics which you can also custom-color to help highlight your different ammo.
+To soak the ammo, simply put a standard brewed potion or mix in the center of a 3x3 crafting grid and surround with eight (8) of the throwable ammo to soak. The potion's effect and duration is split 8-ways between the items; nothing else about the ammo is changed. You can only soak ammo once, so if you want to combine potion effects, you'll need some mechanism to do that to the brewed potion directly. The Vanilla Food Pantry mod allows you to do this easily with its Moonshine Tonics which you can also custom-color to help highlight your different ammo.
 
 ![Crafting Potion-Soaked Stone Marbles][crafting_soaked_stone_marbles] Soaking Stone Marbles
 
@@ -80,7 +80,7 @@ You can enchant an ammo pouch with the custom Economical enchantment. If you put
 **[^Back To Top^](#)**
 
 [arrow_right]: images/HUD/arrow_right.png
-[pg_utility_items]: PnK-Utility-Items.md
+[pg_utility_items]: PnK-Utility-Items
 [pg_potions]: PnK-Potions
 
 [advancement_into_the_slingofthings]: images/PnK/weaponry/advancement_into_the_sling_of_things.png

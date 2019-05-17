@@ -20,7 +20,7 @@ To be effective, the necklace must be placed on your hotbar or in an amulet baub
 
 ![Draining Life Essence][draining_life_essence_from_talisman] Life Essence collected from a Barren Talisman
 
-A basic necklace has durability, and will break after being triggered eight (8) times. To repair a necklace, use either of the crafting recipes below. The necklace is repaired by 2 uses for each each creeper or zombie plaquette. Any parrot feather works.
+A basic necklace has durability, and will break after being triggered eight (8) times. To repair a necklace, use either of the crafting recipes below. The necklace is repaired by 2 uses for each creeper or zombie plaquette. Again, any parrot feather works.
 
 ![Repairing an Arley Necklace recipe][repairing_arley_necklace_1] -or- ![][repairing_arley_necklace_2]
 
