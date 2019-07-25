@@ -12,11 +12,11 @@ Your chance of finding a lost bean is similar to that of finding a compass or a 
 ## Stunted Beanstalk Saplings (Farming)
 If stronghold adventures aren't your cup of tea, you can try growing a Stunted Beanstalk Sapling with [Rainbow Seeds][rainbow_seeds_desc], [Blessed Earth][blessed_earth_desc], a bit of Fortune III, and a lot of patience. Once you have the sapling, you will be able to get a Lost Bean as a drop from it.
 
-A Stunted Beanstalk Sapling is what you get when a Beanstalk Sapling tries to grow on Blessed Earth. Beanstalks are inherently "hostile entities", so if a rainbow seed tries to generate a beanstalk sapling on blessed earth, the earth zaps the sapling and it becomes stunted (it will _never_ grow into a beanstalk of any kind, poor thing). However, you can turn this sapling's misfortune into gold literally by following the procedure outlined below:
+A Stunted Beanstalk Sapling is what you get when a Beanstalk Sapling tries to grow on Blessed Earth. Beanstalks are inherently "hostile entities", so if a rainbow seed tries to generate a beanstalk sapling on blessed earth, the earth zaps the sapling and it becomes stunted (it will _never_ grow into a beanstalk of any kind, poor thing). However, by following the procedure outlined below, you can turn this sapling's misfortune into gold literally:
 
   1. Obtain an item with at least a Fortune III enchantment; you **MUST** have this!
   1. Craft or trade for a [Rainbow Seed][rainbow_seeds_desc]; obtain several seeds if you can.
-  1. Farm some aged [Blessed Earth][blessed_earth_desc] (one block, at least age 1, is required).
+  1. Farm some aged [Blessed Earth][blessed_earth_desc]; one block, at least age 1, is required.
   1. Center the blessed earth in a 5x5 dirt or grass area (read [Growing a Beanstalk][growing_beanstalk_desc]).
   1. Plant the rainbow seed _on the blessed earth block_. By default you have a **6%-12%** chance of getting a Stunted Sapling. If you fail (the seed produced something other than a beanstalk sapling), remove whatever plants have sprouted and try planting another rainbow seed.
   1. Once you've grown a stunted sapling, you MUST break it with the Fortune III item to get the Lost Bean. If you do not use a fortune enchanted item, the sapling simply disintegrates and drops nothing!

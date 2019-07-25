@@ -13,11 +13,11 @@ A lightweight version of Sedation Cure. Use Smelling Salts to instantly relieve 
 ![Crafting Smelling Salts][crafting_smelling_salts] -OR- ![Crafting Strong Smelling Salts][crafting_strong_smelling_salts] for the stronger remedy
 
 ## Sedation Cure
-Use Sedation Cure to counteract a host of detrimental potion effects as inflicted by Albino Apples, Witch's Flesh, Aaaargh! [Sedation Potion][pg_potions], and others. If you're going Beanstalk looting, we _highly recommend_ you bring along some of this stuff! Unlike smelling salts, Sedation Cure also works as a food source that restores 4 hunger levels (![][_8pts]) which is usually enough to kick off natural health regeneration if you're hurt.
+Use Sedation Cure to counteract a host of detrimental potion effects as inflicted by Albino Apples, Witch's Flesh, [Aaaargh! Sedation Potion][pg_potions], and others. If you're going Beanstalk looting, we _highly recommend_ you bring along some of this stuff! Unlike smelling salts, Sedation Cure also works as a food source that restores 4 hunger levels (![][_8pts]) which is usually enough to kick off natural health regeneration if you're hurt.
 
 ![Sedation Cure Recipe][sedation_cure] ![][sedation_cure_label]
 
-If you have the VanillaFoodPantry mod installed, the Sedation Cure recipe below that reuses Golden Sugar is slightly more economical (3 golden nuggets) and can be crafted on your player's craft grid.
+If you have the Vanilla Food Pantry mod installed, the Sedation Cure recipe below that reuses Golden Sugar is slightly more economical (3 golden nuggets) and can be crafted on-the-go in your player's craft grid.
 
 ![Sedation Cure VFP][sedation_cure_vfp] Reuse golden sugar for sedation cure (requires VFP)
 

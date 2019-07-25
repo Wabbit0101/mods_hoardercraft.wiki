@@ -1,5 +1,6 @@
-As of: mc1.12.2-4.0b7 (Sep-2018)
+As of: mc1.12.2-4.9 (Jun-2019)
 
+An Eye of Giants is a new drop you get from iron golems, the vanilla bosses (elder guardian, wither, ender dragon), and as a rare loot
 ## Table of Contents
  * [Iron Golems](#iron-golems)
  * [Elder Guardians](#elder-guardians)

@@ -1,4 +1,4 @@
-As of: mc1.12.2-4.0 (Feb-2019)
+As of: mc1.12.2-4.9 (Jun-2019)
 
 ## Table of Contents
  * [Albino Mycelium](#albino-mycelium)
@@ -31,7 +31,7 @@ You need to keep an eye on the soaking mycelium blocks as they will begin to con
 
 ![Block Colors Mycelium to Albino Mycelium][stages_to_albino_mycelium] Mycelium to Albino Mycelium
 
-Wait until a few of the blocks have converted before picking up the slurry source block and harvesting the albino blocks. You do NOT need silk touch to harvest albino mycelium blocks, however, there is a small break-loss rate. Replace the harvested blocks with regular mycelium, put back the slurry source block, and wait for more blocks to convert. Repeat these steps until you've collected enough albino mycelium to create a pinkly mycelium farm about the same size as your mycelium farm. Mycelium doesn't need sky exposure so vertically stacking the different mycelium farms is a good idea.
+Wait until a few of the blocks have converted before picking up the slurry source block and harvesting the albino blocks. You do NOT need silk touch to harvest albino mycelium blocks, however, there is a small break-loss rate when harvesting this way. Replace the harvested blocks with regular mycelium, put back the slurry source block, and wait for more blocks to convert. Repeat these steps until you've collected enough albino mycelium to create a pinkly mycelium farm about the same size as your mycelium farm. Mycelium doesn't need sky exposure so vertically stacking the different mycelium farms is a good idea.
 
 ## Pinkly Mycelium
 ![][header_pinkly_mycelium]
@@ -42,7 +42,7 @@ You create Pinkly Mycelium by placing down albino mycelium blocks and just leavi
 
 To harvest rainbow wisps, wait until the albino mycelium ages enough so its top turns to a pinkish mycelium color from the original gray albino color. There are distinct pink spots in the mycelium when it gets to this "ripe" age. If you break the mycelium before this later stage (the middle block pictured above), you'll get back either the pinkly mycelium block itself or dirt but no wisps. Use a tool with the Fortune enchant to increase the number of dropped rainbow wisps.
 
-Very old pinkly mycelium can be infested by silverfish which consume the wisps. If that happens when you break the block, you might get some silverfish dust, but the block usually just disintegrates with no drops at all.
+Very old pinkly mycelium can be infested by silverfish which consume the wisps. If that happens, when you break the block you might get some Silverfish Dust, but the block usually just disintegrates with no drops at all.
 
 ## Blessed Earth
 ![][header_blessed_earth]
@@ -51,7 +51,7 @@ You create Blessed Earth by keeping albino mycelium blocks in contact with rainb
 
 ![Block Colors Albino Mycelium to Blessed Earth][stages_to_blessed_earth] Albino Mycelium to Blessed Earth
 
-To harvest blessed earth, you need at least an iron-level shovel. Blessed earth has a break loss rate of about 20% so for every five you try harvesting, one will be completely destroyed with no drop. Silk touch has no affect on this loss rate. Blessed earth ages just like the mycelium block from which it developed, but the aging timeline is MUCH MUCH longer. In normal single-player play, it's very rare to have any significant aging at all.
+To harvest blessed earth, you need at least an iron-level shovel. Blessed earth has a break loss rate of about 20%, so for every five you try harvesting one will be completely destroyed with no drop. Note that the Silk Touch enchantment has no affect on this loss rate. Blessed earth ages just like the mycelium block from which it developed, but the aging timeline is MUCH MUCH longer. In normal single-player play, it's very rare to have any significant aging at all.
 
 ### Mob Spawning
 
@@ -59,13 +59,13 @@ One activity that does age blessed earth more quickly is passive mob spawning. B
 
 In low light levels, hostile mobs _can_ spawn on blessed earth; however, they are almost immediately attacked by the blessed earth's awesome pinkly vibes which are as deadly as a Mob Zap Lamp.
 
-### Melon Farming
+### Albino Melon Farm
 
-While you can plant just about anything on blessed earth, it is not as good a general growth medium as [Compost][pg_compost] with the important exception of Albino Melons. When planted on blessed earth, albino melon plants will never age and can produce harvests for as long as the underlying blessed earth is viable (which is a very very long time in this case). 
+While you can plant just about anything on blessed earth, it is not as good a general growth medium as [Compost][pg_compost] with the important exception of [Albino Melons][pg_albino_melons]. When planted on blessed earth, albino melon plants will never age and can produce harvests for as long as the underlying blessed earth is viable. 
 
 ### Beanstalk Saplings
 
-If you plant a beanstalk sapling on blessed earth it will never grow because, like hostile mobs, a beanstalk is considered a hostile creature and the blessed earth will try to neutralize it (ie. it kills mobs and stunts beanstalk saplings).
+If you plant a beanstalk sapling on blessed earth it will never grow because, like hostile mobs, a beanstalk is considered a dangerous creature and the blessed earth will try to neutralize it (ie. it kills mobs and stunts beanstalk saplings).
 
 **[^Back To Top^](#)**
 
@@ -73,6 +73,7 @@ If you plant a beanstalk sapling on blessed earth it will never grow because, li
 [pg_fertilizers_pp]: PnK-Fertilizers#pinkly-poo-of-rainbow-awesomeness
 [pg_earthworm_farm]: PnK-Trawling#squirmies-box-farm
 [pg_compost]: PnK-Fertilizers#compost-blobs
+[pg_albino_melons]: PnK-SpecialCrops
 
 [crafting_mycelium]: images/PnK/farming/pnk_crafting_mycelium_with_earthworms.png
 [stages_to_albino_mycelium]: images/PnK/farming/pnk_mycelium_to_albino_mycelium.png

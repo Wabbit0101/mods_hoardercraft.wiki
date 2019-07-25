@@ -19,11 +19,13 @@ To obtain the seed of an albino melon plant for farming, you MUST allow the orig
 **TIP:** Because of their lack of color, the generated seedlings can be very difficult to spot in their early growth stages. However, the seedlings emit bright light during this stage. Just check the area where you've applied the fertilizer as it gets dark; any block that is now hosting a melon seedling will be lit and easy to spot. Plant a marker near the seedling so you don't accidentally destroy it before it's grown enough to be clearly visible.
 
 #### Rainbow Slices
-Rainbow slices are the edible fruit drops of an albino melon plant. Every slice restores 5 hunger points(![][_5pts]) immediately, has a very high saturation value, and a 2 min saturation buff (which restores even more hunger and health). There are several types of rainbow slices as indicated by their different colors. When eaten, some types have additional beneficial effects such as instant health regeneration or good luck. These special slices are always edible and their bonus effect is shown in their tooltips. Note that a bonus effect's duration depends on the type of the effect; the duration can also vary based on what potions are in effect when a player eats the rainbow slice.
+Rainbow slices are the edible fruit drops of an albino melon plant. Every slice restores 5 hunger points(![][_5pts]) immediately, has a very high saturation value, and a 2 min saturation buff (which restores even more hunger and health). There are several types of rainbow slices as indicated by their different colors. When eaten, some types have additional beneficial effects such as instant health, regeneration, or good luck. These special slices are always edible and their bonus effect is shown in their tooltips. Note that a bonus effect's duration depends on the type of the effect; the duration can also vary based on what potions are in effect when a player eats the rainbow slice.
 
 ![Dropped Rainbow Slices][rainbow_slices_sample]  ![Regeneration Slice][rainbow_tooltip_1]
 
-Some rainbow slices have a special "(++)" marker next to their names; these are **amplifier slices**-- when consumed, they will increase the strength of an _active_ potion of the same type by one level to a max of level IV. While most amplifiers work against a single effect, there is a generic amplifier slice named the "PowerUp!" slice. When consumed this slice boosts the strength of _every effect_ by one level, up to a maximum of level V each. You must harvest the melons with a tool that has at least a Fortune II enchant to get these amplifier slices.
+Some rainbow slices have a special "(++)" marker next to their names; these are **amplifier slices**-- when consumed, they will increase the strength of an _active potion of the same type_ by one level to a max of level IV. While most amplifiers work against a single effect, there is a generic amplifier slice named the "**PowerUp!**" slice. When consumed this slice boosts the strength of _every effect_ by one level, up to a maximum of level V each.
+
+**TIP:** You should harvest the melons with a tool that has at least a Fortune II enchant to have a good chance of getting special amplifier slices. Fortune also increases the number of slices dropped per harvest so it's worth getting on your harvesting tool as melon plants have a limited lifetime and cannot be silk-touched.
 
 ##### Brewing a Rainbow...
 You can convert many enhanced rainbow slices into their equivalent potions. Just put the rainbow slice into your brewing stand with some prepared Awkward potion. Plain rainbow slices will always brew into simple saturation potions. To disable the brewing feature, set the `rainbow_slice_brewing` config option to `false`.
@@ -31,10 +33,10 @@ You can convert many enhanced rainbow slices into their equivalent potions. Just
 ![Brewing Rainbow-Sourced potions][brewing_rainbow_potion]
 
 ##### Playing the Lottery...
-There is one particular rainbow slice that you should be a little cautious about consuming: it is the sparkly multi-colored slice with the "**Lottery Brew...**" effect. Lottery slices do not have a fixed standard potion or other buff associated with them. Instead, when you eat them they will give you a random effect from the set defined by the `lottery_potions_types` config option. By default the lottery set includes example positive effects from the VanillaFoodPantry, Rustic, PotionCore, and Cyclic Magic mods. You can extend this list or empty the list entirely to disable the lottery feature.
+There is one particular rainbow slice that you should be a little cautious about consuming: it is the sparkly multi-colored slice with the "**Suspicious Brew...**" effect. Suspicious slices do not have a fixed standard potion or other buff associated with them. Instead, when you eat them they will give you a random effect from the set defined by the `lottery_potions_types` config option. By default the lottery set includes some positive effects from the Vanilla Food Pantry, Rustic, PotionCore, and Cyclic Magic mods. You can alter this list to include other mod potions including negative effects, or just empty the list to disable the lottery feature entirely.
 
 #### Plant Longevity - Limited Lifespan
-Albino Melon plants have a limited lifespan. When planted on regular farmland or compost blocks, each plant typically produces between 5-10 harvests before it dies. On rare occasions you can get up to 18 melons per plant. There is a way to extend an albino melon's life indefinitely-- use [Blessed Earth][blessed_earth_link] as its growth medium instead of farmland or compost. The blessed earth will perpetually replenish the melon stems and they will produce melon harvests as long as the underlying blessed earth is present and viable.
+Albino Melon plants have a limited lifespan. When planted on dirt, regular farmland, or compost blocks, each plant typically produces between 5-10 harvests before it dies. On rare occasions you can get up to 18 melons per plant. There is one way to extend an albino melon's life indefinitely-- use [Blessed Earth][blessed_earth_link] as its growth medium instead of dirt or compost. The blessed earth will perpetually replenish the melon stems and they will produce melon harvests as long as the underlying blessed earth is present and viable.
 
 **[^Back To Top^](#)**
 
@@ -55,7 +57,7 @@ Farming wild potatoes effectively takes a little planning but you'll want to set
 **[^Back To Top^](#)**
 
 ## Albino Pods
-Albino Pods are found growing under the bark knots of normal [Beanstalks][beanstalk_desc]. This is the only natural source for the pods and you cannot farm them. When harvested, albino pods drop Rainbow Seeds and very rarely, they will reveal a hidden Lost Bean. A single pod will drop one rainbow seed typically, but if you harvest the pod with at least a Fortune III enchanted axe you have a good chance of getting more seeds.
+Albino Pods are found growing under the bark knots of normal [Beanstalks][beanstalk_desc]. Beanstalks are the only natural source for these pods and you cannot farm them by other means. When harvested, albino pods drop Rainbow Seeds and very rarely, they will reveal a hidden Lost Bean. A single pod will drop one rainbow seed typically, but if you harvest the pod with at least a Fortune III enchanted axe you have a good chance of getting more seeds.
 
 ![Albino Pods on Beantalk][albino_pods_on_beanstalk] Beanstalk Albino Pod...harvest for rainbow seeds.
 
@@ -69,7 +71,7 @@ Use rainbow seeds to plant a tilled area up to **5x5** with a random assortment 
 **[^Back To Top^](#)**
 
 ## Toxic Crops
-Toxic crops result when you apply some form of poison or infestation to a regular crop such as potatoes or carrots. In general you do not want to eat any of these crops. When harvested, a toxic crop will produce its own custom drop and usually enough seeds or replant tubers for some level of reproduction via regular farming. By default, the way to obtain toxic crops is to spam a field of regular crops with [Sludge Renew! anti-fertilizer][sludge_renew_link]; however, the mod also has a config option to install a set of easy crafting recipes for these crops so you have a way to obtain them in large quantities.
+Toxic crops result when you apply some form of poison or infestation to a regular crop such as potatoes or carrots. In general you do not want to eat any of these crops. When harvested, a toxic crop will produce its own custom drop and usually enough toxic seeds or replant tubers for some level of reproduction via farming. By default, the initial way to obtain toxic crops is to spam a field of regular crops with [Sludge Renew! anti-fertilizer][sludge_renew_link]; however, the mod also has a config option to install a set of easy crafting recipes for these crops so you have a way to obtain them in large quantities; see `quick_crafting`.
 
 #### ![][icon_toxic_carrot] Stunted Carrots
 Toxic version of a regular carrot. When harvested drops multiple stunted carrots so is easily reproduced via farming once you've created one or two carrots from direct poisoning. These carrots are an easy, abundant source of potion ingredients for tipped arrows and soaked squishy ammo. Brew stunted carrots to create potions of weakness from water or potions of harming from awkward potion. Stunted carrots also have the modifier effects of fermented spider eye on other potions. 
@@ -90,7 +92,7 @@ Toxic version of regular beet root plants.
 **[^Back To Top^](#)**
 
 ## Tainted Souls Wart
-Tainted Souls Wart grows spontaneously from very slurry-saturated soul sand blocks called Darkened Soul Sand sludge. Harvesting aged darkened soul sand for warts is a little dangerous, but if you can obtain at least one wart, you can create your own farm with darkened soul sand that is only slightly toxic; read [Farming Tainted Souls Warts][souls_wart_farming_link].
+Tainted Souls Wart grows spontaneously from very slurry-saturated soul sand blocks called Darkened Soul Sand sludge. Harvesting aged darkened soul sand for warts is a little dangerous, but if you can obtain at least one wart, you can create your own farm with any darkened soul sand that is slurry-soaked but not too toxic; read [Farming Tainted Souls Warts][souls_wart_farming_link] to learn how to do this safely.
 
 ![Farming Souls Wart][farming_souls_wart]
 

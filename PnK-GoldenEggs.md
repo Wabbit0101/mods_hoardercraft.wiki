@@ -1,20 +1,23 @@
-# PnK: Mr. G's Golden Eggs
+As of: mc1.12.2-4.9 (Jun-2019)
+
 ![](images/PnK/golden_egg_overview.png)
 
-One of the rarer loot items you will find in a [Beanstalk][beanstalk_overview] is Mr. G's Golden Eggs. Golden Eggs are found only in a beanstalk's crown loot box. No one knows how Mr. G obtained the original golden egg, or how he manages to produce more of them. (We have found no geese, golden or otherwise, near beanstalks...just hapless chickens and really mean zombies.) But if you find such an egg, it will gift you many treasures if used properly. In essense, a Golden Egg gives you a _safe way_ to swipe even more of Mr. G's hidden preciouses!
+One of the rarer loot items you will find in a [Beanstalk][beanstalk_overview] is a Golden Egg or one of MrG's _preciouses_. You'll find Golden Eggs only in a beanstalk's crown loot box. No one knows how MrG obtained the original golden egg (probably stole it), or how he manages to produce more of them (probably tortures something somewhere). You'll find no geese, golden or otherwise, near beanstalks...just hapless chickens and really mean zombies. But if you are lucky enough to find a golden egg, it will gift you many treasures if used properly. In essense, a Golden Egg gives you a _safe way_ to swipe even more of MrG's hidden preciouses without him even knowing!
 
 ## Getting Treasure!
-The best quality Golden Eggs can be used up to 3 times and aren't bound to a particular beanstalk; these are the ones you'll find in loot boxes. The number of uses possible for a Golden Egg is shown in its tooltip. A Golden Egg with a single use isn't as shiny as other Golden Eggs and shows a small crack in its shell. _To transform a Golden Egg into treasure simply place the egg like you would a block._ Of course, as with all beanstalk-related matters, it's better to place a Golden Egg while wearing golden armor with a luck potion or Jack's Luck enchantment.
+The best quality Golden Eggs can be used up to 4 times and aren't bound to a particular beanstalk; these are the ones you'll find in crown loot boxes. An egg's quality translates into the number of times you can use the egg to get at hidden treasure. The number of uses possible for any Golden Egg is shown in its tooltip. A Golden Egg with a single use isn't as shiny as other Golden Eggs and shows a small crack in its shell.
+
+_To transform a Golden Egg into treasure simply place the egg like you would a block._ Of course, as with all beanstalk-related matters, it's best to place a Golden Egg with as high a Luck attribute as you possibly can. Try wearing some Lucky Pants, wearing golden armor with Jack's Luck enchantment, or drinking a luck potion.
 
 ![Happy Golden Egg][goldenegg_happy] GOOD VIBES! ![Sad Golden Egg][goldenegg_sad] less good vibes...
 
-When placed, a Golden Egg usually transforms into one of Mr. G's hidden prep boxes for the heart loot boxes you find in a normal beanstalk. If your egg can be used again, it inserts itself into the generated loot box in the first slot. Occasionally, your Golden Egg is a dud, and instead of a happy golden box of goodies, you get a sad gray box of Mr. G's less precious items. Better luck next time!
+When placed, a Golden Egg usually transforms into one of MrG's hidden prep boxes for the heart loot boxes you find in a normal beanstalk. If your egg can be used again, it inserts itself into the generated loot box in the first slot. Occasionally, your Golden Egg is a dud, and instead of a happy golden box of goodies, you get a sad gray box of MrG's less precious items. Better luck next time!
 
 ![Good Loot][goldenegg_good_loot_1] -VS- ![Crap Loot][goldenegg_crap_loot_1]
 
 ![More Good Loot][goldenegg_good_loot_2] -VS- ![More Crap Loot][goldenegg_crap_loot_2]
 
-**Like the loot boxes you find in a normal beanstalk these prep boxes are locked (remember you're looting Mr. G's preciouses). So you'll need either your own [FFFF Key][beanstalk_keys_overview] or the beanstalk's [Stained Bone Key][beanstalk_keys_overview] to open them.**
+**Like the loot boxes you find in a normal beanstalk these prep boxes are locked (remember you're looting MrG's preciouses). So you'll need either your own [FFFF Key][beanstalk_keys_overview] or the beanstalk's [Stained Bone Key][beanstalk_keys_overview] to open them.**
 
 **[^Back To Top^](#)**
 

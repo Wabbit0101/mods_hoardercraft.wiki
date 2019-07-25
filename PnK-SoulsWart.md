@@ -46,7 +46,7 @@ You can use either three awkward or three thick potions as the base for Witherin
 
 ![Withering Potion][withering_potion_brewing] 1 wart => 3 potions ![][withering_potion_brewed] ![][withering_potion_label]
 
-Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion (why would you ever drink it?). However, you need the regular potion to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply: add gunpowder to convert to a splash potion, then add dragon's breath or bat poop for the final lingering potion. Once you have the lingering potion you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
+Except for soaking squishy ammo, a regular Withering Potion is pretty useless as a potion (as in why would you ever drink it?). However, you need the regular potion to create a set of splash potions, and then a trio of lingering potions. Standard recipes apply: add gunpowder to convert to a splash potion, then add dragon's breath or bat poop for the final lingering potion. Once you have the lingering potion you can create the tipped arrows; each potion produces eight arrows for a total of 24 per wart.
 
 ### Craft Tipped Arrows
 ![Arrow of Withering][wither_tipped_arrow] ![][wither_tipped_arrow_label]
@@ -56,14 +56,14 @@ The short-lived bit of glowing in the potion lets you know if you've hit your in
 **[^Back To Top^](#)**
 
 ## Darkened Eyes
-Use Tainted Souls Wart to create Darkened Eyes to blind [Mob-Zappers][pg_mobzappers] to particular mobs, and to create specific mob-heads from [Skull Ooze][pg_skullooze], and to craft mob spawn eggs (the proper configuration option must be turned on to allow this last one). 
+Use Tainted Souls Wart to create Darkened Eyes to blind [Mob-Zappers][pg_mobzappers] to particular mobs, to create specific mob-heads from [Skull Ooze][pg_skullooze], and to craft mob spawn eggs (the configuration option `spawnegg_crafting` must be turned on to allow this last one). 
 
 ![Darkened Eye Recipe][darkened_eye] ![][darkened_eye_label]
 
 ### Bones Slinger
 ![][bones_collector_gallery]
 
-When crafted, darkened eyes are "unseeing." To impress the details of a particular mob (hostile or passive) on the eye, you have to use the eye to create an Impressible Bone and then whack the mob you're interesting in targeting with the bone-- yes that's right, you literally have to go up to said mob and thwack it with this bone, dire consequences be damned! In preparation, you might want to review how your particular grave mod works.
+When first crafted, darkened eyes are "unseeing." To impress the details of a particular mob (hostile or passive) on the eye, you have to use the eye to create an Impressible Bone and then whack the mob you're interesting in targeting with the bone-- yes that's right, you literally have to go up to said mob and thwack it with this bone, dire consequences be damned! In preparation, you might want to review how your particular grave mod works.
 
 ![Crafting an Impressible Bone][impressible_bone] ![][impressible_bone_label] Requires a stained bone.
 

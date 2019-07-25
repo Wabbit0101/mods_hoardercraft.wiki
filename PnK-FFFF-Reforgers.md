@@ -10,7 +10,7 @@ As of: mc1.12.2-4.0b7 (Oct-2018)
 ## Reforger Workbook
 ![][header_reforger_workbook]
 
-A Reforger's Workbook is an item you'll find occasionally in a [Beanstalk's][pg_beanstalk_overview] various chests. A workbook has durability and the number of times you can use a workbook depends on where you found it: beanstalk crown loot boxes have the best workbooks with 16 uses per book; books found in other chests will have between 2-8 uses.
+A Reforger's Workbook is an item you'll find occasionally in a [Beanstalk's][pg_beanstalk_overview] various chests. A workbook has durability and the number of times you can use a workbook depends on where you found it: beanstalk crown loot boxes have the best workbooks with 16 uses per book; books found in other chests will have between 2 and 8 uses.
 
 ![Example 16-uses Crown Loot Workbook][example_16uses_workbook]
 

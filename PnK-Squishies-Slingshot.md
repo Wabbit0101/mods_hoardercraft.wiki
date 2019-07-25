@@ -24,7 +24,7 @@ The slingshot's body is a single item, the Sturd-Y Branch, that you get from cho
 For the straps and pouch you need Animal Hide. You can cut straps from leather or rabbit hide using a piece of Red Flint. Then soak the straps in a bucket of Liquid Slime to create Elastic Hide Straps. For the pouch, any `portionHide` item will work. Read the [Utility Items page][pg_utility_items] for details.
 
 ### Enchantment
-You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot; see the [Economical enchantment][#enchantment-1] for a less powerful version of Infinity for slingshots.
+You can enchant a slingshot with many of the same enchantments as a regular bow; for example, Power, Flame, and Punch. However, the enchantment's final effect depends on the ammo you're using. Additionally, you can add Efficiency to a slingshot; this enchantment will reduce the draw time of the slingshot up to 75% at level V and reduce any applied ammo cooldown period so it's well worth adding some level of efficiency if you can. Note that the Infinity enchantment has no effect on a slingshot; see the [Economical enchantment](#enchantment-1) for a less powerful version of Infinity for slingshots.
 
 **[^Back To Top^](#)**
 
