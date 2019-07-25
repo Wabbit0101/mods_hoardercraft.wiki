@@ -1,5 +1,18 @@
+## mc1.12.2-4.0.1 July-25-2019
+(Thar be bugs in that der mod cap'in!)
+- FIX: Using the experimental Fire Aspect as Auto-smelt feature no longer interferes with game's furnace registry, YIKES!
+- FIX: Mid-air block break speed now unaffected if using flight boots
+- FIX: Albino apple harvesting code now recognizes Harvestcraft's apple substitution (#74)
+- FIX: Fixed typo in traveler's pearl recipe that used Warpbook's warp clusters
+- FIX: Flame I+II enchants now properly increase ammo burn times from squishies slingshot
+- FIX: Beanstalk vexes weren't dropping right custom loot (reforger gem fragments)
+- FIX: Grim reaper didn't clear death loot table drops from hit mobs
+- FIX: Miscalculation for magma slime's attack damage (as needed by dispersion, recoil, and other enchantments)
+- FIX: Animus chance health bonus was added even to weapons without enchantment or modifier present
+- FIX: Advancements criteria triggered for real player actions only
+
 ## mc1.12.2-4.0 Feb-20-2019 
-(Let's wrap this up! Time to mooove on...hellooo 1.13.2?!)
+(Let's wrap this up! Time to mooove on...hellooo 1.14.4?!)
 - FIX: Economical enchant was being applied too late for pouch ammo 
 - FIX: Crash-waiting-to-happen after hitting armor stands with some specialized swords (grim reaper, hellfire, slapper)
 - FIX: Tweaked netherrack block ids for NetherEx v2 (item registry ids changed). Ores like ancient netherrack are available once again.
