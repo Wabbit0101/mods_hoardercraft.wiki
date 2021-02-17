@@ -42,7 +42,7 @@ Currently only VFP's juices can be chilled to provide a cooling effect. You need
   * If you're traveling without supporting armor, it's best to heat or chill an item just before you consume it, as once heated or chilled, items no longer stack until they reset back to their normal state. 
   * Items can be reheated or rechilled indefinitely without any change to their food stats. 
   * Regardless of your hunger level, you can always consume a cold drink if you're very hot or a warmed soup if you're very cold.
-  * Both Warming Food and Cooling Food are potion effects which go away if you drink a bucket of milk.
+  * Both Warming Food and Cooling Food are fortified potion effects which stick even if you drink a bucket of milk.
 
 ### Recipe Tweaks
 
